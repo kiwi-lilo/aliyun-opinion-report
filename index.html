@@ -349,8 +349,8 @@
       $("#issue-list").innerHTML = visible.length ? visible.map((item, index) => {
         const label = item.label || item.sentiment_label || "报道";
         const level = /负面|关注/.test(label) ? "negative" : /正面|正向/.test(label) ? "positive" : "all";
-        const heading = personal ? firstSentence(item.summary || item.text || "暂无摘要") : state.active === "policy" ? (item.title || "未命名政策") : `${item.media || "央媒"} · ${item.title || "未命名报道"}`;
-        const meta = state.active === "personal" ? `${item.region || item.city || ""} · ${item.time || ""}${item.channel_name ? " · " + item.channel_name : ""}` : state.active === "policy" ? `${item.timeliness || ""} · ${item.published_at || ""} · ${item.region || ""} · ${item.source_name || ""} · ${item.topic || ""}` : `${item.time || ""}`;
+        const heading = personal ? (item.title || firstSentence(item.summary || item.text || "暂无摘要")) : state.active === "policy" ? (item.display_title || item.title || "未命名政策") : `${item.media || "央媒"} · ${item.display_title || item.title || "未命名报道"}`;
+        const meta = state.active === "personal" ? `${item.region || item.city || ""} · ${item.time || ""}${item.channel_name ? " · " + item.channel_name : ""}` : state.active === "policy" ? `${item.section || ""} · ${item.timeliness || ""} · ${item.published_at || ""} · ${item.region || ""} · ${item.source_name || ""} · ${item.topic || ""}` : `${item.time || ""}`;
         const link = item.url || item.link || "";
         const body = personal ? summaryRemainder(item.summary || item.text || "") : (item.summary || "");
         const author = personal ? (item.channel_name ? `（${item.channel_name}）` : (item.user ? `@${item.user}` : "")) : state.active === "policy" ? (item.source_type || "") : "";
@@ -391,7 +391,7 @@
         const other = state.policy.other_items || [];
         panel.hidden = false;
         $("#other-news-count").textContent = `共 ${other.length} 条`;
-        $("#other-news-list").innerHTML = other.length ? other.map((item) => `<li class="other-news-row"><a href="${escapeHtml(item.url || "#")}" target="_blank" rel="noopener noreferrer">${escapeHtml(item.title || "未命名政策")}</a><span>${escapeHtml(item.timeliness || "日期不明")} · ${escapeHtml(item.source_label || item.source_name || item.source_type || "官方来源")}</span></li>`).join("") : `<li class="empty">暂无其他符合日期条件的政策。</li>`;
+        $("#other-news-list").innerHTML = other.length ? other.map((item) => `<li class="other-news-row"><a href="${escapeHtml(item.url || "#")}" target="_blank" rel="noopener noreferrer">${escapeHtml(item.display_title || item.title || "未命名政策")}</a><span>${escapeHtml(item.section || "政策")} · ${escapeHtml(item.timeliness || "日期不明")} · ${escapeHtml(item.source_label || item.source_name || item.source_type || "官方来源")}</span></li>`).join("") : `<li class="empty">暂无其他符合日期条件的政策。</li>`;
         $("#other-news h3").textContent = "其他有效政策";
         return;
       }
@@ -400,7 +400,7 @@
       const other = (state.media.items || []).filter((item) => !featuredLinks.has(item.link || item.title));
       panel.hidden = false;
       $("#other-news-count").textContent = `共 ${other.length} 条`;
-      $("#other-news-list").innerHTML = other.length ? other.map((item) => `<li class="other-news-row"><a href="${escapeHtml(item.link || "#")}" target="_blank" rel="noopener noreferrer">${escapeHtml(item.title || "未命名报道")}</a><span>${escapeHtml(item.media || "央媒")} · ${escapeHtml(item.time || "时间未知")}</span></li>`).join("") : `<li class="empty">暂无其他有效报道。</li>`;
+      $("#other-news-list").innerHTML = other.length ? other.map((item) => `<li class="other-news-row"><a href="${escapeHtml(item.link || "#")}" target="_blank" rel="noopener noreferrer">${escapeHtml(item.display_title || item.title || "未命名报道")}</a><span>${escapeHtml(item.media || "央媒")} · ${escapeHtml(item.time || "时间未知")}</span></li>`).join("") : `<li class="empty">暂无其他有效报道。</li>`;
     }
     function render() {
       const data = currentData();
