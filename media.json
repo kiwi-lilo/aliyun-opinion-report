@@ -1,14 +1,41 @@
 {
   "source": "media",
-  "updated_at": "2026-12-21 08:00",
+  "updated_at": "2026-12-22 08:00",
   "period": "最近 48 小时",
   "stats": {
-    "rss_candidates": 19,
-    "newspaper_candidates": 21,
-    "verified": 27,
-    "summary_candidates": 5
+    "rss_candidates": 39,
+    "newspaper_candidates": 24,
+    "verified": 44,
+    "summary_candidates": 8
   },
   "items": [
+    {
+      "media": "经济日报",
+      "title": "“磨刀石”里榨出油",
+      "display_title": "经济日报指出长庆油田陇东压裂试验推动致密油气提产增效。",
+      "summary": "经济日报指出长庆油田陇东压裂试验推动致密油气提产增效。 12月22日经济日报《“磨刀石”里榨出油》指出，“丁雪峰表示，这一发现证实了白豹地区页岩油有着可观的勘探潜力，也为陕北页岩油储量落地提速提供了有力支撑。”",
+      "time": "12-22 00:00",
+      "link": "http://paper.ce.cn/pc/content/202612/22/content_343861.html",
+      "copy_text": "经济日报指出长庆油田陇东压裂试验推动致密油气提产增效。 12月22日经济日报《“磨刀石”里榨出油》指出，“丁雪峰表示，这一发现证实了白豹地区页岩油有着可观的勘探潜力，也为陕北页岩油储量落地提速提供了有力支撑。”\nhttp://paper.ce.cn/pc/content/202612/22/content_343861.html"
+    },
+    {
+      "media": "光明日报",
+      "title": "“西迁精神”成为立德树人的“必修课”",
+      "display_title": "光明日报指出西安交大西迁博物馆见证了西迁精神育人实践。",
+      "summary": "光明日报指出西安交大西迁博物馆见证了西迁精神育人实践。 12月22日光明日报《“西迁精神”成为立德树人的“必修课”》指出，“西安交大党委书记吴国生表示，学校将继续深入推进“四全育人”“五育并举”，着力培养担当民族复兴大任的时代新人。”",
+      "time": "12-22 00:00",
+      "link": "https://epaper.gmw.cn/gmrb/html/content/202612/22/content_33543.html",
+      "copy_text": "光明日报指出西安交大西迁博物馆见证了西迁精神育人实践。 12月22日光明日报《“西迁精神”成为立德树人的“必修课”》指出，“西安交大党委书记吴国生表示，学校将继续深入推进“四全育人”“五育并举”，着力培养担当民族复兴大任的时代新人。”\nhttps://epaper.gmw.cn/gmrb/html/content/202612/22/content_33543.html"
+    },
+    {
+      "media": "中国新闻网",
+      "title": "陕西—中亚人工智能产业应用合作平台对接活动在西安举办",
+      "display_title": "中国新闻网指出陕西中亚人工智能对接活动推动了产业应用合作。",
+      "summary": "中国新闻网指出陕西中亚人工智能对接活动推动了产业应用合作。 12月21日中国新闻网《陕西—中亚人工智能产业应用合作平台对接活动在西安举办》指出，“据悉，此次活动依托中国—中亚实业家委员会合作机制，聚焦人工智能赋能实体经济，搭建陕西与中亚人工智能产业应用务实对话平台。参会各方深入交流、积极探寻合作契机，推动陕西人工智能技术方案、应用成果与中亚市场场景需求精准对接。”",
+      "time": "12-21 12:55",
+      "link": "https://www.shx.chinanews.com.cn/news/2026/1221/113146.html",
+      "copy_text": "中国新闻网指出陕西中亚人工智能对接活动推动了产业应用合作。 12月21日中国新闻网《陕西—中亚人工智能产业应用合作平台对接活动在西安举办》指出，“据悉，此次活动依托中国—中亚实业家委员会合作机制，聚焦人工智能赋能实体经济，搭建陕西与中亚人工智能产业应用务实对话平台。参会各方深入交流、积极探寻合作契机，推动陕西人工智能技术方案、应用成果与中亚市场场景需求精准对接。”\nhttps://www.shx.chinanews.com.cn/news/2026/1221/113146.html"
+    },
     {
       "media": "人民日报",
       "title": "党建引领  科创筑基  联想控股推动科技创新与产业创新深度融合",
@@ -17,6 +44,24 @@
       "time": "12-21 00:00",
       "link": "https://www.peopleapp.com/newspaper/30053816652?date=2026-12-21",
       "copy_text": "党建引领 科创筑基 联想控股推动科技创新与产业创新深度融合\nhttps://www.peopleapp.com/newspaper/30053816652?date=2026-12-21"
+    },
+    {
+      "media": "央广网",
+      "title": "陕西：聚力建设“好房子”，托举三秦百姓安居梦",
+      "display_title": "央广网指出陕西“好房子”建设推动了三秦百姓安居梦。",
+      "summary": "央广网指出陕西“好房子”建设推动了三秦百姓安居梦。 12月21日央广网《陕西：聚力建设“好房子”，托举三秦百姓安居梦》指出，“陕西省将持续深耕住房品质提升，以“好房子”建设为抓手，把民生温度融入住宅建设全链条，让安居之光照亮三秦百姓幸福家园。”",
+      "time": "12-21 00:00",
+      "link": "https://house.cnr.cn/kcb/20261221/t20261221_527910931.shtml",
+      "copy_text": "央广网指出陕西“好房子”建设推动了三秦百姓安居梦。 12月21日央广网《陕西：聚力建设“好房子”，托举三秦百姓安居梦》指出，“陕西省将持续深耕住房品质提升，以“好房子”建设为抓手，把民生温度融入住宅建设全链条，让安居之光照亮三秦百姓幸福家园。”\nhttps://house.cnr.cn/kcb/20261221/t20261221_527910931.shtml"
+    },
+    {
+      "media": "人民网",
+      "title": "“李静训和她的时代”展览亮相西安碑林",
+      "display_title": "人民网指出李静训和她的时代展览见证了北朝至隋代考古成果。",
+      "summary": "人民网指出李静训和她的时代展览见证了北朝至隋代考古成果。 12月21日人民网《“李静训和她的时代”展览亮相西安碑林》指出，“12月20日，观众在西安碑林博物馆参观“李静训和她的时代（西安站）”展览展出的青釉四系莲花尊。”",
+      "time": "12-21 00:00",
+      "link": "http://pic.people.com.cn/n1/2026/1221/c1016-40854865.html",
+      "copy_text": "人民网指出李静训和她的时代展览见证了北朝至隋代考古成果。 12月21日人民网《“李静训和她的时代”展览亮相西安碑林》指出，“12月20日，观众在西安碑林博物馆参观“李静训和她的时代（西安站）”展览展出的青釉四系莲花尊。”\nhttp://pic.people.com.cn/n1/2026/1221/c1016-40854865.html"
     },
     {
       "media": "光明日报",
@@ -31,91 +76,127 @@
       "media": "中国新闻网",
       "title": "香港师生走读西安 沉浸式感受秦文明魅力",
       "display_title": "中国新闻网指出香港师生走读西安见证了秦文明魅力。",
-      "summary": "中国新闻网指出香港师生走读西安见证了秦文明魅力。 12月20日中国新闻网《香港师生走读西安 沉浸式感受秦文明魅力》指出，“近日，来自香港13所中学的140余位师生走进西安，参与以“艺术科技”为主题的“缔造未来”青少年创新发展项目“祖国探索之旅”，沉浸式感受历史文化与艺术科技的创新融合。”",
-      "time": "12-20 20:38",
-      "link": "https://www.chinanews.com.cn/sh/2026/12-20/10752089.shtml",
-      "copy_text": "中国新闻网指出香港师生走读西安见证了秦文明魅力。 12月20日中国新闻网《香港师生走读西安 沉浸式感受秦文明魅力》指出，“近日，来自香港13所中学的140余位师生走进西安，参与以“艺术科技”为主题的“缔造未来”青少年创新发展项目“祖国探索之旅”，沉浸式感受历史文化与艺术科技的创新融合。”\nhttps://www.chinanews.com.cn/sh/2026/12-20/10752089.shtml"
+      "summary": "中国新闻网指出香港师生走读西安见证了秦文明魅力。 12月21日中国新闻网《香港师生走读西安 沉浸式感受秦文明魅力》指出，“近日，来自香港13所中学的140余位师生走进西安，参与以“艺术科技”为主题的“缔造未来”青少年创新发展项目“祖国探索之旅”，沉浸式感受历史文化与艺术科技的创新融合。”",
+      "time": "12-21 12:50",
+      "link": "https://www.shx.chinanews.com.cn/news/2026/1221/113143.html",
+      "copy_text": "中国新闻网指出香港师生走读西安见证了秦文明魅力。 12月21日中国新闻网《香港师生走读西安 沉浸式感受秦文明魅力》指出，“近日，来自香港13所中学的140余位师生走进西安，参与以“艺术科技”为主题的“缔造未来”青少年创新发展项目“祖国探索之旅”，沉浸式感受历史文化与艺术科技的创新融合。”\nhttps://www.shx.chinanews.com.cn/news/2026/1221/113143.html"
+    },
+    {
+      "media": "中国新闻网",
+      "title": "咸阳市文化艺术交流团在阿拉山口开展采风慰问活动",
+      "display_title": "咸阳市文化艺术交流团在阿拉山口开展采风慰问活动",
+      "summary": "咸阳市文化艺术交流团在阿拉山口开展采风慰问活动",
+      "time": "12-21 16:28",
+      "link": "https://www.xj.chinanews.com/dizhou/2026-12-21/detail-ihfpfiqn6820566.shtml",
+      "copy_text": "咸阳市文化艺术交流团在阿拉山口开展采风慰问活动\nhttps://www.xj.chinanews.com/dizhou/2026-12-21/detail-ihfpfiqn6820566.shtml"
     },
     {
       "media": "中国青年报",
       "title": "从“价值透镜”中看懂“人民性”",
-      "display_title": "中国青年报指出西安交大思政课实践反映了以人民为中心的价值导向。",
-      "summary": "中国青年报指出西安交大思政课实践反映了以人民为中心的价值导向。 12月21日中国青年报《从“价值透镜”中看懂“人民性”》指出，“在西安交通大学，理工科学生不在少数，他们大多受过严格的工程训练，习惯用参数、模型、约束条件看问题。很多学生重证据、重因果、重验证，但是在对抽象理论的理解上存在不足。”",
+      "display_title": "中国青年报指出西安交大思政课实践推动了以人民为中心的价值引领。",
+      "summary": "中国青年报指出西安交大思政课实践推动了以人民为中心的价值引领。 12月21日中国青年报《从“价值透镜”中看懂“人民性”》指出，“在西安交通大学，理工科学生不在少数，他们大多受过严格的工程训练，习惯用参数、模型、约束条件看问题。很多学生重证据、重因果、重验证，但是在对抽象理论的理解上存在不足。”",
       "time": "12-21 00:00",
       "link": "https://zqb.cyol.com/pc/content/202612/21/content_434460.html",
-      "copy_text": "中国青年报指出西安交大思政课实践反映了以人民为中心的价值导向。 12月21日中国青年报《从“价值透镜”中看懂“人民性”》指出，“在西安交通大学，理工科学生不在少数，他们大多受过严格的工程训练，习惯用参数、模型、约束条件看问题。很多学生重证据、重因果、重验证，但是在对抽象理论的理解上存在不足。”\nhttps://zqb.cyol.com/pc/content/202612/21/content_434460.html"
-    },
-    {
-      "media": "经济日报",
-      "title": "统筹近中远期，积小胜为大胜",
-      "display_title": "统筹近中远期，积小胜为大胜",
-      "summary": "统筹近中远期，积小胜为大胜",
-      "time": "12-20 00:00",
-      "link": "http://paper.ce.cn/pc/content/202612/20/content_343726.html",
-      "copy_text": "统筹近中远期，积小胜为大胜\nhttp://paper.ce.cn/pc/content/202612/20/content_343726.html"
+      "copy_text": "中国青年报指出西安交大思政课实践推动了以人民为中心的价值引领。 12月21日中国青年报《从“价值透镜”中看懂“人民性”》指出，“在西安交通大学，理工科学生不在少数，他们大多受过严格的工程训练，习惯用参数、模型、约束条件看问题。很多学生重证据、重因果、重验证，但是在对抽象理论的理解上存在不足。”\nhttps://zqb.cyol.com/pc/content/202612/21/content_434460.html"
     },
     {
       "media": "中国新闻网",
       "title": "地球与行星科学前沿及学科发展战略论坛在西安举行",
       "display_title": "地球与行星科学前沿及学科发展战略论坛在西安举行",
       "summary": "地球与行星科学前沿及学科发展战略论坛在西安举行",
-      "time": "12-19 20:27",
-      "link": "https://www.chinanews.com.cn/gn/2026/12-19/10751745.shtml",
-      "copy_text": "地球与行星科学前沿及学科发展战略论坛在西安举行\nhttps://www.chinanews.com.cn/gn/2026/12-19/10751745.shtml"
+      "time": "12-21 12:30",
+      "link": "https://www.shx.chinanews.com.cn/news/2026/1221/113136.html",
+      "copy_text": "地球与行星科学前沿及学科发展战略论坛在西安举行\nhttps://www.shx.chinanews.com.cn/news/2026/1221/113136.html"
     },
     {
-      "media": "中国新闻网",
-      "title": "榆林全国摄影大集系列活动启幕",
-      "display_title": "榆林全国摄影大集系列活动启幕",
-      "summary": "榆林全国摄影大集系列活动启幕",
-      "time": "12-19 20:36",
-      "link": "https://www.chinanews.com.cn/tp/hd2011/2026/12-19/1214425.shtml",
-      "copy_text": "榆林全国摄影大集系列活动启幕\nhttps://www.chinanews.com.cn/tp/hd2011/2026/12-19/1214425.shtml"
+      "media": "中国新闻报",
+      "title": "香港青少年走进北京  感受艺术科技交融",
+      "display_title": "香港青少年走进北京  感受艺术科技交融",
+      "summary": "香港青少年走进北京 感受艺术科技交融",
+      "time": "12-21 00:00",
+      "link": "http://epaperres.chinanews.com/epms/article/html/2026/12/21/1584507395055423488.html",
+      "copy_text": "香港青少年走进北京 感受艺术科技交融\nhttp://epaperres.chinanews.com/epms/article/html/2026/12/21/1584507395055423488.html"
     },
     {
       "media": "中国新闻网",
       "title": "“与人民同行”2026年文艺志愿服务成果展演在西安举行",
-      "display_title": "中国新闻网指出陕西文艺志愿服务成果展演见证了文化惠民实践。",
-      "summary": "中国新闻网指出陕西文艺志愿服务成果展演见证了文化惠民实践。 12月20日中国新闻网《“与人民同行”2026年文艺志愿服务成果展演在西安举行》指出，“陕西省图书馆让“兰台书香行”、蒲公英绘本走基层、无障碍观影、“春雨工程”边疆行等项目成为日常，书香浸润社区、校园与边疆。”",
+      "display_title": "“与人民同行”2026年文艺志愿服务成果展演在西安举行",
+      "summary": "“与人民同行”2026年文艺志愿服务成果展演在西安举行",
       "time": "12-20 20:39",
       "link": "https://www.chinanews.com.cn/sh/2026/12-20/10752103.shtml",
-      "copy_text": "中国新闻网指出陕西文艺志愿服务成果展演见证了文化惠民实践。 12月20日中国新闻网《“与人民同行”2026年文艺志愿服务成果展演在西安举行》指出，“陕西省图书馆让“兰台书香行”、蒲公英绘本走基层、无障碍观影、“春雨工程”边疆行等项目成为日常，书香浸润社区、校园与边疆。”\nhttps://www.chinanews.com.cn/sh/2026/12-20/10752103.shtml"
+      "copy_text": "“与人民同行”2026年文艺志愿服务成果展演在西安举行\nhttps://www.chinanews.com.cn/sh/2026/12-20/10752103.shtml"
+    },
+    {
+      "media": "中国新闻网",
+      "title": "岁末杨凌“卖树”忙 仿真植物链装点全球四季",
+      "display_title": "岁末杨凌“卖树”忙 仿真植物链装点全球四季",
+      "summary": "岁末杨凌“卖树”忙 仿真植物链装点全球四季",
+      "time": "12-21 12:37",
+      "link": "https://www.shx.chinanews.com.cn/news/2026/1221/113139.html",
+      "copy_text": "岁末杨凌“卖树”忙 仿真植物链装点全球四季\nhttps://www.shx.chinanews.com.cn/news/2026/1221/113139.html"
     },
     {
       "media": "人民日报",
-      "title": "把创作的根扎进时代和生活（谈艺录）",
-      "display_title": "把创作的根扎进时代和生活（谈艺录）",
-      "summary": "把创作的根扎进时代和生活（谈艺录）",
-      "time": "12-20 00:00",
-      "link": "https://www.peopleapp.com/newspaper/30053811999?date=2026-12-20",
-      "copy_text": "把创作的根扎进时代和生活（谈艺录）\nhttps://www.peopleapp.com/newspaper/30053811999?date=2026-12-20"
+      "title": "把地方故事讲出中国意涵",
+      "display_title": "把地方故事讲出中国意涵",
+      "summary": "把地方故事讲出中国意涵",
+      "time": "12-22 00:00",
+      "link": "https://www.peopleapp.com/newspaper/30053824459?date=2026-12-22",
+      "copy_text": "把地方故事讲出中国意涵\nhttps://www.peopleapp.com/newspaper/30053824459?date=2026-12-22"
+    },
+    {
+      "media": "中国新闻网",
+      "title": "“跨越山河·遇见陕西”——“同心杯”征文及短视频大赛颁奖会在西安举办",
+      "display_title": "“跨越山河·遇见陕西”——“同心杯”征文及短视频大赛颁奖会在西安举办",
+      "summary": "“跨越山河·遇见陕西”——“同心杯”征文及短视频大赛颁奖会在西安举办",
+      "time": "12-21 12:41",
+      "link": "https://www.shx.chinanews.com.cn/news/2026/1221/113140.html",
+      "copy_text": "“跨越山河·遇见陕西”——“同心杯”征文及短视频大赛颁奖会在西安举办\nhttps://www.shx.chinanews.com.cn/news/2026/1221/113140.html"
     },
     {
       "media": "中国经济网",
       "title": "陕西咸阳：袁家村的共富路",
-      "display_title": "中国经济网指出袁家村股份制实践推动了乡村共富。",
-      "summary": "中国经济网指出袁家村股份制实践推动了乡村共富。 12月20日中国经济网《陕西咸阳：袁家村的共富路》指出，“近些年，该村探索把关中民俗生活、乡土技艺、饮食传统转化为可体验、可消费的文旅产品，走出一条独特的乡村振兴之路。2012年起，袁家村从酸奶、醋、面粉等作坊入手推行股份制改造，将集体资产量化到户、村民人人持股，如今已成立32个股份专业合作社，连续多年向村民分红，构建起“全民持股”的利益共同体；推行“一店一品”与原材料闭环供应，以诚信体系破解同质化竞争、保障品质口碑。”",
+      "display_title": "陕西咸阳：袁家村的共富路",
+      "summary": "陕西咸阳：袁家村的共富路",
       "time": "12-20 10:50",
       "link": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261220_3335752.shtml",
-      "copy_text": "中国经济网指出袁家村股份制实践推动了乡村共富。 12月20日中国经济网《陕西咸阳：袁家村的共富路》指出，“近些年，该村探索把关中民俗生活、乡土技艺、饮食传统转化为可体验、可消费的文旅产品，走出一条独特的乡村振兴之路。2012年起，袁家村从酸奶、醋、面粉等作坊入手推行股份制改造，将集体资产量化到户、村民人人持股，如今已成立32个股份专业合作社，连续多年向村民分红，构建起“全民持股”的利益共同体；推行“一店一品”与原材料闭环供应，以诚信体系破解同质化竞争、保障品质口碑。”\nhttp://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261220_3335752.shtml"
+      "copy_text": "陕西咸阳：袁家村的共富路\nhttp://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261220_3335752.shtml"
     },
     {
-      "media": "经济日报",
-      "title": "国产大飞机C919新开上海至澳门航线",
-      "display_title": "国产大飞机C919新开上海至澳门航线",
-      "summary": "国产大飞机C919新开上海至澳门航线",
-      "time": "12-20 00:00",
-      "link": "http://paper.ce.cn/pc/content/202612/20/content_343734.html",
-      "copy_text": "国产大飞机C919新开上海至澳门航线\nhttp://paper.ce.cn/pc/content/202612/20/content_343734.html"
+      "media": "央视网",
+      "title": "[今日环球]陕西：大雁塔逐步回正 地下水超采治理效果显现",
+      "display_title": "[今日环球]陕西：大雁塔逐步回正 地下水超采治理效果显现",
+      "summary": "[今日环球]陕西：大雁塔逐步回正 地下水超采治理效果显现",
+      "time": "12-20 08:58",
+      "link": "https://tv.cctv.com/2026/12/20/VIDEqMogRoRaqheut2p9Z34q261220.shtml",
+      "copy_text": "[今日环球]陕西：大雁塔逐步回正 地下水超采治理效果显现\nhttps://tv.cctv.com/2026/12/20/VIDEqMogRoRaqheut2p9Z34q261220.shtml"
     },
     {
       "media": "中国新闻网",
-      "title": "探访智慧煤矿-陕西陕煤曹家滩矿",
-      "display_title": "探访智慧煤矿-陕西陕煤曹家滩矿",
-      "summary": "探访智慧煤矿-陕西陕煤曹家滩矿",
-      "time": "12-19 21:32",
-      "link": "https://www.chinanews.com.cn/m/tp/hd/2026/1219/183626.shtml",
-      "copy_text": "探访智慧煤矿-陕西陕煤曹家滩矿\nhttps://www.chinanews.com.cn/m/tp/hd/2026/1219/183626.shtml"
+      "title": "北安市“塞北延安・周末艺起来”新时代文明实践公益课堂走进校园",
+      "display_title": "北安市“塞北延安・周末艺起来”新时代文明实践公益课堂走进校园",
+      "summary": "北安市“塞北延安・周末艺起来”新时代文明实践公益课堂走进校园",
+      "time": "12-21 16:28",
+      "link": "https://www.hlj.chinanews.com.cn/hljnews/2026/1221/164797.html",
+      "copy_text": "北安市“塞北延安・周末艺起来”新时代文明实践公益课堂走进校园\nhttps://www.hlj.chinanews.com.cn/hljnews/2026/1221/164797.html"
+    },
+    {
+      "media": "中国青年报",
+      "title": "陕西榆林天泽女篮主场不敌浙江稠州银行 遭遇赛季首场失利",
+      "display_title": "陕西榆林天泽女篮主场不敌浙江稠州银行 遭遇赛季首场失利",
+      "summary": "陕西榆林天泽女篮主场不敌浙江稠州银行 遭遇赛季首场失利",
+      "time": "12-21 00:00",
+      "link": "http://m.cyol.com/gb/tiyu/articles/2026-12/21/content_4wP5Gni26K.html",
+      "copy_text": "陕西榆林天泽女篮主场不敌浙江稠州银行 遭遇赛季首场失利\nhttp://m.cyol.com/gb/tiyu/articles/2026-12/21/content_4wP5Gni26K.html"
+    },
+    {
+      "media": "中国新闻网",
+      "title": "一扫失利阴霾 陕西榆林天泽女篮主场大胜贵州三力",
+      "display_title": "一扫失利阴霾 陕西榆林天泽女篮主场大胜贵州三力",
+      "summary": "一扫失利阴霾 陕西榆林天泽女篮主场大胜贵州三力",
+      "time": "12-21 15:18",
+      "link": "https://www.chinanews.com.cn/ty/2026/12-21/10752364.shtml",
+      "copy_text": "一扫失利阴霾 陕西榆林天泽女篮主场大胜贵州三力\nhttps://www.chinanews.com.cn/ty/2026/12-21/10752364.shtml"
     },
     {
       "media": "人民日报",
@@ -136,13 +217,22 @@
       "copy_text": "航迹向远，服务向暖 东航：便捷化产品让旅程更舒心\nhttps://www.peopleapp.com/newspaper/30053816659?date=2026-12-21"
     },
     {
-      "media": "人民日报",
-      "title": "诗画之中见辋川（读画）",
-      "display_title": "诗画之中见辋川（读画）",
-      "summary": "诗画之中见辋川（读画）",
-      "time": "12-20 00:00",
-      "link": "https://www.peopleapp.com/newspaper/30053812001?date=2026-12-20",
-      "copy_text": "诗画之中见辋川（读画）\nhttps://www.peopleapp.com/newspaper/30053812001?date=2026-12-20"
+      "media": "中国新闻报",
+      "title": "意大利博主瑞丽：想带着网友的好奇再访西藏",
+      "display_title": "意大利博主瑞丽：想带着网友的好奇再访西藏",
+      "summary": "意大利博主瑞丽：想带着网友的好奇再访西藏",
+      "time": "12-21 00:00",
+      "link": "http://epaperres.chinanews.com/epms/article/html/2026/12/21/1584506158205505536.html",
+      "copy_text": "意大利博主瑞丽：想带着网友的好奇再访西藏\nhttp://epaperres.chinanews.com/epms/article/html/2026/12/21/1584506158205505536.html"
+    },
+    {
+      "media": "新华网",
+      "title": "汉中龙头山银装素裹 冬日雪景如画",
+      "display_title": "汉中龙头山银装素裹 冬日雪景如画",
+      "summary": "汉中龙头山银装素裹 冬日雪景如画",
+      "time": "12-21 00:00",
+      "link": "http://sn.news.cn/20261221/025ad901e05d43778f17204bca9fb349/c.html",
+      "copy_text": "汉中龙头山银装素裹 冬日雪景如画\nhttp://sn.news.cn/20261221/025ad901e05d43778f17204bca9fb349/c.html"
     },
     {
       "media": "光明日报",
@@ -155,21 +245,93 @@
     },
     {
       "media": "光明日报",
+      "title": "红星照耀中国｜以科技为笔 书写延安新篇章",
+      "display_title": "红星照耀中国｜以科技为笔 书写延安新篇章",
+      "summary": "红星照耀中国｜以科技为笔 书写延安新篇章",
+      "time": "12-21 00:00",
+      "link": "https://digital.gmw.cn/2026-12/21/content_39163786.htm",
+      "copy_text": "红星照耀中国｜以科技为笔 书写延安新篇章\nhttps://digital.gmw.cn/2026-12/21/content_39163786.htm"
+    },
+    {
+      "media": "央视网",
+      "title": "跟着习爷爷学在纪念馆｜第九集 加油，到陕北去！",
+      "display_title": "跟着习爷爷学在纪念馆｜第九集 加油，到陕北去！",
+      "summary": "跟着习爷爷学在纪念馆｜第九集 加油，到陕北去！",
+      "time": "12-21 08:00",
+      "link": "https://news.cctv.com/2026/12/21/ARTI9pjsyEjGfD6hxAXxR1kg261220.shtml",
+      "copy_text": "跟着习爷爷学在纪念馆｜第九集 加油，到陕北去！\nhttps://news.cctv.com/2026/12/21/ARTI9pjsyEjGfD6hxAXxR1kg261220.shtml"
+    },
+    {
+      "media": "央视网",
+      "title": "西安警方通报：涉中金相关信息不实",
+      "display_title": "西安警方通报：涉中金相关信息不实",
+      "summary": "西安警方通报：涉中金相关信息不实",
+      "time": "12-21 11:11",
+      "link": "https://news.cctv.com/2026/12/21/ARTIIilieKcct9waEqBwtL9p261221.shtml",
+      "copy_text": "西安警方通报：涉中金相关信息不实\nhttps://news.cctv.com/2026/12/21/ARTIIilieKcct9waEqBwtL9p261221.shtml"
+    },
+    {
+      "media": "央视网",
+      "title": "《传世书院》 20261220 关中书院 关学传薪",
+      "display_title": "《传世书院》 20261220 关中书院 关学传薪",
+      "summary": "《传世书院》 20261220 关中书院 关学传薪",
+      "time": "12-20 22:40",
+      "link": "https://tv.cctv.com/2026/12/20/VIDEYAhZAK2uC62SgBaIZxB0261220.shtml",
+      "copy_text": "《传世书院》 20261220 关中书院 关学传薪\nhttps://tv.cctv.com/2026/12/20/VIDEYAhZAK2uC62SgBaIZxB0261220.shtml"
+    },
+    {
+      "media": "光明日报",
+      "title": "推动乡土文化活态传承",
+      "display_title": "推动乡土文化活态传承",
+      "summary": "推动乡土文化活态传承",
+      "time": "12-22 00:00",
+      "link": "https://epaper.gmw.cn/gmrb/html/content/202612/22/content_33586.html",
+      "copy_text": "推动乡土文化活态传承\nhttps://epaper.gmw.cn/gmrb/html/content/202612/22/content_33586.html"
+    },
+    {
+      "media": "光明日报",
+      "title": "青春接力 非遗新生",
+      "display_title": "青春接力 非遗新生",
+      "summary": "青春接力 非遗新生",
+      "time": "12-22 00:00",
+      "link": "https://epaper.gmw.cn/gmrb/html/content/202612/22/content_33599.html",
+      "copy_text": "青春接力 非遗新生\nhttps://epaper.gmw.cn/gmrb/html/content/202612/22/content_33599.html"
+    },
+    {
+      "media": "光明日报",
+      "title": "司法部举办全国普法志愿服务规范化建设培训班",
+      "display_title": "司法部举办全国普法志愿服务规范化建设培训班",
+      "summary": "司法部举办全国普法志愿服务规范化建设培训班",
+      "time": "12-22 00:00",
+      "link": "https://epaper.gmw.cn/gmrb/html/content/202612/22/content_33608.html",
+      "copy_text": "司法部举办全国普法志愿服务规范化建设培训班\nhttps://epaper.gmw.cn/gmrb/html/content/202612/22/content_33608.html"
+    },
+    {
+      "media": "光明日报",
+      "title": "“让孩子多睡会儿”如何稳稳落地",
+      "display_title": "“让孩子多睡会儿”如何稳稳落地",
+      "summary": "“让孩子多睡会儿”如何稳稳落地",
+      "time": "12-22 00:00",
+      "link": "https://epaper.gmw.cn/gmrb/html/content/202612/22/content_33587.html",
+      "copy_text": "“让孩子多睡会儿”如何稳稳落地\nhttps://epaper.gmw.cn/gmrb/html/content/202612/22/content_33587.html"
+    },
+    {
+      "media": "光明日报",
+      "title": "教师培训后,如何真正“学以致用”",
+      "display_title": "教师培训后,如何真正“学以致用”",
+      "summary": "教师培训后,如何真正“学以致用”",
+      "time": "12-22 00:00",
+      "link": "https://epaper.gmw.cn/gmrb/html/content/202612/22/content_33558.html",
+      "copy_text": "教师培训后,如何真正“学以致用”\nhttps://epaper.gmw.cn/gmrb/html/content/202612/22/content_33558.html"
+    },
+    {
+      "media": "光明日报",
       "title": "重庆巴南：赛演经济让远方的客人“留下来”",
       "display_title": "重庆巴南：赛演经济让远方的客人“留下来”",
       "summary": "重庆巴南：赛演经济让远方的客人“留下来”",
       "time": "12-21 00:00",
       "link": "https://epaper.gmw.cn/gmrb/html/content/202612/21/content_33473.html",
       "copy_text": "重庆巴南：赛演经济让远方的客人“留下来”\nhttps://epaper.gmw.cn/gmrb/html/content/202612/21/content_33473.html"
-    },
-    {
-      "media": "光明日报",
-      "title": "让昆仑研究从地望之辩走向文化之探",
-      "display_title": "让昆仑研究从地望之辩走向文化之探",
-      "summary": "让昆仑研究从地望之辩走向文化之探",
-      "time": "12-21 00:00",
-      "link": "https://epaper.gmw.cn/gmrb/html/content/202612/21/content_33419.html",
-      "copy_text": "让昆仑研究从地望之辩走向文化之探\nhttps://epaper.gmw.cn/gmrb/html/content/202612/21/content_33419.html"
     },
     {
       "media": "光明日报",
@@ -190,49 +352,22 @@
       "copy_text": "中国古代从严治吏的历史经验及其当代价值\nhttps://epaper.gmw.cn/gmrb/html/content/202612/21/content_33439.html"
     },
     {
-      "media": "经济日报",
-      "title": "吃中餐 品文化 知中国",
-      "display_title": "吃中餐 品文化 知中国",
-      "summary": "吃中餐 品文化 知中国",
-      "time": "12-20 00:00",
-      "link": "http://paper.ce.cn/pc/content/202612/20/content_343743.html",
-      "copy_text": "吃中餐 品文化 知中国\nhttp://paper.ce.cn/pc/content/202612/20/content_343743.html"
-    },
-    {
-      "media": "经济日报",
-      "title": "红土生金",
-      "display_title": "红土生金",
-      "summary": "红土生金",
-      "time": "12-20 00:00",
-      "link": "http://paper.ce.cn/pc/content/202612/20/content_343755.html",
-      "copy_text": "红土生金\nhttp://paper.ce.cn/pc/content/202612/20/content_343755.html"
-    },
-    {
       "media": "光明日报",
-      "title": "赓续红色根脉 夯实建军之本",
-      "display_title": "赓续红色根脉 夯实建军之本",
-      "summary": "赓续红色根脉 夯实建军之本",
-      "time": "12-20 00:00",
-      "link": "https://epaper.gmw.cn/gmrb/html/content/202612/20/content_33389.html",
-      "copy_text": "赓续红色根脉 夯实建军之本\nhttps://epaper.gmw.cn/gmrb/html/content/202612/20/content_33389.html"
+      "title": "让昆仑研究从地望之辩走向文化之探",
+      "display_title": "让昆仑研究从地望之辩走向文化之探",
+      "summary": "让昆仑研究从地望之辩走向文化之探",
+      "time": "12-21 00:00",
+      "link": "https://epaper.gmw.cn/gmrb/html/content/202612/21/content_33419.html",
+      "copy_text": "让昆仑研究从地望之辩走向文化之探\nhttps://epaper.gmw.cn/gmrb/html/content/202612/21/content_33419.html"
     },
     {
-      "media": "光明日报",
-      "title": "写意山河 时代心声",
-      "display_title": "写意山河 时代心声",
-      "summary": "写意山河 时代心声",
-      "time": "12-20 00:00",
-      "link": "https://epaper.gmw.cn/gmrb/html/content/202612/20/content_33414.html",
-      "copy_text": "写意山河 时代心声\nhttps://epaper.gmw.cn/gmrb/html/content/202612/20/content_33414.html"
-    },
-    {
-      "media": "光明日报",
-      "title": "群星璀璨 归融一体",
-      "display_title": "群星璀璨 归融一体",
-      "summary": "群星璀璨 归融一体",
-      "time": "12-20 00:00",
-      "link": "https://epaper.gmw.cn/gmrb/html/content/202612/20/content_33403.html",
-      "copy_text": "群星璀璨 归融一体\nhttps://epaper.gmw.cn/gmrb/html/content/202612/20/content_33403.html"
+      "media": "中国青年报",
+      "title": "体教融合试点三年 中国足球静待“西部花开”",
+      "display_title": "体教融合试点三年 中国足球静待“西部花开”",
+      "summary": "体教融合试点三年 中国足球静待“西部花开”",
+      "time": "12-22 00:00",
+      "link": "https://zqb.cyol.com/pc/content/202612/22/content_434500.html",
+      "copy_text": "体教融合试点三年 中国足球静待“西部花开”\nhttps://zqb.cyol.com/pc/content/202612/22/content_434500.html"
     },
     {
       "media": "中国青年报",
@@ -242,6 +377,24 @@
       "time": "12-21 00:00",
       "link": "https://zqb.cyol.com/pc/content/202612/21/content_434435.html",
       "copy_text": "当孩子开始向AI倾诉心事\nhttps://zqb.cyol.com/pc/content/202612/21/content_434435.html"
+    },
+    {
+      "media": "中国新闻报",
+      "title": "一趟慢火车51小时“串起”十省份中华美味",
+      "display_title": "一趟慢火车51小时“串起”十省份中华美味",
+      "summary": "一趟慢火车51小时“串起”十省份中华美味",
+      "time": "12-21 00:00",
+      "link": "http://epaperres.chinanews.com/epms/article/html/2026/12/21/1584513448522420224.html",
+      "copy_text": "一趟慢火车51小时“串起”十省份中华美味\nhttp://epaperres.chinanews.com/epms/article/html/2026/12/21/1584513448522420224.html"
+    },
+    {
+      "media": "中国经济网",
+      "title": "咸阳新一届市委常委简历(书记冷劲松 副书记贾珉亮、于震)",
+      "display_title": "咸阳新一届市委常委简历(书记冷劲松 副书记贾珉亮、于震)",
+      "summary": "咸阳新一届市委常委简历(书记冷劲松 副书记贾珉亮、于震)",
+      "time": "12-21 13:52",
+      "link": "http://district.ce.cn/newarea/sddy/202612/t20261221_3336594.shtml",
+      "copy_text": "咸阳新一届市委常委简历(书记冷劲松 副书记贾珉亮、于震)\nhttp://district.ce.cn/newarea/sddy/202612/t20261221_3336594.shtml"
     },
     {
       "media": "中国经济网",
@@ -255,6 +408,51 @@
   ],
   "top10": [
     {
+      "media": "经济日报",
+      "title": "“磨刀石”里榨出油",
+      "display_title": "经济日报指出长庆油田陇东压裂试验推动致密油气提产增效。",
+      "summary": "经济日报指出长庆油田陇东压裂试验推动致密油气提产增效。 12月22日经济日报《“磨刀石”里榨出油》指出，“丁雪峰表示，这一发现证实了白豹地区页岩油有着可观的勘探潜力，也为陕北页岩油储量落地提速提供了有力支撑。”",
+      "time": "12-22 00:00",
+      "link": "http://paper.ce.cn/pc/content/202612/22/content_343861.html",
+      "copy_text": "经济日报指出长庆油田陇东压裂试验推动致密油气提产增效。 12月22日经济日报《“磨刀石”里榨出油》指出，“丁雪峰表示，这一发现证实了白豹地区页岩油有着可观的勘探潜力，也为陕北页岩油储量落地提速提供了有力支撑。”\nhttp://paper.ce.cn/pc/content/202612/22/content_343861.html"
+    },
+    {
+      "media": "光明日报",
+      "title": "“西迁精神”成为立德树人的“必修课”",
+      "display_title": "光明日报指出西安交大西迁博物馆见证了西迁精神育人实践。",
+      "summary": "光明日报指出西安交大西迁博物馆见证了西迁精神育人实践。 12月22日光明日报《“西迁精神”成为立德树人的“必修课”》指出，“西安交大党委书记吴国生表示，学校将继续深入推进“四全育人”“五育并举”，着力培养担当民族复兴大任的时代新人。”",
+      "time": "12-22 00:00",
+      "link": "https://epaper.gmw.cn/gmrb/html/content/202612/22/content_33543.html",
+      "copy_text": "光明日报指出西安交大西迁博物馆见证了西迁精神育人实践。 12月22日光明日报《“西迁精神”成为立德树人的“必修课”》指出，“西安交大党委书记吴国生表示，学校将继续深入推进“四全育人”“五育并举”，着力培养担当民族复兴大任的时代新人。”\nhttps://epaper.gmw.cn/gmrb/html/content/202612/22/content_33543.html"
+    },
+    {
+      "media": "中国新闻网",
+      "title": "陕西—中亚人工智能产业应用合作平台对接活动在西安举办",
+      "display_title": "中国新闻网指出陕西中亚人工智能对接活动推动了产业应用合作。",
+      "summary": "中国新闻网指出陕西中亚人工智能对接活动推动了产业应用合作。 12月21日中国新闻网《陕西—中亚人工智能产业应用合作平台对接活动在西安举办》指出，“据悉，此次活动依托中国—中亚实业家委员会合作机制，聚焦人工智能赋能实体经济，搭建陕西与中亚人工智能产业应用务实对话平台。参会各方深入交流、积极探寻合作契机，推动陕西人工智能技术方案、应用成果与中亚市场场景需求精准对接。”",
+      "time": "12-21 12:55",
+      "link": "https://www.shx.chinanews.com.cn/news/2026/1221/113146.html",
+      "copy_text": "中国新闻网指出陕西中亚人工智能对接活动推动了产业应用合作。 12月21日中国新闻网《陕西—中亚人工智能产业应用合作平台对接活动在西安举办》指出，“据悉，此次活动依托中国—中亚实业家委员会合作机制，聚焦人工智能赋能实体经济，搭建陕西与中亚人工智能产业应用务实对话平台。参会各方深入交流、积极探寻合作契机，推动陕西人工智能技术方案、应用成果与中亚市场场景需求精准对接。”\nhttps://www.shx.chinanews.com.cn/news/2026/1221/113146.html"
+    },
+    {
+      "media": "央广网",
+      "title": "陕西：聚力建设“好房子”，托举三秦百姓安居梦",
+      "display_title": "央广网指出陕西“好房子”建设推动了三秦百姓安居梦。",
+      "summary": "央广网指出陕西“好房子”建设推动了三秦百姓安居梦。 12月21日央广网《陕西：聚力建设“好房子”，托举三秦百姓安居梦》指出，“陕西省将持续深耕住房品质提升，以“好房子”建设为抓手，把民生温度融入住宅建设全链条，让安居之光照亮三秦百姓幸福家园。”",
+      "time": "12-21 00:00",
+      "link": "https://house.cnr.cn/kcb/20261221/t20261221_527910931.shtml",
+      "copy_text": "央广网指出陕西“好房子”建设推动了三秦百姓安居梦。 12月21日央广网《陕西：聚力建设“好房子”，托举三秦百姓安居梦》指出，“陕西省将持续深耕住房品质提升，以“好房子”建设为抓手，把民生温度融入住宅建设全链条，让安居之光照亮三秦百姓幸福家园。”\nhttps://house.cnr.cn/kcb/20261221/t20261221_527910931.shtml"
+    },
+    {
+      "media": "人民网",
+      "title": "“李静训和她的时代”展览亮相西安碑林",
+      "display_title": "人民网指出李静训和她的时代展览见证了北朝至隋代考古成果。",
+      "summary": "人民网指出李静训和她的时代展览见证了北朝至隋代考古成果。 12月21日人民网《“李静训和她的时代”展览亮相西安碑林》指出，“12月20日，观众在西安碑林博物馆参观“李静训和她的时代（西安站）”展览展出的青釉四系莲花尊。”",
+      "time": "12-21 00:00",
+      "link": "http://pic.people.com.cn/n1/2026/1221/c1016-40854865.html",
+      "copy_text": "人民网指出李静训和她的时代展览见证了北朝至隋代考古成果。 12月21日人民网《“李静训和她的时代”展览亮相西安碑林》指出，“12月20日，观众在西安碑林博物馆参观“李静训和她的时代（西安站）”展览展出的青釉四系莲花尊。”\nhttp://pic.people.com.cn/n1/2026/1221/c1016-40854865.html"
+    },
+    {
       "media": "光明日报",
       "title": "西安理工大学：深耕水利旱区科研 服务边疆生态发展",
       "display_title": "光明日报指出西安理工大学旱区水利科研见证了服务边疆生态发展。",
@@ -267,58 +465,71 @@
       "media": "中国新闻网",
       "title": "香港师生走读西安 沉浸式感受秦文明魅力",
       "display_title": "中国新闻网指出香港师生走读西安见证了秦文明魅力。",
-      "summary": "中国新闻网指出香港师生走读西安见证了秦文明魅力。 12月20日中国新闻网《香港师生走读西安 沉浸式感受秦文明魅力》指出，“近日，来自香港13所中学的140余位师生走进西安，参与以“艺术科技”为主题的“缔造未来”青少年创新发展项目“祖国探索之旅”，沉浸式感受历史文化与艺术科技的创新融合。”",
-      "time": "12-20 20:38",
-      "link": "https://www.chinanews.com.cn/sh/2026/12-20/10752089.shtml",
-      "copy_text": "中国新闻网指出香港师生走读西安见证了秦文明魅力。 12月20日中国新闻网《香港师生走读西安 沉浸式感受秦文明魅力》指出，“近日，来自香港13所中学的140余位师生走进西安，参与以“艺术科技”为主题的“缔造未来”青少年创新发展项目“祖国探索之旅”，沉浸式感受历史文化与艺术科技的创新融合。”\nhttps://www.chinanews.com.cn/sh/2026/12-20/10752089.shtml"
+      "summary": "中国新闻网指出香港师生走读西安见证了秦文明魅力。 12月21日中国新闻网《香港师生走读西安 沉浸式感受秦文明魅力》指出，“近日，来自香港13所中学的140余位师生走进西安，参与以“艺术科技”为主题的“缔造未来”青少年创新发展项目“祖国探索之旅”，沉浸式感受历史文化与艺术科技的创新融合。”",
+      "time": "12-21 12:50",
+      "link": "https://www.shx.chinanews.com.cn/news/2026/1221/113143.html",
+      "copy_text": "中国新闻网指出香港师生走读西安见证了秦文明魅力。 12月21日中国新闻网《香港师生走读西安 沉浸式感受秦文明魅力》指出，“近日，来自香港13所中学的140余位师生走进西安，参与以“艺术科技”为主题的“缔造未来”青少年创新发展项目“祖国探索之旅”，沉浸式感受历史文化与艺术科技的创新融合。”\nhttps://www.shx.chinanews.com.cn/news/2026/1221/113143.html"
     },
     {
       "media": "中国青年报",
       "title": "从“价值透镜”中看懂“人民性”",
-      "display_title": "中国青年报指出西安交大思政课实践反映了以人民为中心的价值导向。",
-      "summary": "中国青年报指出西安交大思政课实践反映了以人民为中心的价值导向。 12月21日中国青年报《从“价值透镜”中看懂“人民性”》指出，“在西安交通大学，理工科学生不在少数，他们大多受过严格的工程训练，习惯用参数、模型、约束条件看问题。很多学生重证据、重因果、重验证，但是在对抽象理论的理解上存在不足。”",
+      "display_title": "中国青年报指出西安交大思政课实践推动了以人民为中心的价值引领。",
+      "summary": "中国青年报指出西安交大思政课实践推动了以人民为中心的价值引领。 12月21日中国青年报《从“价值透镜”中看懂“人民性”》指出，“在西安交通大学，理工科学生不在少数，他们大多受过严格的工程训练，习惯用参数、模型、约束条件看问题。很多学生重证据、重因果、重验证，但是在对抽象理论的理解上存在不足。”",
       "time": "12-21 00:00",
       "link": "https://zqb.cyol.com/pc/content/202612/21/content_434460.html",
-      "copy_text": "中国青年报指出西安交大思政课实践反映了以人民为中心的价值导向。 12月21日中国青年报《从“价值透镜”中看懂“人民性”》指出，“在西安交通大学，理工科学生不在少数，他们大多受过严格的工程训练，习惯用参数、模型、约束条件看问题。很多学生重证据、重因果、重验证，但是在对抽象理论的理解上存在不足。”\nhttps://zqb.cyol.com/pc/content/202612/21/content_434460.html"
-    },
-    {
-      "media": "中国新闻网",
-      "title": "“与人民同行”2026年文艺志愿服务成果展演在西安举行",
-      "display_title": "中国新闻网指出陕西文艺志愿服务成果展演见证了文化惠民实践。",
-      "summary": "中国新闻网指出陕西文艺志愿服务成果展演见证了文化惠民实践。 12月20日中国新闻网《“与人民同行”2026年文艺志愿服务成果展演在西安举行》指出，“陕西省图书馆让“兰台书香行”、蒲公英绘本走基层、无障碍观影、“春雨工程”边疆行等项目成为日常，书香浸润社区、校园与边疆。”",
-      "time": "12-20 20:39",
-      "link": "https://www.chinanews.com.cn/sh/2026/12-20/10752103.shtml",
-      "copy_text": "中国新闻网指出陕西文艺志愿服务成果展演见证了文化惠民实践。 12月20日中国新闻网《“与人民同行”2026年文艺志愿服务成果展演在西安举行》指出，“陕西省图书馆让“兰台书香行”、蒲公英绘本走基层、无障碍观影、“春雨工程”边疆行等项目成为日常，书香浸润社区、校园与边疆。”\nhttps://www.chinanews.com.cn/sh/2026/12-20/10752103.shtml"
-    },
-    {
-      "media": "中国经济网",
-      "title": "陕西咸阳：袁家村的共富路",
-      "display_title": "中国经济网指出袁家村股份制实践推动了乡村共富。",
-      "summary": "中国经济网指出袁家村股份制实践推动了乡村共富。 12月20日中国经济网《陕西咸阳：袁家村的共富路》指出，“近些年，该村探索把关中民俗生活、乡土技艺、饮食传统转化为可体验、可消费的文旅产品，走出一条独特的乡村振兴之路。2012年起，袁家村从酸奶、醋、面粉等作坊入手推行股份制改造，将集体资产量化到户、村民人人持股，如今已成立32个股份专业合作社，连续多年向村民分红，构建起“全民持股”的利益共同体；推行“一店一品”与原材料闭环供应，以诚信体系破解同质化竞争、保障品质口碑。”",
-      "time": "12-20 10:50",
-      "link": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261220_3335752.shtml",
-      "copy_text": "中国经济网指出袁家村股份制实践推动了乡村共富。 12月20日中国经济网《陕西咸阳：袁家村的共富路》指出，“近些年，该村探索把关中民俗生活、乡土技艺、饮食传统转化为可体验、可消费的文旅产品，走出一条独特的乡村振兴之路。2012年起，袁家村从酸奶、醋、面粉等作坊入手推行股份制改造，将集体资产量化到户、村民人人持股，如今已成立32个股份专业合作社，连续多年向村民分红，构建起“全民持股”的利益共同体；推行“一店一品”与原材料闭环供应，以诚信体系破解同质化竞争、保障品质口碑。”\nhttp://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261220_3335752.shtml"
+      "copy_text": "中国青年报指出西安交大思政课实践推动了以人民为中心的价值引领。 12月21日中国青年报《从“价值透镜”中看懂“人民性”》指出，“在西安交通大学，理工科学生不在少数，他们大多受过严格的工程训练，习惯用参数、模型、约束条件看问题。很多学生重证据、重因果、重验证，但是在对抽象理论的理解上存在不足。”\nhttps://zqb.cyol.com/pc/content/202612/21/content_434460.html"
     }
   ],
   "rss_candidates": [
     {
-      "media": "人民日报",
-      "title": "《西安市知识产权保护和促进条例》版权专场宣传活动举行",
-      "display_title": "《西安市知识产权保护和促进条例》版权专场宣传活动举行",
-      "summary": "《西安市知识产权保护和促进条例》版权专场宣传活动举行",
-      "time": "12-19 14:00",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOck1oQ1dVZGJidENCcDIzYWgxX3pVU211SWVvMzVreVFBNGJXOFpBUV9vMGM4emlIYUY2Z2pGRXJSLVhnQTAzRE1CMUFtOW93bGpNaFlUa3lTNWRtM3ZBQm9PYlV0Szc2QldRNFhJWDFCaGNLN0NsMUtfTWt4NkRsVG1R?oc=5",
-      "copy_text": "《西安市知识产权保护和促进条例》版权专场宣传活动举行\nhttps://news.google.com/rss/articles/CBMiggFBVV95cUxOck1oQ1dVZGJidENCcDIzYWgxX3pVU211SWVvMzVreVFBNGJXOFpBUV9vMGM4emlIYUY2Z2pGRXJSLVhnQTAzRE1CMUFtOW93bGpNaFlUa3lTNWRtM3ZBQm9PYlV0Szc2QldRNFhJWDFCaGNLN0NsMUtfTWt4NkRsVG1R?oc=5",
+      "media": "人民网",
+      "title": "“李静训和她的时代”展览亮相西安碑林",
+      "display_title": "“李静训和她的时代”展览亮相西安碑林",
+      "summary": "“李静训和她的时代”展览亮相西安碑林",
+      "time": "12-21 00:00",
+      "link": "http://pic.people.com.cn/n1/2026/1221/c1016-40854865.html",
+      "copy_text": "“李静训和她的时代”展览亮相西安碑林\nhttp://pic.people.com.cn/n1/2026/1221/c1016-40854865.html",
+      "excerpt": "“李静训和她的时代”展览亮相西安碑林--图片频道--人民网\n打开\n网站首页 党网·时政 经济·科技 社会·法治 文旅·体育 健康·生活 观点 访谈 国际 军事 大湾区 台湾 视频 图片 教育\n登录 注册\n退出\n登录人民网通行证 立即注册\n记住登录状态\n忘记密码？\n人民网 >> 图片频道\n“李静训和她的时代”展览亮相西安碑林\n【查看原图】\n12月20日，观众在西安碑林博物馆参观“李静训和她的时代（西安站）”展览展出的青釉四系莲花尊。\n1 2 3 4 5 6 7 8 9 10 11 12 13 下一页\n来源： 新华社 2026年12月21日08:44\n12月20日，“李静训和她的时代（西安站）”展览在西安碑林博物馆开展。本次西安站展览依托中国国家博物馆原创展览“李静训和她的时代”，展出国博藏李静训墓出土文物及同时代重要文物计220件（组），同时遴选陕西、宁夏、河南、江苏等地15家文博单位珍贵文物。展览共展出520余件（组）文物，涵盖近70年来北朝至隋代的重要考古成果。\n新华社记者 李一博 摄\n(责编：陈悦、常雪梅)\n相关图集\n“李静训和她的时代”展览亮相西安碑林\n广西南宁：欢庆侗年\n安徽芜湖：除冰扫雪保畅通\n我国自研第三代“雪豹”轮式车首次登陆南极\n肯尼亚国家图书馆中国书屋启用\n重庆：冰天雪地护林忙\n山东青岛：“向阳红01”号科考船顺利返航\n安徽阜阳：采收胡萝卜\n甘肃山丹马场：踏雪转场\n江苏南京：白鹭洲灯会亮灯迎客\n查看更多\n人 民 网 股 份 有 限 公 司 版 权 所 有 ，未 经 书 面 授 权 禁 止 使 用\nCopyright © 1997-2026 by www.people.com.cn. all rights reserved\n分享到：\n推荐阅读\n打开客户端体验更多服务\n打开\n即将为您切换为高清横图模式\n丰厚的搜分红反对搜凤凰博你凡事都if噢ID是非农户佛第三方后端收费以后少花费都是发的司法建瓯盘粉红色东方红大厦丰厚的搜分红\n丰厚的搜分红反对搜凤凰博你凡事都if噢ID是非农户佛第三方后端收费以后少花费都是发的司法建瓯盘粉红色东方红大厦丰厚的搜分红",
+      "verified": true
+    },
+    {
+      "media": "人民网",
+      "title": "“李静训和她的时代（西安站）”展览开幕【8】",
+      "display_title": "“李静训和她的时代（西安站）”展览开幕【8】",
+      "summary": "“李静训和她的时代（西安站）”展览开幕【8】",
+      "time": "12-20 14:14",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBVekhiTXhMeUp6aGtmcUpQV2VISUwtRzhYTzI1WWRTTkMzOEJTM3gyRlBSdUduREI0bV8wcnM1TWUxamJCWHZjQzVUejBaZXdzOUpuN2lkcDgwclB1bW5yUXFNWkpDUXJkQTY2Qg?oc=5",
+      "copy_text": "“李静训和她的时代（西安站）”展览开幕【8】\nhttps://news.google.com/rss/articles/CBMibEFVX3lxTFBVekhiTXhMeUp6aGtmcUpQV2VISUwtRzhYTzI1WWRTTkMzOEJTM3gyRlBSdUduREI0bV8wcnM1TWUxamJCWHZjQzVUejBaZXdzOUpuN2lkcDgwclB1bW5yUXFNWkpDUXJkQTY2Qg?oc=5",
       "verified": false
     },
     {
       "media": "人民网",
-      "title": "“李静训和她的时代（西安站）”展览开幕",
-      "display_title": "“李静训和她的时代（西安站）”展览开幕",
-      "summary": "“李静训和她的时代（西安站）”展览开幕",
-      "time": "12-20 14:14",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9lMUg1TWk3SUY3NWppSVUza21tZWpZSUxUdFEzaUtzeVFQc204MHFaTE1IeUQ2VFRvc29yYlkwZ1pTVTF1ZVdoTEd6Wl9NcTNjc0ljeWZTNXFqc3BfaXQ2dU1NRnBvbl9Icnc?oc=5",
-      "copy_text": "“李静训和她的时代（西安站）”展览开幕\nhttps://news.google.com/rss/articles/CBMiakFVX3lxTE9lMUg1TWk3SUY3NWppSVUza21tZWpZSUxUdFEzaUtzeVFQc204MHFaTE1IeUQ2VFRvc29yYlkwZ1pTVTF1ZVdoTEd6Wl9NcTNjc0ljeWZTNXFqc3BfaXQ2dU1NRnBvbl9Icnc?oc=5",
+      "title": "陕西西安： 秦岭大熊猫雪后享暖阳",
+      "display_title": "陕西西安： 秦岭大熊猫雪后享暖阳",
+      "summary": "陕西西安： 秦岭大熊猫雪后享暖阳",
+      "time": "12-20 23:04",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1oZVh4YUtaN3dWeHR5SDRieVM0ZjIzWG9MbGtKbUpELUU0Z3ZScWIwU1p5dktnUUl0cTc3aE9jWFlfOGd5TFhiRTNOeTNKbW9rMERKUTdCbUZZaExPMVFJZVdvS2xMMHU4Z3RVRVcxZw?oc=5",
+      "copy_text": "陕西西安： 秦岭大熊猫雪后享暖阳\nhttps://news.google.com/rss/articles/CBMib0FVX3lxTE1oZVh4YUtaN3dWeHR5SDRieVM0ZjIzWG9MbGtKbUpELUU0Z3ZScWIwU1p5dktnUUl0cTc3aE9jWFlfOGd5TFhiRTNOeTNKbW9rMERKUTdCbUZZaExPMVFJZVdvS2xMMHU4Z3RVRVcxZw?oc=5",
+      "verified": false
+    },
+    {
+      "media": "人民网",
+      "title": "宝塔山下 遇见延安精气神",
+      "display_title": "宝塔山下 遇见延安精气神",
+      "summary": "宝塔山下 遇见延安精气神",
+      "time": "12-21 09:14",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE91QUZHV3B0WThJTTlpTFB5eTFRV0EyTlFrU3JhdUt5QzBRclBaREZtaHF1VnBZVThRSUdibG9VSG5rU2pQTDJvVUFSQ1lnWXp6OUFfMkpYdUhxLUZPaEFodUhoLVkxM0xR?oc=5",
+      "copy_text": "宝塔山下 遇见延安精气神\nhttps://news.google.com/rss/articles/CBMiaEFVX3lxTE91QUZHV3B0WThJTTlpTFB5eTFRV0EyTlFrU3JhdUt5QzBRclBaREZtaHF1VnBZVThRSUdibG9VSG5rU2pQTDJvVUFSQ1lnWXp6OUFfMkpYdUhxLUZPaEFodUhoLVkxM0xR?oc=5",
+      "verified": false
+    },
+    {
+      "media": "人民网",
+      "title": "西安理工大学：深耕水利旱区科研 服务边疆生态发展",
+      "display_title": "西安理工大学：深耕水利旱区科研 服务边疆生态发展",
+      "summary": "西安理工大学：深耕水利旱区科研 服务边疆生态发展",
+      "time": "12-21 09:33",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBDSWNnV0gyNDN1LTZsYl9FNjNuNWV5Q1c2cHF1dnlnRDd1dlp4dVFhTUdnWkxvZnlkdlhlTTFTSG94UkViVlNDdjdURnNaZHJmVGRtc1pUNlFEQkhtTWNfVDdNT3l3TEVn?oc=5",
+      "copy_text": "西安理工大学：深耕水利旱区科研 服务边疆生态发展\nhttps://news.google.com/rss/articles/CBMiaEFVX3lxTFBDSWNnV0gyNDN1LTZsYl9FNjNuNWV5Q1c2cHF1dnlnRDd1dlp4dVFhTUdnWkxvZnlkdlhlTTFTSG94UkViVlNDdjdURnNaZHJmVGRtc1pUNlFEQkhtTWNfVDdNT3l3TEVn?oc=5",
       "verified": false
     },
     {
@@ -332,34 +543,80 @@
       "verified": false
     },
     {
-      "media": "人民网",
-      "title": "《解放日报》：记录西安事变全过程--党史",
-      "display_title": "《解放日报》：记录西安事变全过程--党史",
-      "summary": "《解放日报》：记录西安事变全过程--党史",
-      "time": "12-19 09:08",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5LMmdOaTNFNlBUWjRyMnNYNVFFR1dHdi1fQmtCLXdMTjJ2ZnVlb3pkd3QzM3VpR3JWbDhVeFU2UjNHZDBHcWhSN2V6MEl6ZEkyemtQUUVWMnJZQWhSZ0llNGRDc1A4TkFOaG5lSg?oc=5",
-      "copy_text": "《解放日报》：记录西安事变全过程--党史\nhttps://news.google.com/rss/articles/CBMibEFVX3lxTE5LMmdOaTNFNlBUWjRyMnNYNVFFR1dHdi1fQmtCLXdMTjJ2ZnVlb3pkd3QzM3VpR3JWbDhVeFU2UjNHZDBHcWhSN2V6MEl6ZEkyemtQUUVWMnJZQWhSZ0llNGRDc1A4TkFOaG5lSg?oc=5",
+      "media": "新华网",
+      "title": "西安：千年传承文脉绵长，古今交融活力澎湃",
+      "display_title": "西安：千年传承文脉绵长，古今交融活力澎湃",
+      "summary": "西安：千年传承文脉绵长，古今交融活力澎湃",
+      "time": "12-21 19:37",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQRDBMM1VqUEZnYXBFeVhuR21FOWk5MUstcGg5d3hLbk5VZzJsMlZOai12NVd3ZVdvZFBYOXhNa2V0RVlLSHNFb2J2R081QjNIZG9RN0p5ZWpNUUNLUnJIc2JJVm1KMi1LR0FLRHdubnk3LWxvbFFqRGpwREJBeVIzZnRZUQ?oc=5",
+      "copy_text": "西安：千年传承文脉绵长，古今交融活力澎湃\nhttps://news.google.com/rss/articles/CBMigwFBVV95cUxQRDBMM1VqUEZnYXBFeVhuR21FOWk5MUstcGg5d3hLbk5VZzJsMlZOai12NVd3ZVdvZFBYOXhNa2V0RVlLSHNFb2J2R081QjNIZG9RN0p5ZWpNUUNLUnJIc2JJVm1KMi1LR0FLRHdubnk3LWxvbFFqRGpwREJBeVIzZnRZUQ?oc=5",
       "verified": false
     },
     {
       "media": "新华网",
-      "title": "郝光耀当选铜川市委书记",
-      "display_title": "郝光耀当选铜川市委书记",
-      "summary": "郝光耀当选铜川市委书记",
-      "time": "12-19 12:34",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQV2MzZWY4T1VtajlzV0FEakxDanVyaE92WGVjOEpLcTZuaXNEYUZrMjVmR05CbXBEN2R1elVHWHhiWVNiSm9CdzJIbVBtWno5X3A4TmpCMGwxRi1KVC1sbWtLN3l6Tk85cENaN18tVTFGcHM2UDdzQ2I0YjNNVTRqcnZQVQ?oc=5",
-      "copy_text": "郝光耀当选铜川市委书记\nhttps://news.google.com/rss/articles/CBMigwFBVV95cUxQV2MzZWY4T1VtajlzV0FEakxDanVyaE92WGVjOEpLcTZuaXNEYUZrMjVmR05CbXBEN2R1elVHWHhiWVNiSm9CdzJIbVBtWno5X3A4TmpCMGwxRi1KVC1sbWtLN3l6Tk85cENaN18tVTFGcHM2UDdzQ2I0YjNNVTRqcnZQVQ?oc=5",
-      "verified": false
+      "title": "“李静训和她的时代（西安站）”展览在西安碑林开展",
+      "display_title": "“李静训和她的时代（西安站）”展览在西安碑林开展",
+      "summary": "“李静训和她的时代（西安站）”展览在西安碑林开展",
+      "time": "12-21 00:00",
+      "link": "http://www.sn.news.cn/20261221/c73599cea78d4bc8b4a1815e2c527bec/c.html",
+      "copy_text": "“李静训和她的时代（西安站）”展览在西安碑林开展\nhttp://www.sn.news.cn/20261221/c73599cea78d4bc8b4a1815e2c527bec/c.html",
+      "excerpt": "“李静训和她的时代（西安站）”展览在西安碑林开展-新华网\n新华网 > 陕西 > 正文\n2026\n12 /\n21\n09:19:29\n来源：新华网\n“李静训和她的时代（西安站）”展览在西安碑林开展\n字体：\n小 中 大\n分享到：\n“李静训和她的时代（西安站）”展览在西安碑林开展\n2026-12-21 09:19:29\n来源：\n新华网\n12月20日，“李静训和她的时代（西安站）”展览在西安碑林博物馆正式开展。时隔近70载，9岁女孩李静训的随葬文物回到她曾经生活、安葬的长安大地。展览共展出520余件（组）文物，涵盖近七十年来北朝至隋代的重要考古成果。\n记者：吴鸿波、赵英博\n新华社音视频部制作\n【纠错】\n【",
+      "verified": true
     },
     {
       "media": "新华网",
-      "title": "冷劲松当选咸阳市委书记",
-      "display_title": "冷劲松当选咸阳市委书记",
-      "summary": "冷劲松当选咸阳市委书记",
-      "time": "12-19 10:42",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOM3QwQU5SZExsSFlzNmVia0JTeVNsY1VVV3lXYVJxX21MSjM3cE1Ockx4UGkzS3h6OWFrVGNKZmxrUm52VjdyRExjTnBRZHh2dGpQZER3blpmU3JUbFRudGliQlFfd2p4S3NqdGdCcGN1cGg3SnBnU0JpU2EzNU1aZ0F3?oc=5",
-      "copy_text": "冷劲松当选咸阳市委书记\nhttps://news.google.com/rss/articles/CBMiggFBVV95cUxOM3QwQU5SZExsSFlzNmVia0JTeVNsY1VVV3lXYVJxX21MSjM3cE1Ockx4UGkzS3h6OWFrVGNKZmxrUm52VjdyRExjTnBRZHh2dGpQZER3blpmU3JUbFRudGliQlFfd2p4S3NqdGdCcGN1cGg3SnBnU0JpU2EzNU1aZ0F3?oc=5",
-      "verified": false
+      "title": "汉中龙头山银装素裹 冬日雪景如画",
+      "display_title": "汉中龙头山银装素裹 冬日雪景如画",
+      "summary": "汉中龙头山银装素裹 冬日雪景如画",
+      "time": "12-21 00:00",
+      "link": "http://sn.news.cn/20261221/025ad901e05d43778f17204bca9fb349/c.html",
+      "copy_text": "汉中龙头山银装素裹 冬日雪景如画\nhttp://sn.news.cn/20261221/025ad901e05d43778f17204bca9fb349/c.html",
+      "excerpt": "汉中龙头山银装素裹 冬日雪景如画-新华网\n新华网 > 陕西 > 正文\n2026\n12 /\n21\n18:06:20\n来源：新华网\n汉中龙头山银装素裹 冬日雪景如画\n字体：\n小 中 大\n分享到：\n汉中龙头山银装素裹 冬日雪景如画\n2026-12-21 18:06:20\n来源：\n新华网\n12月20日清晨，朝阳映照汉中龙头山山顶楼阁，雪覆林海与层叠远山构成冬日画卷。张亚锋 摄\n近日，位于陕西省汉中市的龙头山景区迎来冬日雪景。皑皑白雪覆盖群山，枝头凝霜挂雪，云雾在峰谷间流转，与蓝天、朝阳、林海相互映衬，勾勒出雄浑而灵动的秦巴冬日画卷。游客沿栈道赏景拍照，在滑雪场体验冰雪运动，尽享高山雪景带来的冬日乐趣。\npagebreak\n12月19日，云雾在汉中龙头山雪岭间流动，山间建筑与覆雪森林相映成景。张亚锋 摄\npagebreak\n12月19日，游客在汉中龙头山景区观景区域排队赏景，远处楼阁隐现在云雾与雪色之间。张亚锋 摄\npagebreak\n12月19日，汉中龙头山被白雪覆盖，林间道路蜿蜒穿行于玉树琼枝之间。张亚锋 摄\npagebreak\n12月19日，游客行走在汉中龙头山覆雪栈道上，在雾凇环抱中驻足观景、拍照留影。张亚锋 摄\npagebreak\n12月19日，湛蓝天空映衬着汉中龙头山的雪凇枝桠，晶莹霜花点缀枝头，展现出冬日山林的纯净之美。张亚锋 摄\npagebreak\n12月19日，雪凇枝桠掩映下的汉中龙头山山顶楼阁，在蓝天和薄雾中若隐若现。张亚锋 摄\npagebreak\n12月19日，陕西汉中龙头山雪岭被雾凇覆盖，云海在山谷间铺展，与澄澈蓝天交相辉映。张亚锋 摄\npagebreak\n12月19日，游客在汉中龙头山滑雪场体验滑雪，冬日高山雪场充满活力。张亚锋 摄\n（新华网原创新闻作品）\n【纠错】\n【",
+      "verified": true
+    },
+    {
+      "media": "央视网",
+      "title": "跟着习爷爷学在纪念馆｜第九集 加油，到陕北去！",
+      "display_title": "跟着习爷爷学在纪念馆｜第九集 加油，到陕北去！",
+      "summary": "跟着习爷爷学在纪念馆｜第九集 加油，到陕北去！",
+      "time": "12-21 08:00",
+      "link": "https://news.cctv.com/2026/12/21/ARTI9pjsyEjGfD6hxAXxR1kg261220.shtml",
+      "copy_text": "跟着习爷爷学在纪念馆｜第九集 加油，到陕北去！\nhttps://news.cctv.com/2026/12/21/ARTI9pjsyEjGfD6hxAXxR1kg261220.shtml",
+      "excerpt": "跟着习爷爷学在纪念馆｜第九集 加油，到陕北去！\n跟着习爷爷学在纪念馆｜第九集 加油，到陕北去！\n央视网\n2026年12月21日 08:00\n正在加载\n甘肃省宕昌县的哈达铺，是红军长征途中的“加油站”。1935年 9月，翻过雪山、走出草地的红军在这里吃上一顿饱饭、添上一批药材、补上数千兵员；也是在这里，党中央作出“到陕北去”的决策，让辗转近一年的红军有了明确的落脚点。《跟着习爷爷学在纪念馆》第九集，青少年来到哈达铺红军长征纪念馆，读懂长征路上的红军在迷雾中辨识方向、于低谷里发现转机的敏锐与清醒，感受先辈历尽艰险仍不移其志的坚定。\n总监制｜李 辉 刘荣刚 过 彤 骆红秉\n监 制｜孟 利 毛 胜 魏驱虎 唐晓艳\n总制片人｜雷智颖 宁 宇 兰 军\n制片人｜杨 乔 董迎晨\n统 筹｜吴秋爽 卓 越\n现场导演｜朴亨楠 沈静静\n审 稿｜赵寿波 季静云 刘 晖\n校 对｜梁雅琴 李英卓\n出 品｜全国少工委办公室 中央广播电视总台央视网 中央党史和文献研究院第七研究部\n鸣 谢｜共青团甘肃省委 甘肃省少工委 共青团陇南市委 陇南市少工委 共青团宕昌县委 宕昌县少工委 哈达铺红军长征纪念馆\n扫二维码 访问央视网\n分享至：",
+      "verified": true
+    },
+    {
+      "media": "央视网",
+      "title": "西安警方通报：涉中金相关信息不实",
+      "display_title": "西安警方通报：涉中金相关信息不实",
+      "summary": "西安警方通报：涉中金相关信息不实",
+      "time": "12-21 11:11",
+      "link": "https://news.cctv.com/2026/12/21/ARTIIilieKcct9waEqBwtL9p261221.shtml",
+      "copy_text": "西安警方通报：涉中金相关信息不实\nhttps://news.cctv.com/2026/12/21/ARTIIilieKcct9waEqBwtL9p261221.shtml",
+      "excerpt": "西安警方通报：涉中金相关信息不实_新闻频道_央视网(cctv.com)\n-->\n新闻\n新闻频道\n>\n法治新闻\n西安警方通报：涉中金相关信息不实\n来源：央视网 | 2026年12月21日 11:11:40\n央视网 | 2026年12月21日 11:11:40\n原标题：\n正在加载",
+      "verified": true
+    },
+    {
+      "media": "央视网",
+      "title": "《传世书院》 20261220 关中书院 关学传薪",
+      "display_title": "《传世书院》 20261220 关中书院 关学传薪",
+      "summary": "《传世书院》 20261220 关中书院 关学传薪",
+      "time": "12-20 22:40",
+      "link": "https://tv.cctv.com/2026/12/20/VIDEYAhZAK2uC62SgBaIZxB0261220.shtml",
+      "copy_text": "《传世书院》 20261220 关中书院 关学传薪\nhttps://tv.cctv.com/2026/12/20/VIDEYAhZAK2uC62SgBaIZxB0261220.shtml",
+      "excerpt": "《传世书院》 20261220 关中书院 关学传薪\n节目官网\n《传世书院》\n收藏\n加载中...\n正在播放 倒立跳舞、喝水……奇人挑战重力，牛顿看了要怀疑人生\n节目看点\n热播榜\n《传世书院》 20261220 关中书院 关学传薪\n来源 : 央视网\n2026-12-20 22:40\n内容简介\n-->\n关注\n-->\n视频简介\n本期节目主要内容：\n明代大儒冯从吾主持关中书院讲学，接续关学道统，四百余载薪火相传，这里英才辈出。清代状元名臣王杰、晚清爱国诤臣王鼎、近代关学大家刘古愚、民主革命先驱于右任都曾在关中书院求学。1903年，关中书院顺应时代，改制为陕西师范学堂，此后几经更名变迁，2009年并入西安文理学院。时至今日，一代又一代的学子仍在此读书求学，让这座古老书院的文脉生生不息。\n（《传世书院》 20261220 关中书院 关学传薪）\n栏目信息\n栏目名称：\n栏目介绍：\n《传世书院》 20261220 关中书院 关学传薪\n简介\n来源：央视网 更新时间：2026年12月20日 22:40\n视频简介\n本期节目主要内容：\n明代大儒冯从吾主持关中书院讲学，接续关学道统，四百余载薪火相传，这里英才辈出。清代状元名臣王杰、晚清爱国诤臣王鼎、近代关学大家刘古愚、民主革命先驱于右任都曾在关中书院求学。1903年，关中书院顺应时代，改制为陕西师范学堂，此后几经更名变迁，2009年并入西安文理学院。时至今日，一代又一代的学子仍在此读书求学，让这座古老书院的文脉生生不息。\n（《传世书院》 20261220 关中书院 关学传薪）\n栏目信息\n收藏成功！\n选集\n更多 >\n往期查询>\n节目看点\n更多 >\n选集\n关闭\n5月\n4月\n3月\n2月\n更多\n正在加载...\n关闭\n节目看点\n关闭\n正在加载...\n播放列表\n关闭\n正在加载...\n主要内容",
+      "verified": true
+    },
+    {
+      "media": "央视网",
+      "title": "[今日环球]陕西：大雁塔逐步回正 地下水超采治理效果显现",
+      "display_title": "[今日环球]陕西：大雁塔逐步回正 地下水超采治理效果显现",
+      "summary": "[今日环球]陕西：大雁塔逐步回正 地下水超采治理效果显现",
+      "time": "12-20 08:58",
+      "link": "https://tv.cctv.com/2026/12/20/VIDEqMogRoRaqheut2p9Z34q261220.shtml",
+      "copy_text": "[今日环球]陕西：大雁塔逐步回正 地下水超采治理效果显现\nhttps://tv.cctv.com/2026/12/20/VIDEqMogRoRaqheut2p9Z34q261220.shtml",
+      "excerpt": "[今日环球]陕西：大雁塔逐步回正 地下水超采治理效果显现\n节目官网\n收藏\n播放列表\n正在播放\n热播榜\n正在播放\n正在播放\n正在播放\n[今日环球]陕西：大雁塔逐步回正 地下水超采治理效果显现\n来源 : 央视网\n2026-12-20 08:58\n内容简介\n关注\n视频简介\n陕西：大雁塔逐步回正，地下水超采治理效果显现。\n栏目信息\n栏目名称：\n栏目介绍：\n[今日环球]陕西：大雁塔逐步回正 地下水超采治理效果显现\n简介\n来源：央视网 更新时间：2026年12月20日 08:58\n视频简介\n陕西：大雁塔逐步回正，地下水超采治理效果显现。\n栏目信息\n播放列表\n更多 >\n往期查询>\n精彩看点\n更多 >\n往期节目\n更多 >\n播放列表\n关闭\n5月\n4月\n3月\n2月\n更多\n正在加载...\n关闭\n播放列表\n关闭\n正在加载...\n播放列表\n关闭\n正在加载...\n主要内容",
+      "verified": true
     },
     {
       "media": "央广网",
@@ -373,23 +630,35 @@
     },
     {
       "media": "央广网",
-      "title": "陕西省民政厅与中国人寿寿险陕西省分公司签署战略合作协议",
-      "display_title": "陕西省民政厅与中国人寿寿险陕西省分公司签署战略合作协议",
-      "summary": "陕西省民政厅与中国人寿寿险陕西省分公司签署战略合作协议",
-      "time": "12-19 12:12",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8zQnlOaHNjc1ZrQ1NyWEZNZ3o1b2UybjdKRU5Td0lidjFTWnhnbDZlMjdSV2ZSYWlqa3Z4WXNRQVBaWWJlRkRfRmdhY1FOeGllSUxUVnhsTHRZRk1qckdSMndWZFVrbjE2RjBGTVZrY3U?oc=5",
-      "copy_text": "陕西省民政厅与中国人寿寿险陕西省分公司签署战略合作协议\nhttps://news.google.com/rss/articles/CBMicEFVX3lxTE8zQnlOaHNjc1ZrQ1NyWEZNZ3o1b2UybjdKRU5Td0lidjFTWnhnbDZlMjdSV2ZSYWlqa3Z4WXNRQVBaWWJlRkRfRmdhY1FOeGllSUxUVnhsTHRZRk1qckdSMndWZFVrbjE2RjBGTVZrY3U?oc=5",
-      "verified": false
+      "title": "陕西：聚力建设“好房子”，托举三秦百姓安居梦",
+      "display_title": "陕西：聚力建设“好房子”，托举三秦百姓安居梦",
+      "summary": "陕西：聚力建设“好房子”，托举三秦百姓安居梦",
+      "time": "12-21 00:00",
+      "link": "https://house.cnr.cn/kcb/20261221/t20261221_527910931.shtml",
+      "copy_text": "陕西：聚力建设“好房子”，托举三秦百姓安居梦\nhttps://house.cnr.cn/kcb/20261221/t20261221_527910931.shtml",
+      "excerpt": "“好房子”建设既是民生之本，也是城市之基，更是转型之要。近年来，陕西省以“6633”（六不、六防、三省、三要）建造要点为标尺，以好标准、好设计、好材料、好建造、好运维为主线，统筹增量提质与存量更新，推动住房建设从“有没有”转向“好不好”，持续把安全、舒适、绿色、智慧的安居愿景落到三秦大地千家万户。\n政策支撑，让“好房子”有章可循\n立足实际，陕西省制定了《关于提升住房品质的实施方案》，围绕好标准、好设计、好材料、好建造、好运维五个方面，明确目标导向、实施路径和管控要求，让“好房子”建设有章可循。印发了《关于打造房地产发展新模式示范项目的工作方案》等文件，强化房地产开发项目的全链条管控，将“好房子”建设嵌入房地产新模式培育，引导激励“好房子建设”，指导榆林开展房地产新模式全国试点，落实中心城区土地出让现房销售等要求。西安、汉中也出台了相应的配套文件，全省上下联动、条块结合的“好房子”建设政策体系初步形成。\n设计引领，让“好房子”宜居可感\n把设计作为“好房子”品质提升的源头抓手。结合关中、陕北、陕南地域特征与群众居住习惯，陕西省组织编制《陕西省“好房子”建设实施指引》，采用“目标—维度—要求”三级体系分类施策。刚性执行《住宅项目规范》，加快构建地方标准编制，已发布实施《住宅设计技术标准》等3项地方标准，同步推进《绿色建筑评价技术指南》等住房标准修订，为“好房子”建设提供全链条标准支撑。引导设计单位根据本地居民居住习惯，优化户型布局、采光通风、降噪隔声和公共空间，兼顾刚需和改善性需求，适配三孩家庭和老年群体。组织省内设计单位参加全国“好房子”设计大赛，4项作品获奖；开展“建设新时代好房子－科技赋能四新技术”标准宣贯培训，推动设计从“画房子”转向“研究人的生活”。\n建造托底，让“好房子”质量可验\n好材料是根基，好建造是支撑，陕西省引导项目优先采用新型墙体材料、节能门窗等绿色建材，通过绿色建材认证推广和质量追溯机制，把住材料入口关；以“链长制”带动建筑产业发展，打造特色产业链，遴选培育省级智能建造试点项目12个，推动数字化、智能化技术在住宅工程应用落地；在西安市灞桥区三殿村城中村改造项目，4719套安置房全过程应用BIM正向设计，9大项、38个子项新技术落地，工期缩短约10%，拆迁渣土被就地用于地形堆设和景观小品，形成资源循环。\n与此同时，聚焦群众反映集中的住房质量痛点问题，坚持标本兼治，指导各地开展群众住房“堵漏裂臭”问题专项整治，实行台账管理、逐项销号，累计整改已入住住宅质量问题362个。西安市推行“先验房后收房”，业主扫码即可查看从设计施工到竣工验收的全过程信息。\n运维延伸，让“好房子”长久可住\n房子建成交付不是终点，陕西省把物业服务作为“好房子”建设的“后半篇文章”，联合10个省级部门开展物业服务突出问题集中整治，排查小区1.9万个、整改问题1.17万余个，出台《提升物业服务质量十条硬措施》，全省配套制度文件98份；同步推进社区物业党建联建，成立业委会（物管会）2.13万个，推动物业服务与社区治理深度融合；印发老旧小区改造电梯加装技术导则，“十四五”以来累计改造1.13万个小区、惠及122.36万户。\n住得安心、舒心、暖心，是老百姓朴素的安居期盼。随着一项项标准落地、一批批示范项目建成，安全、舒适、绿色、智慧的居住品质正不断走进三秦百姓家中。陕西省将持续深耕住房品质提升，以“好房子”建设为抓手，把民生温度融入住宅建设全链条，让安居之光照亮三秦百姓幸福家园。",
+      "verified": true
     },
     {
       "media": "央广网",
-      "title": "雪落三秦赴冬约 嬉冰玩雪游陕西",
-      "display_title": "雪落三秦赴冬约 嬉冰玩雪游陕西",
-      "summary": "雪落三秦赴冬约 嬉冰玩雪游陕西",
-      "time": "12-20 02:43",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9FWUI1bVg1QnNmYlpUU0M0dTdxOFZCN0ZrMmFCX2JpSDY0MHRRQnRGbEd5VzJuSmd5NS1yQm5HM1JoWmhXZDQxOEZ1aXpwemdMWkM5UVhSenl5SmZFVnNianZBeFlRdm5HUTU0b01n?oc=5",
-      "copy_text": "雪落三秦赴冬约 嬉冰玩雪游陕西\nhttps://news.google.com/rss/articles/CBMibkFVX3lxTE9FWUI1bVg1QnNmYlpUU0M0dTdxOFZCN0ZrMmFCX2JpSDY0MHRRQnRGbEd5VzJuSmd5NS1yQm5HM1JoWmhXZDQxOEZ1aXpwemdMWkM5UVhSenl5SmZFVnNianZBeFlRdm5HUTU0b01n?oc=5",
+      "title": "西安：大都市强“农”的新解法",
+      "display_title": "西安：大都市强“农”的新解法",
+      "summary": "西安：大都市强“农”的新解法",
+      "time": "12-21 08:16",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9ldVN2U1RiMXRJVkhVRXlwNDZ0c0cxeGc4VDFZakk1OEhyQWpucUJKRkt4ZlBDU1ZLeUh5Y3ZacTFwR1pYOFBwR19uYTZhdGF5ZGZ6V20za1ppV2xIRE5lMV9yX09oMXVnLVVmYUFuQU9rb3RybGc?oc=5",
+      "copy_text": "西安：大都市强“农”的新解法\nhttps://news.google.com/rss/articles/CBMidkFVX3lxTE9ldVN2U1RiMXRJVkhVRXlwNDZ0c0cxeGc4VDFZakk1OEhyQWpucUJKRkt4ZlBDU1ZLeUh5Y3ZacTFwR1pYOFBwR19uYTZhdGF5ZGZ6V20za1ppV2xIRE5lMV9yX09oMXVnLVVmYUFuQU9rb3RybGc?oc=5",
       "verified": false
+    },
+    {
+      "media": "中国经济网",
+      "title": "咸阳新一届市委常委简历(书记冷劲松 副书记贾珉亮、于震)",
+      "display_title": "咸阳新一届市委常委简历(书记冷劲松 副书记贾珉亮、于震)",
+      "summary": "咸阳新一届市委常委简历(书记冷劲松 副书记贾珉亮、于震)",
+      "time": "12-21 13:52",
+      "link": "http://district.ce.cn/newarea/sddy/202612/t20261221_3336594.shtml",
+      "copy_text": "咸阳新一届市委常委简历(书记冷劲松 副书记贾珉亮、于震)\nhttp://district.ce.cn/newarea/sddy/202612/t20261221_3336594.shtml",
+      "excerpt": "咸阳新一届市委常委简历(书记冷劲松 副书记贾珉亮、于震)\n2026年12月21日 13:52 来源：咸阳日报\n[ 推荐朋友 ]\n[ 打印本稿 ]\n[字号 大 中 小 ]\n12月18日，中国共产党咸阳市第九届委员会举行第一次全体会议。冷劲松受中国共产党咸阳市第九次代表大会主席团委托主持会议。第九届市委委员、市委候补委员出席会议。第九届市纪委委员列席会议。\n会议以无记名投票方式，选举冷劲松、贾珉亮、于震、柳林、李志勇、雷纯、李华林、姬跃飞、王宏强、景雪峰、郝瑞耀11位同志为第九届市委常务委员会委员，选举冷劲松为市委书记，贾珉亮、于震为市委副书记。\n会议通过了中共咸阳市第九届纪律检查委员会第一次全体会议选举结果的报告。王宏强为市纪委书记，常军、范谦、马鹏俊为市纪委副书记。\n新当选的中国共产党咸阳市第九届委员会常务委员会委员简历\n冷劲松同志\n冷劲松，男，汉族，1973年11月生，研究生，中共党员，当选为市委书记。\n贾珉亮同志\n贾珉亮，男，汉族，1973年12月生，在职研究生，中共党员，当选为市委副书记。\n于震同志\n于震，男，汉族，1975年12月生，大学，中共党员，当选为市委副书记。\n柳林同志\n柳林，男，汉族，1975年11月生，在职研究生，中共党员，当选为市委常委。\n李志勇同志\n李志勇，男，汉族，1975年6月生，在职研究生，中共党员，当选为市委常委。\n雷纯同志\n雷纯，女，汉族，1977年12月生，大学，中共党员，当选为市委常委。\n李华林同志\n李华林，男，汉族，1970年1月生，省委党校研究生，中共党员，当选为市委常委。\n姬跃飞同志\n姬跃飞，男，汉族，1975年3月生，大学，中共党员，当选为市委常委。\n王宏强同志\n王宏强，男，汉族，1978年8月生，省委党校研究生，中共党员，当选为市委常委。\n景雪峰同志\n景雪峰，男，汉族，1973年4月生，中央党校大学，中共党员，当选为市委常委。\n郝瑞耀同志\n郝瑞耀，男，汉族，1984年8月生，省委党校研究生，中共党员，当选为市委常委。\n更多地方人事报道请见\n更多中央人事任免请见\n（",
+      "verified": true
     },
     {
       "media": "中国经济网",
@@ -415,56 +684,78 @@
     },
     {
       "media": "光明日报",
-      "title": "西安理工大学：深耕水利旱区科研 服务边疆生态发展",
-      "display_title": "西安理工大学：深耕水利旱区科研 服务边疆生态发展",
-      "summary": "西安理工大学：深耕水利旱区科研 服务边疆生态发展",
+      "title": "红星照耀中国｜以科技为笔 书写延安新篇章",
+      "display_title": "红星照耀中国｜以科技为笔 书写延安新篇章",
+      "summary": "红星照耀中国｜以科技为笔 书写延安新篇章",
       "time": "12-21 00:00",
-      "link": "https://news.gmw.cn/2026-12/21/content_39162669.htm",
-      "copy_text": "西安理工大学：深耕水利旱区科研 服务边疆生态发展\nhttps://news.gmw.cn/2026-12/21/content_39162669.htm",
-      "excerpt": "\b\u0000\u0000\u0000\u0000\u0000\u0002\u0003}isFgM\u0007 3\"\u0000$뽙$7Uɼ̽Ԕ\n$! 17s\u0012oQmm(Z,\u0016k\"J-K\"T\u0001S;\u0006H$$C\u000fb\u0010>O/?}IŃ_񿿱Zx$pvX\u00194;$^.w# in]\u001a]Zq/*FT,f`o[ov/d>f$\u0001 B1 ǣB0 \u0017:m \u0010\u0014 y8\u0014\u0003\u0016\u0007\u0017B\b:\u0005;VWFuD \u0011\n[}\u0018Y/DĨ\u00100\u000eA%*BTZ\u00167E\u001a!?\u0011KE[p;\u0012=E_%\u0004*%ĸ\u00071 \u00101mU*\b\u0016Gwˎo%bBT{V(lj=3\u0018\"4Qsk }\u0017 \u0003r~O t\ngS\u001a ?.̈ i\u0007P\u000e\u000fG ?\u001aF\u000e>dA>\u0012h\u0018\u0012֛7-]OPj`\\HK=#Bn8q3jc\u0018-&B\u0017\u0005%\u0011\u0006 Sa4U]T\b jPrDf~9cOt]\u0003\u0011CBy ]?%\u0017*\u0005-G\u0012\u0001\\'*#\u001aHǌH\u0006 o\u0013Ȧ\u001be #fYʇ\u0016::\b WcmtAC#\u00067\u0000Ĵlk ^+v}\nTD\n\u0001֢U\u00153WC\u0001IHItCjctCZ\u0010wQ_Ր/;M-؇1Mn_)X\u001b:\u0016\n:\u001bC7.uL\u0004\u0013bS =tk04QV \u0017_Za.#å\u0012H4b1ۥ1)_1>\u0018H䳆[Vo 3 A\u0018$h8\u00113\u0011(8\u0006remn\u0012 \u0004Me:\u0000ƛár\n\"\u0006W\u0011 \u0018\u0001tғ]Ås\u0010'b B..sIW\u0005\u00064\n]ET]]\b粮\u00002\u0000d\u0002.34\u001a 9'(O󆸖\u000e\u0017rzn:ƾa2-_Hˡ\u00169R[çOi4+JyUY\n> w\u0014)@~[ŧ\u000f ;_UE͚;2ˀ+qR\u000f\u001bJdjȾh\"U\u0015 MJ:,]ōY(ҔD7\u0001(\u0015lX^`FU\u0005Bd\n\b\bw R4`J\u001b..*/tEKx Dmd8cD\u0007C\u0016ץ$ Р1g!Gy׆_\u0012kg/\u0018274v;pa\nHfiyQf #-)u)Av;]U\u00137b`dͩ\u0018L\u001a|5#%I Zo! R&\n`x\u001a*܆Ԇ/;tUQI\u0017|\u0013uy\"\u000e7h\u0017\u000f`4Q WP.鱫]/ ZJ@8^\u0016\u001b }Tsk34$%v\u00024X\u0007NRjgHQp\u0012P\u0002va5,_i-\u0006\u0015N\u0013d\u0010DaC\u0010]\u000fp{xGUk6\bʳN\u0003[nN\"GT\u0000UL OJOu49?IT!0\u000f6\b|v\u001a -3'p? 6 7Ҍ\u0013 'kY\u0000FI :(>B EVqu\u0011] ~w\u001a0\u001aVn\b\u0000:\u0013Ŋ `pJ\nXwbUgj@.J\u000eDt~a1 \u0000 \u0017W\u001a\u0000ib Ǥ]i \u0015|63O7GaXLŌ tc=UҪJdWT)6PMi}sK ͹(\\+]\u0003 N\u0019 ő_/bbixp+%WgpGwSօSx]U]'w\u0006 @ \u000eJ[RNS\u0003Ҵ\u001b\bntPBOz8 ^}) i\n\u0015C%zX7C\u001a(K\u0016\u0019\u0016\u00161z\u0015Uoz:\u0016{;T, \u0010'^On쌓ȸG-/\b\u0017\u0011׍yb*+/$\u0016&(P{\u0014YNK\u0016+5\ns\"z+\u0004HKhp*\u0005^;лq*\ba24i\u0019b?~RoF d$QJ\u0015\u0002tW\b\u0004HLu\u0013\u0015 xXx\u0011jى\\W\u001bQ=:V5@Rn\u0010J \bA 'aitR]\u0012x/\u000e \u0017o 5bZ ; CZg>\u00106wOއ\u0003\u0010\u001bgl-pL\u001bsO \u000f\u0003\u0006Ci!=2}J}z &t 4!F)V2W\u0012j\brJ\u0019\u000eI y! ˆ1D7f\u0003ЪS\u0005\u0003FrG$e\u0003 EK\u001b u(L)PA]|C\u0012\u0018fv$,\u0012\u0019IKD\u0003WȭD\\niû\u0003c-1\u0017t)Deq\u0015 KBD\u00111\u000e/(\u001a\u0017ŵ9ojf\u0006\b0zex2vғCx\u0007J4\u001aj\u001a\u000e\u0006\u000f59ۜ}SE0{xM g[)>A吖\b|]\u000eU\u0006IP\u0012\u0016b)AH\nbx_A\u0019;\u0010j}U89{\u0005wo#+\u0006@TH#\u0006~[>\u0014 a级s+Ւ0Po 以ZLZb\u0011Ƹ=(\u0017Rpg(ϭLKc;\u00140z&]+l9D%N[ƫRF\u000e@6\u0010n\u0002\u0002 Oܶ]-\n\u000fF(\u0003E=eѣј~\\ Ee^Ԝ*×ҳY z},,gp@ᛴpZx>.O/\u0004~=hJ\u0000`0i \u0001r\u0011\u0019+Ch{\u000eNhd[\u0018:^>V4-;0\u0004X ׁJgf]*\u000e)/_^+biUfU7pxi\u0005vn܆ rmXhKfYYCz\\M\u0004n\u000fC \u0001gjCNc\u0007v=n'7\u00118g\u0000pX*8'O& CUhkCYiuW^c i8@ yLt\u001a9 Hccq 6ɒ\u001a\u0001\u001ad8C)\u000fC\u001a8X8n\"ŗoPfNoQ݀XKhEX\\6֠Κ\u0018꿄HG#( JvX\\\u0014N\u001bp4l\u0014^o\u0010=tsQ8l.b]\u000e'44 X \u0019;i\u0016phw.;M e\u000e{'\u0017A ح,\u0011XJ>27Y'XV|{7R u[q`\u000fe?\n8\u0018,ʩG]\nW\u0018\\ ?n~5qrf\u00052q\u0004p{(\u000fL-wZ\u001b]}g\u00027U\u000e\u0017u Ti{m\u000fПt^N 3PbP\u000e$:N\u0013 \u0018>ܗ , >9gq0X|. \u0004 ,m)\u00069yR9em\u0013M\u000eã$Ѭ2'KX\u001b\u0011 9sBF9cW? J(\u0018p \u000e\u0016q\u0017;)JM5D3k!G_(̮Y>it\u0015Ɏq\u0003-梃ui>[\u0018 ֘~NNsb\u0013\u000fOΊR\u001a E`rq19IJgC?'9|\u0013X=\u0006Z\u0001N\u0011\\4\u001b\u0003|nx\u0004CX8[ ae\u00156\u000e\u0004fp,@G`y\u0001\u0015G3>2 wxP\by*(.\u0016 T>7Ͻ!&̣k xr}dNn_`Y?WN=~\u000fQ8}ᨠ {%̠\u0017)L\u0005|^r3\u0003i\u0005\\T +}q=\u000fonB\u0006b D\u0016\nd\u0019#YG*c\u0019e+FqC\u001b\nJ@8/\u0002\u000f\u0006M>\u000f\u0005E \u0019E}ܢZbUW:(}|@ s_\u0005-!SJgw(߿n_θ*}-BFh͔\u0012O+>sYt0n-i}Z{\u00105K h_h|\u0000S-͕W0\u0002oqP\u001aIKgkyg\u0014`귪Zp\"n%KXt\nk8G\u0019\u0005 Ř \u0019w# P\u00038B[Rq5[_\\蟆]\u001a\\ B`Bz7NЋ]`R%\u0002s\u0014A^ \u0007ĘR^ \u000f[Q(\u000fA \b)(gڿ\u0004 c \u00102:_M\u0017TŸpo\u0000 K+Ta@~L቏\n>}\b \u0015\"7\u0005\u0014\b\u0000{h/ a6\u0018 \u000f?[j|L^jqk\nUwSB)Ih ڴE\u0012VP Eb+ J\u0010SZ}}쳫\u0014C\u0017 \u0003n\u000em{aItʺ\u000f\u001b\u000f%=z\u001b,\u0000& >\u001b\u0014C\u0010>LIgFpDp3\u0000\u0001?b\\ j(է\n4l_ù{iaBR$x)U8F \u0007Mwut_S}7:;mްrb\u0004\u0017\u000f\u0007' )\u0000\u0000",
+      "link": "https://digital.gmw.cn/2026-12/21/content_39163786.htm",
+      "copy_text": "红星照耀中国｜以科技为笔 书写延安新篇章\nhttps://digital.gmw.cn/2026-12/21/content_39163786.htm",
+      "excerpt": "\b\u0000\u0000\u0000\u0000\u0000\u0002\u0003}ksFgo\u0007,o$ -mݚIrgSf\u0013R (!! \u0004m+3S% -e˖zX-z \u00179h\u0004IH2(2 ݧO>Ӎk|1ӡc\u000f_&'گpZGZ\u0019x\u0017\u0017\u0015IqKI>IDe\u0017# EL(KZ|~6\\-.\u000f\u0005ՙ~ һI|_8>mp\u0005\u0005刈ؿTtJjjW㷮\bML8& m\u000e>%^:bx%%eElD뵖p\u0014LZT|.CQnیtCFgRtĥ&$\u0012\u0012\u0005(0xCt# \u0000|xuj ޅk-\u0000ԡ.\n\\XW8\u0018\u0002*vSIvT\u0011;oɩkjDTK\u0000[[\u0010t\u0018)\u0015\u0004-7`\u0011xV8_ˆ\nנ *%! \u0004eM #bmzn!g\u000e*&jvWUgkK\u0011I*I\u0006` kIo\u0018QXB:\u0004UJgL\u0002w:e= -4ŤuQ\u0014,*\u0015F%ZیtVPR\"\"\u001a\u0001\u0006EXO1.\u0001x)q.\u0014IZ:n]](ˋ? g Tj@ܴSL\u0011雧\u0012\u0005Rmij#ܘv jw0\u0005C͐Bb~NZ'' 9\"\u001bÌۍ\u0005\"M]崄 H\u0013j8˶\u0001? \u0018KXP-sP \u000eT&\u0015Y!%S;\u0004e=\"K\u0010 s>Վ1>+H|J$\u001b\u000eb\nJ\u0000g:2 Q\u0019K\u001b\u0013MwXI\\LrJ`\u0011 8%npe\u0015DLj/SR'I}Nb/9\u0007[r*\u0016q\u0007Oq\u0002\u0000Im}\u0002\u0010\u000eQ\u0000\u00116ѧo.\u0000PĔ \u0018Kg\u0014gA\\\u0004EQh\u0011\u0019]\u0000\u00184@nz^y~\u0011h r\u0011\u0001ꋱ @I\u0006ӦV\u0005ܥKFAݛV/2\u000ert\u0014\u000e\u0015]v g` O?_j]k*KU\u0011DiO ξHf\u0014w{J$LPq\u0014\n:mέs|,c\u0007:1\u0003\\\u0005&Q\u00149Qq~к ҙp t\u0015mø\n\u001bJ\u0017jLX} duj?\u0013Rîac,E#c\u0002VXVg\u0001F Qi-tVNRPU\u000eu\u0004\u0006 TV⅃| \u0006)\u0003}\u0018q^*ϞURL,T|J:8, ]}1&a(ɐV|ge\u000e hl7Cm\u0016/ kj65OT\u0001kS,UC}l3-gRhW\u001a1glmG]z&@B\u001b}\u0007SY_зA/ʉeȄo54^4ZibW\u0012\u0019\u0017b&\u0018v\u0007oF-h!jZ_\u0002^\u0016wwr\u0017\u0001 $6\u0018󚊷ͽ\\\u0000 \u0017\u0006],GĒ6U#\u0002PM^\u0004C),39,9(;8\u001azգɆ:P ƪ4h\u00191gHL\u001a ,RGТeX, i\u00125מƲL\u001b5ߔ\"(F8{ĉU?0DB\u0017 *giUIP= \u0017T \u0000| \u001b&MpH7 @\u0016W\u001b(B\u0011\"T3FjRL$KK \u001bt̥Hk)\u0007\u0004\u001aj:m\b\nk4s\u0007ȼxR53Y\n@&q\u0016|)a_&-) \u000f\u0014Whzc+5cݧ\u001b u}S̓& YA$MBޞ\u00033\u0006-mXcΊ[SjVD#& \u0010ᚚ#Q#\u00116 b8\u0018\u0004Y\u00106RLמ6Fa*;ג%VD5\u0001 ]ia {\bd|\u000e@Ivk >\u0007}\u00059$]޽`1OV 1@O9t_쐉Imj8O=w%\u0015ѷv\n\\ 6F.G?vMo`\u0014\u0011~6PƵBB^\u0002J?\u0007,wp %J]\u0000I\u0011SU)eF7 @1\u000euZ\u0018 \u0006\u001b(D1\u0014Or~O\u0013\u000eIʒ \u0006XmLѴ7\u0003=\u0007yl\u0016 ?(N\u0006\u0002)0dh\u0015q~\u0013XF \u0003ܺxBcB.L\u001aѼi_Ia\u0010)ϋkZ~^ >\u0004_\u0001O}p*lKn\u0003r4 p4 8X\"s{\n*z6R>O\nC\u0013(\u0011] pKf^3ࡺ5^/cǧ ͑\u0006w }.t| RL/\u0003̆\u0000,(\u0004[P @q9\u0010Q [{\u0006zK礆x@z\u0015}\u0001 b\u0004Ǯ9t82i!pWоrCpV?\u0001+` $\u0014\u0012P{ņ m}JD\u0005\n1{m\u0019|E],SR{@v\u0015̨̏}{\u0004 tx\b\u0002C:!\u0017hu|S GsH~d2j'\u000ez\u0000+4B}Yh\b\u0014\u0002x:w\u0002 A`A5P`wz7\u000196`\u000e\u0007zplᠿ{.\u0001:\u0013\u0012\nC2i7m#\n?\u0016r\"w\u0010םq\nLS30頿hEH78ajp lXZ a.o\u0000o ˠ}DS@j/\u0001\u001anp |+pH>\u0005\u000f +T\u0004v Қi7`:x\u000f;E\u0002\u000f`\b.M\"/CdDp\u0013@\u00008 \u000f ,Ӎ\u001a6j&eXCB\u001a\"GكZ>u{ c TAubRl \u000fн:Ҡi(9>\u0007\u0012\u0007h\u0017\\] {\b\\]\u0011O \u000f\u0017R)\u0000't >h8醋\nݝF\n9|\u0007~YTQ/T}\u0015}' \u0003!G|$$\u0002\u0011E ^ub5\u0003[K˯86X @@g\u0004Fj! A|S]X_y\u0005Կv4\\jv Y11\u000fK1Itѩd\u0004D{\u0005uJ\u0014_p\u0016ʛ@+_ _eKN4 .5ǅyJL?CU\u00173B/7\u001aRrLq ܗ`\u0000-}xtAj4\u0013k0'KIjd^ \u0015\u0019\u0002U\u0005&(rSn\u0012\u00138)_HmFki\u0010 \u0011 g SMk zi|\u001b9\u000fF\u0017\u0010rg\u0019e$At\u0013;?jaJ\u0006î;%ƾs_Z+^k\u0007uMf?ǨVn@R_~! S6 lY3IVx\u001ad)c; r \u0003 S\u0018 |wFSr$dgF1ǲ\u0010i9B뀲A-=VLo9]V}g^SQY.;vj\u0019/(6 \u001blEkx/F_\u0004k]^*/ G $y\\881 2/du3|\u0014Nמb` a\u0019>W]\u0011P[ \u001a A\b\bQ[b9jd]7{\u0007ީq\b\u0017 x8/B>^\u0005 \bE\"\u0006\u0001 \u000el\u000ePwեAu\u0019oR\u0000SJ3Y0`n\u0004՞qQ>5{DvN\u0014 }J\u0016\u0019S,nq`CIx v99~L3\u0000Y\\5\u0005!غO\u0006GեFb hcb&;>\u0006$\u0001gGf[ mz92l/\u0006Ys\u000fyom (ܳ\u0007\nM\u0001Đ^uu\u0004و9\u000e2Ѫ:fV0yu\u0018c\u0006:, \u00191Kn@u;0VQ>+.W{V\u0016\u0011jb}`Mn ad\u0002k\u000f 9$P\u0002ry^ g|&z:q{V6lRыm\u0007owGe~\u0017 }.'׿-r1tG R^=^OJ\u0018JX\u001a/Ya9Tx8!\u0001\u0016.mD}C^Jj:ddNylՇ8_\u0001+)\u000e OM¹Ľ:0Y?}\u0006R\u0016Խir2L \u0000j\u001bpn\u00025vs=[\u0010]/T\u0003uշr\u000f6 70oݓ\u001aM1ߘp?I u?O|^1\u0005\\܏B\u0006-[)0g\u0012bZy?f\u001aWiark*}'XgZJ.Ϙ#a\u0017gq%'\"rpzwޏ\u00053\u0000n\\/_f c \u0011S/,Dq;~;\u00054.3+\bW5t\u0015!h6D A31\u0011ObH@M5rs~~Dԑ\b˕l##*f\u0012\u0002nb/\\\u0000\u0018#|oX(>`\u0012-\u0006^eL\u001b_\u0002Y}.ڦqGmUIZcS)^Z=~ƶp=\b+-,dSKE(3|=.%\u0004\u001a{\u0018)rO\u0001ux\u0001e-I)\u0019&ͷFk*\u0011(s}\u0011\u0018\u000e\u0018W}\u0015\u001aoO2%}h<A'ۂ&ܱq\u0001z-\u0001P\u0016\b\u0000\u0000",
       "verified": true
     },
     {
       "media": "光明日报",
-      "title": "陕西4区40校入选首批全国中小学科技教育实验区和实验校 2026-11-02",
-      "display_title": "陕西4区40校入选首批全国中小学科技教育实验区和实验校 2026-11-02",
-      "summary": "陕西4区40校入选首批全国中小学科技教育实验区和实验校 2026-11-02",
-      "time": "12-20 23:36",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBhaFB3UzFUcXhIVUI1c19lQlpSeG4yckVLZVQ5QnRMNGg5cGg5aHQ4dVB6dWs1ajVtS0xqTWZuQkt3WldhbHZibl9Uc2ZFNVR0M0NfNA?oc=5",
-      "copy_text": "陕西4区40校入选首批全国中小学科技教育实验区和实验校 2026-11-02\nhttps://news.google.com/rss/articles/CBMiVEFVX3lxTFBhaFB3UzFUcXhIVUI1c19lQlpSeG4yckVLZVQ5QnRMNGg5cGg5aHQ4dVB6dWs1ajVtS0xqTWZuQkt3WldhbHZibl9Uc2ZFNVR0M0NfNA?oc=5",
-      "verified": false
+      "title": "红星照耀中国｜用“红色文化”打造延安“新名片”",
+      "display_title": "红星照耀中国｜用“红色文化”打造延安“新名片”",
+      "summary": "红星照耀中国｜用“红色文化”打造延安“新名片”",
+      "time": "12-21 00:00",
+      "link": "https://digital.gmw.cn/2026-12/21/content_39164236.htm",
+      "copy_text": "红星照耀中国｜用“红色文化”打造延安“新名片”\nhttps://digital.gmw.cn/2026-12/21/content_39164236.htm",
+      "excerpt": "\b\u0000\u0000\u0000\u0000\u0000\u0002\u0003=ksF}U pخ Mm]&\\\\.ޣT \u0000JpH&AVQ\u0012eIl\u000f,ْHI\u0000$@\u0002G u\u00040\u0019\\OkgT\u0014\\RQ&qC mW:ykY\u0018*\u000e)\u0011\" \u0011 \u0014+%>.]=G9Z}~w\u00037r: xz uwtc^\u0016nI(kM\"Bzo)l\u001a AS,|ٵmXFbb\u0011'\u0017C c0*\u0010y: #\u0019=~'qz\u001a`RhT.9-n\u000ff[ ZY4>Pi-B{3G J\u0015/?_\u0005tn\u000f ڎy'x䠒|Ck\n\\楚E$v1~#'hwXW \u0019Z;\u00059!2]q1_\u0006g\u0018\u0012Y\u0000v(¢N\n4@\u001b ~ Q&.+I\u001a\u00196\nZ\u0010: L\u0014*S[h}\u0006|:+ 9d~TFljg| m \u001br`\u0018\u0007\\^yI ȃTƒ\u00068s\u0019gӧ\u001869\u0015}`1x~MEEg\u0018\\+֞`ۡ{ŵޭ\u0000\u0002ƧH\bj\u0012\u001a\u0013S\u0011M7Ex(p\u001a7$*ꧣ ^ \b RcF\u0007\u0000_b [ebB\\\u0002~v* sY:j\u0004\u0011\u0015ڀ*\u0015uJQpؔ>3o\"\n>\u0000yKLF9{x\u00109 d\u0000\u0003 Ԧ\u0018w\u0000QE\bm\u0001*F \u0000tTJdi\u0016 \u0005El O1\u0010ƿ FjrFnQs>TaF\u0013z*jiV`ShO\u001bi\u0014\u0004+L\u0016ڷL x̴JQn p f\u0004\u0019\u0016oT6fȢ!,ü2K{D vͲ`J\"U\nQY+\noJe{\u0013N2Y\u0016\u0013vɐ62\u0002p)1dyUۉ~2 O8mS htqj u\u0010\u001b7,\u0018\u0006t\u001at_0)4[i=Gx3ƿGJ&LGdPO[tjhF\u001aǮ9\u0005cs\u001b?q-q\u0002Hhk2u/\u0002!9s\u0006̀\\\u0018̲F(#,N\u0010?u\u0005C!,@8C=8j&vixU^\u001akj\u0011&cZ\u0005%\u0015 x\u0006 5\u0007Ze\u001aV+uwڅx \u0016nӎj\u00148^j'bu_A\"N\u0018NGe\u0019lIŉȞ\u0004\u001bC2\u000e\u0000K]pHl@TV_ΊXFU~t63| {ΌVnx\n\u001bD\"`a\u0004eV I>\u0005' ++y,\u001atet !ϬׂVj\u0006({p kv]3 f \u0013:Ma76|k\u0019=F-#]-V \u000697&»FhH* y!P5-C|?]]Nc'h4h\u000e\u001a@S\u0000M3,?,\u000f\u0001v\u000ft\u0001Y\u0002\u001bP\u0016^`/NrB$^gh)ޢ =+o\u0006}; wi\u001a\u0004\u0006\u0018V\u000f8z\u001a\nfd\u00045\u0013mV73\u0001Mu\u00024L\u0017u2>\u0004_\u0012H\u000e: \u000fdl& N\b!k \"\u0011\u0004/\u0001\u0006\u0010WڟQ)\u0001U\u0015yb9NExa\u0014\u0001 fh\u0013uG^|{_ $/mE\u0001f\u0000[EbÍI1SP\n.AH\u00182uи+ iO0X& h\u0001>Z:\\\u0002\u0010N {'vF@_QfQ\u0019z `W\u0005#]u )\n6Os};#Y T}\u0016\u000f]Dc3W_y \u0001@4:\u0007jOA`_\u0004_\u0007T3:y4\u000ff\u0013p\n.\u0001> \u0017箆|>>V\u000e훘rh?b\nLX\nR]ަV`ittz 1eCOs]렍 *WkI\u0014#eF4t\u0000e\u0006-1v&$ֈj;gVc\u0007waT7 uh\u0002mu,ߪ\u0017H2 \u0019G~]!/Z\u0010ߋ$ƾ\u0014R\u0018ڿ}S \u0017V\u0016\u0006q-|)?\u0014v.֧l\u0017Puk\u000f\u0005d2sߦ=vL6T1H\u0004j\u0010DߟRf )Vd|`y%Lo UW:=m\u0017FC Dyk o\u0011Wm\u000f\u0005%u&$\u000e*,&9>DNCoi%_Q|{hֺ2>*.:ҪiWf=3S~*$6(kOugRҷI}ۼh ljV3&Zel|ж581\u0011vL:\u0004w\u000f\u0005\u0002bHu@\nZ͹\u001a\"\u000e\u0015\u0000\u0007^\u0002ɑ]{\u0015pk_\u0003@u~페(ᩯVoS[u㒘F 1|\u0007 2lJR|\u000e70;\\z RӆB3\u0005?y \u0004Uϰ*tZt7-1.I)`g`:\\M\u0001m!5\u001a5\u0018~Y'\\ sME4J tw֯\u0015ZTk\u0014\" ˟r\u0005VUlaj :\u0005-ҩZn\"؋)1ȇ-x:\u0017 h\u0010Q&h( N%.ó\u0007)Hten,\u001b\u00008\u0000;\u0000c[ \u00008\u0000;\u0000Jρo}\u0000|?\u0000޳\u0006 A\u00138MKgy_ [t(EA>\u0012\bZ\u0002\u0016\u000f\u0017ni|py=,gc_29\u0002]\u000f/ Mé^&{/fݵr\u0018Y2ED֐s&q½(\u0003f0(;qbҒxQ \"`g\\hpPW-L%-!Ή.\u0014 *pO.^JS\u0017Pk i\u000e{xjIxdć Җ/9\u0006\u0002!1&*\u0011G:7dZ]\u0018K4\\\u0000b7l,BKV )lGX\u0012M\u001b>1Ѣ xnmO\"\u0002r{\u000fjw\b^\u0010>)MS!\u0018p$Sy`\nv \u0019\" |Cy IԫMc\njjQOCfn?7$Ӹ ݸK]\u0019z6ހᄰڸ?6`jHXNHX3s`XK Δ\u0018\u0001\u0005nѾ\b\n\u0011W5%j\u0011CӕJќ\n$\u000fcN8\u0005co\u0016\u0007'i% ;>` vx y#~}`$\u0018\n´\u0004=-:R\u0018]QֈL7:S /n\u0002ʒa\b Nӛ]+\bXyx\nzd)Fl'얣6\u0001CT[_ۍVq;&\u0001?_.c uczRo#[\u000f*[nO\u000f\u0006~υ|\u0011? }4GGhlX\u0016%*Sqռ\u000f|P\u0003.\u0002 s}\bf *K\u0003Z[CCx\u0004;G\u0006@Byv\u0007./ɉ\u000eJa\u0016mmV\u0003|wL Uj/\u0002ahd7-Ҟ\u000f-\bFZ\u0018\u0007?B G7nw#6v\u0001bH\u0006'7\u0005B})}RĦtdF fOQ~17 \u000fۇhX}EK4?Q|\b6\u0016CKك2~\u0014ӁW \u0007|\u0007iu` z^/ ^ {#A\u0003a;=~\u0011[\u001bN`Y\u0001 me+ÇM϶\u0019\u0019\u0011A꓎=x䁳Z٫ʞڙ\u0018;@F \u00186{\u0019vx\u0019+\u0001?.a53l4cbZ2e| 5'}~OF\\NA(\u0015^S\u0007v% \u0014: BI w\u0001\u001a= \bu\u0017^\u0003ޫh4_mfw\u001b;j>?*\n\u0017}^6guBW\\}q\u00134\u0019/J´x! S,/8|]ym=|ęhWJH9W31\u000eA#\u0015#u^J2qN]\b׎ zK qec\bO:\u0017E#\u0003; 7qRaJ),\u001b&Fj\b A*11( >tI\u0002t\u0001i`?w_w}f\u0011/ʵj-2n IY\u0005\\j\u001bRj\u0002X?ZS?-\nE\\6R{H>s \u001b=P[[m}anGwi\\p\\;m8-[\u0001ʍ{\u0010𞴰(-O4!O3\u0010\u0010x7$&j P\u0017i1^\u0012ʤإTJoퟂ:5ga#\u0010d6Njq\u0012?$ $7\u000f'}aw\u001a<~] 󛏃\u0000\u0000",
+      "verified": true
     },
     {
       "media": "光明日报",
-      "title": "西安市教育局：这两所民办学校终止办学",
-      "display_title": "西安市教育局：这两所民办学校终止办学",
-      "summary": "西安市教育局：这两所民办学校终止办学",
-      "time": "12-19 14:35",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1fMVBWekN6dmxjcmk2aFIzbmd3MGxOX1ZueHBxZUdXZU8xaUN6c04xTkE4UkVCSm1OSS1KZGpVcDQ4TEI2enV6U3BHbS1pbW0xd0dHX3pzazFSOXJ6OV9v?oc=5",
-      "copy_text": "西安市教育局：这两所民办学校终止办学\nhttps://news.google.com/rss/articles/CBMiX0FVX3lxTE1fMVBWekN6dmxjcmk2aFIzbmd3MGxOX1ZueHBxZUdXZU8xaUN6c04xTkE4UkVCSm1OSS1KZGpVcDQ4TEI2enV6U3BHbS1pbW0xd0dHX3pzazFSOXJ6OV9v?oc=5",
+      "title": "“西迁精神”成为立德树人的“必修课”——西安交通大学把思想政治工作贯穿教育教学全过程",
+      "display_title": "“西迁精神”成为立德树人的“必修课”——西安交通大学把思想政治工作贯穿教育教学全过程",
+      "summary": "“西迁精神”成为立德树人的“必修课”——西安交通大学把思想政治工作贯穿教育教学全过程",
+      "time": "12-22 00:00",
+      "link": "https://news.gmw.cn/2026-12/22/content_39164805.htm",
+      "copy_text": "“西迁精神”成为立德树人的“必修课”——西安交通大学把思想政治工作贯穿教育教学全过程\nhttps://news.gmw.cn/2026-12/22/content_39164805.htm",
+      "excerpt": "\b\u0000\u0000\u0000\u0000\u0000\u0002\u0003}iS\u001bYgwDlU\u0014Pfj\u0007SU3/&&@$\"\u0000\u001b# Y \u0018Yl\u0001LfJ/9y3LI Hz \u0002~2T\u0019~U\\X z\u0004}x%cP&4W8Y/\u0017g>Mҳ\u001bP6KzpX)׎uy\u0015A RB\"2sZ|`\u0000+>\"[ 7Z\u0012±n#e.U\u0015/y\\>]YV/$y9TOh6xxG\u0019Ϫ%RfW0؞붔x'\b&\u0018nKE\b&ԓ\u0010*\u000f\u0014t\u0000NX+Cu XޫqӐ` :ñ\u0010FLMl?'\u001a7֎ \b \u0011%u\u0003 \u0013\u001a\u0005iB I\u0017\u0014 ERh'AÅ(w+ \u0013RmLXJwI/b\u001bùwB($E\u0018Vgw\u0000ơHI)\u0002\u0000uTʻSe\u0019X fף@^gљ8\u001b̟m\u0017vN u!.P \u0019\u0001ԙ.G\u000e' ՙ \u0018z~kndF) ԃ\nM릾~E=rϵzx\u0017\u0006 ~Ͽ\nh %\u001b A=)\n`Uإh7eNzUQZ}8\n\u0005/{6\u0010U\u0003 V +3 Rh9[袁H\u0006\"(\u000e+D\u0000-dpa \"ĉاL\u0017 LVƾMnV!r\\?25T\bҎ\"@uxċ@]\u0015^\u0004\u000e x!Qt~\u0017׫\u0002\u0003U\u0005.\"..sYWG\u0001QU2X\u0019m |DG_x#%> cZT{9WXXQoXT|j Cl=r{kVu*gZ ;zq\u0004\bS ,n\u0016\u0006 ; V\u0007Ye\u0015xڏ6unX*Yk LF\u0002ɪN\u0006N/v>\u0003;5\u0018썿N\u0003-uEV\u0007\u0017_uU՞$ OhdSڧ=\u0017\u0011Si\\쌔g> '1rڣJVS\u001aYM\u000fs'I? ш\bRRUye\b\u0012\u00041@ɔ{8 LeG&pp9 h\u00018T6\u000fU\u0007\u0018\u0010GZL:Spy\u0001q&c L^Z\u0013\u001aLf\u0004;\u0010B\\L\u001a I\u0004 8\u00038$r:k$O4o}#F[(ͧi׺Ҕ\u0014\u0001:3r ˵ت>y#8&F 1D\u001bGC1Zz{Z ]o\u0012\u0003\u0013 Į[E[z\u0016fQa\u0013HY|` ex]Wvk ̒\u0018ԕ7Z\u0006 \u0016v\u0006~U|\u0016ыm$dd\u000fx >T&# =+a\u0003| b\u0019j\b\u0006\u0019žS\u0017n6+A\n@\u0012.@9cfS˴4 |\u0014*Mdp7 q,ae%@ |v6\u0018#ߏP% (iU0(X4lp6'/\u000e4P\u0005\u0000 =\u0000e:rkt\u0010\u0011\u0014\bO ǻ\n\u0007y ̹0~Py\u0000\u0003ςnڅN \u0010i\bL)M\u0003\u0003q\u0014ڃlMC_H '[wo\u0000LNϑG3\u0014)6*\b ,I\u000f[\u001ad\u0011qQl^0~!d, # \u0019\u0004-G9\"^CRYؙ\u0006k AWˣQ~^\u0018;T\u00051HSGťWƺ\u00159f`]O3)15^U& \"NΡ~Oї30E\u0005R\u0010\u0003\u000e=wZ : \u0000&\u0019&>Y ##a\u0017@lT@0m)M\u0013r!*EyOkUZW\u0013O|\u0017;\u0019YԜzs\bZjct \u000f,\u000f\u0018UA2Nʳ 1c)(:.ygT~8N\u0011\b!yxð~H~8 VnwT eQ+ S {/㙚cbՃ | $\u0004k5\u0012|w漏\u000e\u0000҄d}q\u0006 -pzy/\u0010( q'ӄ UN \u001b\u000f'nqys\u001aM\bqQW3\u0019'kJQ9BZ5RUTPRXR|/_tVyv\u0005D5n MnOYwIrb_\n}tsw8nI\u000er[jO縪f2/1PGhEiՕ\" }˴epP\u001bw9\u0019 {]ZዘX\u0016K, \u0012zkp#ޑ Snhcpa]ۨ'j\u0001ODp;c\u0019ލt-\u000ec팱>\u0013\u00107qQP4Q msFRt\bn)Z\u0002n$\u0013Z@3@E\u0011PV{\u0018%Bb,~IR(k7|:\u0019(~%\u001a\".\u0005;qF+bȭv!\u0019@ǀc:]cQݰӜP9ŝC5\u00137\n^HKB{\u0004V)܁ڍT\u0019DX26c_U*,{4U3k>\u000f_%2HUb8,œRv\u0012@OPf# jg_֠К\u0006\u0018X*pѩ\u0012 w95 \u0000ߢ_+uɊ\u000eYI! T\u001ap\u0018_t,h\u0013\u0000|>4I݁PқG.l%\u0005:{\u0006K`o\"̎$*##ipKi!rkKa]^ ǵ\u0006I\u0011&w:鬠:*҄\u0018\u0017TE zG ^}1Vw9\u0018TMI\u0003\u0004lhxLޫ\u0010ށ6 h\bykzj`jF{.oR| |!7r29\"\u001aհp \u0013\u00035)iAG\u0006\u00151[\u0013\u0018ehiT4x\\\u0000*VoK\u000fAT!E4\u0013!т~gpUk%a~WC>ڴbD)m)% = wd tyy\u0003 cG])-WׯqTbV 8x\u000f+ܞK\u0007 Wv]U\u0019+L\u0015f3r t\u000fp.w\u0000\u0001t6U#NGy6 \u0016\u0004 7w\u00018\u000e.ږ\u0005zW{6l)S!;{26CAG3\u0011^\u0014syrhU^aYa8Ӛumr\u0017I & h_p \u0017mLdp$g!ɼSr\u0019 Ό\u000fZ QEo\nIhQ9&kq4q7=7\u0019F\u0015̻,5f5x!D\u0018\u0005\"+\b^\u0016\u0002@H 7t\u0007\\ | \u0007CjO \u0000i9t+2ְ5~V\u0001yꌎn@ M ú,v\u0015~lU7,ESȫ=UGA5KV\\P\u0017\u0016gxom,šIM}\b\u0016krN.s\u000eo\u0004 ,\u001a^ЎdՍ;x\u0014Xx\u0004\u00044\u0002缜D&t\u00073 B7\u000f8.\u0003}\u0018\be\u0002v-(/fpclZd\\>| Wo\\E[k.f\u0005>5 k8D =K@^\u0019 X \\> ROFp #\u0016P7Tm!FqN\u0013\u0016嫝PG#~,^\u0007oRw- d\u0011\u0014&y 4wAyFyEK `Xf-x9g`\u0018-\u00038MU}UhTNS (8y\u0001i\u0002\u0013sfoJ aޔ\u0011 e\u00160Z9 o\u0004 o++=nR([tC(v\\ V\u0018{e,!? S^h\bτiC[\u0019no\u0000I.m\u0016O*k⛆\u0018c:ZxBvL-7. \u0010k{=?\u0017[ 1.\u0003`.\\\u001b|D\u0007`1$.\u000f\u0007 g\u001aa4x\u0017~ .\u0019lX*ų. Z F\u0018\u0007|\\p>+ H5f}^XlM(/֯]28\n#k3\u0015p5uK o\u001a.\b\u0003J=\u0001\u0017|.)Y\n}~஥*z7`a!-I\u0018Uw{V\u0000hʈ\u0003\u0011Od|v 75\u0018\u001a=.˔ Bv7\u001a4az8 \u0015^ T,VT~Q, e9?)? \u0019;QNoS\u0003\u0010M(0h{aSso\u0002n\u0000\n\u0001@X S3uqf^|\b\nSu\u0001,GqT\u0019 .63a=k\u0002pR ؄Y\u0003\\^M%9^9=MGPIB~ )K#X±6iyy 9GN\u000f IS\u001ab%jCdl~,_Sk.#-^]MGa\u001a^JxХn5+W \u0014X x͆r^#8^T ~\b\u0016S:r G YUBi^_,K; ceeb N+]㴱bSejS/Z!c\u0018\u0004?\u0015߂/Oa]~[뵫%o y~Uۼ\\\u0000\u0010L 9\u0013\u0011Sy} ''7?\nՎ 49 %/vI\bQD\u0004YX^ V֦[/ UcW-Q_ϫC6ՈJ\u001ae~ſ2_\u0014R\u0005]Vg\u000ffK As\u0004-Q1\u0019\u0014bWOh\u0011z\u0000 y} ; n\u0010oJy\u0004z11f\u0010R= \u0001@\u0004R_3 0h n d\u001b%\u001b >e*ڥVźx:D7 La@zO!@\u000241\u0011wAsg\u000e (\u0011\u0006v`,@\u000eh\u0014;;~g/KR >[ !!% ?\u0005_q$#\u001a;2dO (*v5>&5\u0006F̧\u0002Q\u0017/%uC~ \u0014\u000eQ\u0015\u0014N\u000e[:Lt0U \u0014j}yX!xn\u0011\u0017D/*\u0005א\u0000\u0000",
+      "verified": true
+    },
+    {
+      "media": "中国青年报",
+      "title": "陕西榆林天泽女篮主场不敌浙江稠州银行 遭遇赛季首场失利",
+      "display_title": "陕西榆林天泽女篮主场不敌浙江稠州银行 遭遇赛季首场失利",
+      "summary": "陕西榆林天泽女篮主场不敌浙江稠州银行 遭遇赛季首场失利",
+      "time": "12-21 00:00",
+      "link": "http://m.cyol.com/gb/tiyu/articles/2026-12/21/content_4wP5Gni26K.html",
+      "copy_text": "陕西榆林天泽女篮主场不敌浙江稠州银行 遭遇赛季首场失利\nhttp://m.cyol.com/gb/tiyu/articles/2026-12/21/content_4wP5Gni26K.html",
+      "excerpt": "2026‑2027赛季中国女子篮球联赛(WCBA)常规赛B组第六轮赛事17日晚间打响，坐镇主场的陕西榆林天泽女篮以68比84负于浙江稠州银行女篮，球队新赛季三连胜被终结。\n图为陕西榆林天泽女篮队长方卓雅(红衣)篮下进攻。 何嵩 摄\n此役开赛之后，浙江稠州银行女篮迅速进入竞技状态，陕西榆林天泽女篮则依靠外援杰克逊内线强攻与罚球不断追分，首节战罢，陕西以19比24暂时落后。\n第二节成为陕西队全场为数不多的高光时段，杰克逊多次送出封盖，方卓雅连续命中三分球，陕西队将比分扳为24平，随后又以27比24实现反超，这也是本场比赛主队唯一一次取得领先。此后浙江稠州银行女篮加强篮板保护，加快转换进攻节奏，万济圆多次篮下得分，浙江女篮带着41比34的领先优势结束上半场较量。\n易边再战，陕西榆林天泽女篮提高防守对抗强度，一度将分差迫近至5分，三节结束比分定格在52比57。末节比赛局势彻底转向，浙江队开场连拿6分，抓住陕西队失误频频打出反击攻势，单节打出27比16的悬殊比分。最终陕西榆林天泽女篮68比84主场落败。\n技术统计显示，浙江队全场多项关键数据占优，全队贡献31次助攻，内线得分36比20、快攻得分24比8均领先对手，投篮命中率达到53.4%。陕西本场三分球20投8中，命中率达到四成，但两分球35投仅14中，全队出现18次失误。时隔两日再度交手，浙江队战术准备更为充分，团队传导球表现突出。\n根据赛程安排，12月20日陕西榆林天泽女篮将继续坐镇榆林市体育中心体育馆，对阵联赛新军贵州三力女篮。(完)\n中新网陕西榆林12月18日电 (记者 张一辰)",
+      "verified": true
+    },
+    {
+      "media": "中国新闻网",
+      "title": "“红色薪火润渭南 青春向党担荣光”党史学习教育宣讲活动正式启动",
+      "display_title": "“红色薪火润渭南 青春向党担荣光”党史学习教育宣讲活动正式启动",
+      "summary": "“红色薪火润渭南 青春向党担荣光”党史学习教育宣讲活动正式启动",
+      "time": "12-21 13:03",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE45TTVjcWJoUzRsN1dJSXlkSkYyRkN1QndKUHBMWmVsZU5DNDFHVC1iR1E0aHRoOTZBUVY5UzhXVERKVmw5aTV5UXZKdWtkbWliMmJaWWxSa1AtaURXdW9KM2NRczloYlRlRndv?oc=5",
+      "copy_text": "“红色薪火润渭南 青春向党担荣光”党史学习教育宣讲活动正式启动\nhttps://news.google.com/rss/articles/CBMia0FVX3lxTE45TTVjcWJoUzRsN1dJSXlkSkYyRkN1QndKUHBMWmVsZU5DNDFHVC1iR1E0aHRoOTZBUVY5UzhXVERKVmw5aTV5UXZKdWtkbWliMmJaWWxSa1AtaURXdW9KM2NRczloYlRlRndv?oc=5",
       "verified": false
     },
     {
       "media": "中国新闻网",
-      "title": "榆林全国摄影大集系列活动启幕",
-      "display_title": "榆林全国摄影大集系列活动启幕",
-      "summary": "榆林全国摄影大集系列活动启幕",
-      "time": "12-19 20:36",
-      "link": "https://www.chinanews.com.cn/tp/hd2011/2026/12-19/1214425.shtml",
-      "copy_text": "榆林全国摄影大集系列活动启幕\nhttps://www.chinanews.com.cn/tp/hd2011/2026/12-19/1214425.shtml",
-      "excerpt": "榆林全国摄影大集系列活动启幕-中新网\n即时\n时政\n财经\n同心\n东西问\n国际\n社会\n理论·评论\n中国侨网\n大湾区\n文娱\n体育\n教育\n法治\n健康\n生活\n铸牢中华民族共同体意识\n宗教\n一带一路\n中国—东盟商贸资讯平台\n中国新闻周刊\n国是直通车\n创意\n直播\n视频\n图片\n专栏\n各地\n安徽 | 北京 | 重庆 | 福建 | 甘肃 |\n贵州 | 广东 | 广西 | 海南 | 河北 |\n河南 |\n湖北 | 湖南 | 黑龙江 | 江苏 | 江西 |\n吉林 |\n辽宁 | 内蒙古 | 宁夏 | 青海 | 山东 |\n山西 |\n陕西 | 上海 | 四川 | 天津 | 新疆 |\n兵团 |\n云南 | 浙江\n-->\n即时\n时政\n高层 |\n人事 |\n反腐 |\n深度 |\n两岸 |\n科教 |\n军事\n| 理论 -->\n东西问\n中外对话 | 世界观 | 广角镜 | Z世代 | 洋腔队 | 舆论场 | 新漫评 | 思享家 |\n会客厅 | 研究院 | 问西东\n财经\n宏观 | 产经 | 中国新观察 | 三里河 | 民生调查局 | 中新财评 |\n商业风云录 | 智库 | 公益\n国际\n世界观 | 国际识局 | 国际人物 | 国际热评 | 新漫评 | 国际视野\n社会\n热点追踪 |\n中新真探 |\n新闻浮世绘 |\n中新法治 |\n第一现场\n大湾区\n港澳 | 风向标 | 快车道 | 青年说 | 专家建言 | 湾得福 | Video | 湾区MAP\n健康\n大医生来了 | 医学的温度 | 医药新观察\n教育\n法治\n生活\n华人\n领事之声 | 华媒报摘 | 华闻聚焦 | 出国风向 | 侨界动态 | 侨乡传真 |\n视频\n-->\n同心\n统战要闻 | 统战时讯 | 各地统战\n铸牢中华民族共同体意识\n民族传承 | 政策法规 | 学术动态 | 地方实践 | 国际传播\n一带一路\n热点聚焦 | 深度访谈 | 各方关注 | 海外视角 | 项目动态 | 丰硕成果\n文娱\n文化漫谈 | 艺苑大观 | 收藏考古 | 星闻联播 | 影音综艺\n体育\n独家视角 | 绿茵赛场 | 篮坛竞技 | 综合其他 | 视频播报\n视频\n热点 | 国内 | 社会 | 国际 | 军事 | 文娱 | 体育 | 财经 | 港澳台侨 | 微视界 |\n洋腔队 | Z世代 | 澜湄印象 | 中国风 | 中国新视野\n图片\n中新画报 | 国内 | 社会 | 国际 | 娱乐 | 体育 | 军事 | 科技 |\n港澳台侨 | 凡人歌\n创意\n理论\n直播\n专题\n专栏\n-->\n-->\n中国新闻网 → 图片 →正文\n榆林全国摄影大集系列活动启幕\n2026-12-19 20:36:32 来源：\n原图\n分享到\n中新社发 毛建军 摄\n上一图集\n“抖摄”实验作品联展《瞬间的褶皱》亮相丽水世界摄影人大会\n下一图集\n北京摄影周开幕\n中国新闻网\nhttp://i2.chinanews.com.cn/simg/hd/2026/12/19/6f178c0546e94c1ab7cd50f21dba9610.jpg-->\n-->\n4 / 8\n12月18日下午，以“塞上绿洲 能源新都”为主题的榆林全国摄影大集系列活动在榆林市世纪广场拉开帷幕。本次摄影大集打造五大展区，汇集近万幅摄影作品。大集主题展、中国摄协纪实摄影委员会第十届委员联展于榆阳区文化艺术中心精彩亮相。展览以巧思构筑展陈空间，为观众营造沉浸式、体验式的观展感受，赋予影像作品更鲜活的感染力。第30届国展精品展巡展（榆林站）、“绿水青山在安吉”全国优秀摄影作品展（榆林站）、“九曲入榆·光影长河”沿黄九省（区）摄影联展、“长城·镇北台”专题展览、第二届中国手机摄影大展陕西分赛区摄影展、“聚焦时代·十城影纪”十省十市摄影联盟展、“秦韵万象·十市光影”陕西省摄影联展、“绿洲·新都·光影榆林”榆林市摄影联展、晋蒙宁陕周边十县旗摄影联展、“影像在场·全民共创”榆林全国摄影大集报名展等多个展览也在此间连番登场。五大展区，万幅光影。从专业国展精品到大众共创影像，从黄河文明深度到长城精神厚度，这场跨越地域与风格的影像对话，正以鲜活的视觉语言，向外界递出一张属于榆林的崭新城市名片。\n【",
+      "title": "香港师生走读西安 沉浸式感受秦文明魅力",
+      "display_title": "香港师生走读西安 沉浸式感受秦文明魅力",
+      "summary": "香港师生走读西安 沉浸式感受秦文明魅力",
+      "time": "12-21 12:50",
+      "link": "https://www.shx.chinanews.com.cn/news/2026/1221/113143.html",
+      "copy_text": "香港师生走读西安 沉浸式感受秦文明魅力\nhttps://www.shx.chinanews.com.cn/news/2026/1221/113143.html",
+      "excerpt": "中新网西安12月20日电 题：香港师生走读西安 沉浸式感受秦文明魅力\n中新网记者 杨英琦\n“两千多年前的文化冲击延续至今，兵马俑让我们真切地感受到了秦代文明的魅力。”走出秦始皇帝陵博物院，14岁的香港圣芳济书院学生黄启颖感叹道。\n近日，来自香港13所中学的140余位师生走进西安，参与以“艺术科技”为主题的“缔造未来”青少年创新发展项目“祖国探索之旅”，沉浸式感受历史文化与艺术科技的创新融合。\n图为香港学生在秦始皇帝陵博物院内拍照留念。杨英琦 摄\n初到西安的黄启颖，早已在影像资料里见过兵马俑的模样，可当真正站在俑坑边上，内心依旧满是震撼。“很难想象在没有现代科技的秦代，可以造就如此规模宏大的兵马俑军阵，既还原秦军风貌，也展示出古人高超的制陶技艺。”\n看完宏大的地下军阵，香港师生们又化身“文物修复师”，上手体验陶俑修复工作。工作台前，碎片、粘合剂整齐摆放，香港华英中学的方梓乔凝神盯着手中的胶水，小心地将一块块残破陶片对齐拼接。“这个过程很有趣，也让我切身体会到文物修复工作的不易。”\n图为香港学生方梓乔正在体验文物修复工作。杨英琦 摄\n实景演艺《赳赳大秦》演出现场，舞台光影流转变幻，观众席缓缓移动，沉浸式驶入“历史现场”。金戈铁马的壮阔图景、雄浑浩荡的秦风故事扑面而来，在场的香港师生屏息凝神，不时发出阵阵惊叹。书页间遥远缥缈的秦朝历史，在此刻变得触手可及。\n“我最大的感受是震撼与欣喜——震撼于陕西深厚的历史积淀，欣喜于学生们的高度投入。看到传统文化以崭新的艺术科技形式，如此鲜活、自然地吸引着学生，令人深感此行意义非凡。”教授视觉艺术课程的香港赛马会万钧毅智书院老师蔡佩燕表示，她希望学生们全情投入当地文化氛围，在心中播下对艺术科技好奇与认同的种子，并在返港后主动探索更多国家历史、科技及艺术文化。\n图为香港师生在秦始皇帝陵博物院参观。杨英琦 摄\n在西安，香港师生们还动手制作面花、糖画，体验“可食的艺术”；欣赏秦腔、木偶剧，领略古老地方戏曲的独特风采与深厚韵味；在非遗代表性传承人的指导下，体验木版年画、团扇书写等，沉浸式感受中华传统技艺里蕴藏的文化意趣。\n据悉，“缔造未来”青少年创新发展项目由中国宋庆龄基金会主办，公益慈善研究院、香港赛马会慈善信托基金联合捐赠，香港青年协会作为策略伙伴，中国宋庆龄青少年科技文化交流中心承办。“祖国探索之旅”研学活动作为其中的重点活动，以艺术与科技为主线，串联历史文脉与时代创新，让香港学生了解传统艺术与现代科技互相赋能的生动实践，并在实地探访、互动体验和创作分享中，感受中华优秀传统文化的恒久魅力与国家创新发展的蓬勃活力。第二期活动将于2026年12月28日至2027年1月1日在北京、上海开展。(完)",
       "verified": true
     },
     {
       "media": "中国新闻网",
-      "title": "探访智慧煤矿-陕西陕煤曹家滩矿",
-      "display_title": "探访智慧煤矿-陕西陕煤曹家滩矿",
-      "summary": "探访智慧煤矿-陕西陕煤曹家滩矿",
-      "time": "12-19 21:32",
-      "link": "https://www.chinanews.com.cn/m/tp/hd/2026/1219/183626.shtml",
-      "copy_text": "探访智慧煤矿-陕西陕煤曹家滩矿\nhttps://www.chinanews.com.cn/m/tp/hd/2026/1219/183626.shtml",
-      "excerpt": "探访智慧煤矿-陕西陕煤曹家滩矿-中国新闻网\n首页\n新闻\n国际\n图片\n文娱\n财经\n军事\n港澳台\n产经\n视频\n体育\n地方\n华人\n最新\n生活经\n探访智慧煤矿-陕西陕煤曹家滩矿\n中国新闻网 -->\n2026-12-19 21:31\n显示图片 -->\n12月19日，陕西榆林，曹家滩矿业火车正在智能化装运。陕西陕煤曹家滩矿是国家首批智能化示范煤矿。企业以培育新质生产力为导向，构建起一个云数据中心、一个管控平台、六大功能中心和116个子系统融合联动的智慧矿山体系，推动生产过程自动化、安全监控数字化、信息管理模型化、生产管理可视化、过程管控智能化。“曹家滩煤” 煤质优良，是知名的洁净煤、环保煤，广泛应用于化工、电力等行业。\n中新社发 毛建军 摄\n12月19日，陕西榆林，曹家滩煤矿业工人在维护十米超大采高采煤机。\n中新社发 毛建军 摄\n12月19日，陕西榆林，曹家滩矿业工人清洁采煤工作面。\n中新社发 毛建军 摄\n12月19日，陕西榆林，曹家滩矿业工人在井下工作面检修设备。\n中新社发 毛建军 摄\n12月19日，陕西榆林，陕煤曹家滩矿业工人在井下工作面作业。\n中新社发 毛建军 摄\n12月19日，陕西榆林，陕煤曹家滩矿业工人在井下工作面观察采煤情况。\n中新社发 毛建军 摄\n12月19日，陕西榆林，工作人员在陕煤曹家滩生产指挥中心值守。\n中新社发 毛建军 摄\n分享\n320\n-->\n阅读推荐\n进入新闻频道\n-->\n热门图片\n进入图片频道\n精彩视频\n进入视频频道\n-->",
-      "verified": true
+      "title": "陕西多举措推动医保政策落地见效",
+      "display_title": "陕西多举措推动医保政策落地见效",
+      "summary": "陕西多举措推动医保政策落地见效",
+      "time": "12-21 12:26",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9PZjZpeGg1TG92LUNJNXdWV0NENFJINVEzME1VWTFsZTBFWEtTUUlkb1pfLXV3Uko5VFpHWnBEbXB6MlJHdnBTU0JXTGVxU0Fiak85S0Z2ZVBpZEd4cHN3SEJNQVMzUi1JZjUw?oc=5",
+      "copy_text": "陕西多举措推动医保政策落地见效\nhttps://news.google.com/rss/articles/CBMia0FVX3lxTE9PZjZpeGg1TG92LUNJNXdWV0NENFJINVEzME1VWTFsZTBFWEtTUUlkb1pfLXV3Uko5VFpHWnBEbXB6MlJHdnBTU0JXTGVxU0Fiak85S0Z2ZVBpZEd4cHN3SEJNQVMzUi1JZjUw?oc=5",
+      "verified": false
     },
     {
       "media": "中国新闻网",
@@ -479,13 +770,24 @@
     },
     {
       "media": "中国新闻网",
-      "title": "香港师生走读西安 沉浸式感受秦文明魅力",
-      "display_title": "香港师生走读西安 沉浸式感受秦文明魅力",
-      "summary": "香港师生走读西安 沉浸式感受秦文明魅力",
-      "time": "12-20 20:38",
-      "link": "https://www.chinanews.com.cn/sh/2026/12-20/10752089.shtml",
-      "copy_text": "香港师生走读西安 沉浸式感受秦文明魅力\nhttps://www.chinanews.com.cn/sh/2026/12-20/10752089.shtml",
-      "excerpt": "中新网 西安12月20日电 题：香港师生走读西安 沉浸式感受秦文明魅力\n中新网 记者 杨英琦\n“两千多年前的文化冲击延续至今，兵马俑让我们真切地感受到了秦代文明的魅力。”走出秦始皇帝陵博物院，14岁的香港圣芳济书院学生黄启颖感叹道。\n近日，来自香港13所中学的140余位师生走进西安，参与以“艺术科技”为主题的“缔造未来”青少年创新发展项目“祖国探索之旅”，沉浸式感受历史文化与艺术科技的创新融合。\n图为香港学生在秦始皇帝陵博物院内拍照留念。杨英琦 摄\n初到西安的黄启颖，早已在影像资料里见过兵马俑的模样，可当真正站在俑坑边上，内心依旧满是震撼。“很难想象在没有现代科技的秦代，可以造就如此规模宏大的兵马俑军阵，既还原秦军风貌，也展示出古人高超的制陶技艺。”\n看完宏大的地下军阵，香港师生们又化身“文物修复师”，上手体验陶俑修复工作。工作台前，碎片、粘合剂整齐摆放，香港华英中学的方梓乔凝神盯着手中的胶水，小心地将一块块残破陶片对齐拼接。“这个过程很有趣，也让我切身体会到文物修复工作的不易。”\n图为香港学生方梓乔正在体验文物修复工作。杨英琦 摄\n实景演艺《赳赳大秦》演出现场，舞台光影流转变幻，观众席缓缓移动，沉浸式驶入“历史现场”。金戈铁马的壮阔图景、雄浑浩荡的秦风故事扑面而来，在场的香港师生屏息凝神，不时发出阵阵惊叹。书页间遥远缥缈的秦朝历史，在此刻变得触手可及。\n“我最大的感受是震撼与欣喜——震撼于陕西深厚的历史积淀，欣喜于学生们的高度投入。看到传统文化以崭新的艺术科技形式，如此鲜活、自然地吸引着学生，令人深感此行意义非凡。”教授视觉艺术课程的香港赛马会万钧毅智书院老师蔡佩燕表示，她希望学生们全情投入当地文化氛围，在心中播下对艺术科技好奇与认同的种子，并在返港后主动探索更多国家历史、科技及艺术文化。\n图为香港师生在秦始皇帝陵博物院参观。杨英琦 摄\n在西安，香港师生们还动手制作面花、糖画，体验“可食的艺术”；欣赏秦腔、木偶剧，领略古老地方戏曲的独特风采与深厚韵味；在非遗代表性传承人的指导下，体验木版年画、团扇书写等，沉浸式感受中华传统技艺里蕴藏的文化意趣。\n据悉，“缔造未来”青少年创新发展项目由中国宋庆龄基金会主办，公益慈善研究院、香港赛马会慈善信托基金联合捐赠，香港青年协会作为策略伙伴，中国宋庆龄青少年科技文化交流中心承办。“祖国探索之旅”研学活动作为其中的重点活动，以艺术与科技为主线，串联历史文脉与时代创新，让香港学生了解传统艺术与现代科技互相赋能的生动实践，并在实地探访、互动体验和创作分享中，感受中华优秀传统文化的恒久魅力与国家创新发展的蓬勃活力。第二期活动将于2026年12月28日至2027年1月1日在北京、上海开展。(完)\n【",
+      "title": "“李静训和她的时代（西安站）”展览开幕",
+      "display_title": "“李静训和她的时代（西安站）”展览开幕",
+      "summary": "“李静训和她的时代（西安站）”展览开幕",
+      "time": "12-21 12:24",
+      "link": "https://www.shx.chinanews.com.cn/news/2026/1221/113130.html",
+      "copy_text": "“李静训和她的时代（西安站）”展览开幕\nhttps://www.shx.chinanews.com.cn/news/2026/1221/113130.html",
+      "excerpt": "中新网西安12月21日电 (记者 阿琳娜)“李静训和她的时代(西安站)”展览20日在西安碑林博物馆对公众展出。时隔七十载，九岁女孩李静训的随葬珍宝，回到了她生活与安葬的城市。\n展览展出中国国家博物馆藏李静训墓葬出土文物等珍品220件，同时遴选陕西、宁夏、河南、江苏等地10余家文博单位北朝至隋代珍贵文物300余件。展览共展出520余件组文物，囊括北朝至隋代的重要考古发现。\n图为展出的嵌珍珠宝石金项链。阿琳娜 摄\n李静训，字小孩，生于开皇之末，卒于大业之初，曾祖父李贤为北周柱国、骠骑大将军，外祖父为北周宣帝宇文赟，外祖母杨丽华为隋文帝杨坚嫡长女。李静训自幼由外祖母杨丽华养育于宫中，公元608年，李静训随外祖母到山西汾源行宫避暑时不幸染疾夭逝。李静训墓由皇室出资，外祖母杨丽华主持规划。\n本次展览设“已复入长安”“青白漾月晖”“远物来重译”“区宇归宁一”四个单元，展出的闹蛾金钗、嵌珍珠宝石金项链、嵌珍珠宝石金手镯等珍品，呈现出妆饰之美；镶金边白玉杯、高足金杯等，展现了雅致的宫廷生活；白釉双龙柄联腹传瓶、白釉兽面纹双系扁壶等器物，承南器北传之风雅，融胡风西来之意趣，尽显隋代制瓷业兼容并蓄的造物观念。\n图为展出的闹蛾金钗。阿琳娜 摄\n李静训墓出土的嵌珍珠宝石金项链，红、蓝宝石相映生辉，莹白珍珠错落有致。项链的多面体金珠、宝石凹雕等工艺，异域特征鲜明，是隋代东西文明交流的珍贵物证。\n青釉八系罐出土时，罐中尚留存炭化核桃，这是李静训的零食罐。疼爱她的外祖母，曾试图将一切美好打包，陪她长眠。金银珠玉如是，一罐核桃亦如是。\n图为展出的青釉八系罐。阿琳娜 摄\n据介绍，本次西安站展览在北周隋代的制度革新以及隋代丝路交流、家族姻亲、城市营建等方面增补展品与内容，系统展出李静训墓出土的代表性文物，勾勒出李静训身后李氏、宇文氏、杨氏、独孤氏的家族故事，铺设出由人及物、以物见史的叙事线索，系统描绘出隋代政治制度、经济交流、社会文化、民族融合等方面波澜壮阔的时代图景。(完)",
+      "verified": true
+    },
+    {
+      "media": "中国新闻网",
+      "title": "香港师生“邂逅”陕西非遗 沉浸式感受民俗魅力",
+      "display_title": "香港师生“邂逅”陕西非遗 沉浸式感受民俗魅力",
+      "summary": "香港师生“邂逅”陕西非遗 沉浸式感受民俗魅力",
+      "time": "12-21 09:30",
+      "link": "https://www.chinanews.com.cn/tp/2026/12-21/10752207.shtml",
+      "copy_text": "香港师生“邂逅”陕西非遗 沉浸式感受民俗魅力\nhttps://www.chinanews.com.cn/tp/2026/12-21/10752207.shtml",
+      "excerpt": "近日，以“艺术科技”为主题的“缔造未来”青少年创新发展项目祖国探索之旅来到陕西西安，来自香港13所中学的140余位师生沉浸式体验陕西剪纸、秦腔、木版年画等非遗代表性项目，感受传统文化魅力。图为香港学生学习剪纸。杨英琦 摄\n近日，以“艺术科技”为主题的“缔造未来”青少年创新发展项目祖国探索之旅来到陕西西安，来自香港13所中学的140余位师生沉浸式体验陕西剪纸、秦腔、木版年画等非遗代表性项目，感受传统文化魅力。图为香港学生尝试在团扇上书写书法。杨英琦 摄\n近日，以“艺术科技”为主题的“缔造未来”青少年创新发展项目祖国探索之旅来到陕西西安，来自香港13所中学的140余位师生沉浸式体验陕西剪纸、秦腔、木版年画等非遗代表性项目，感受传统文化魅力。图为香港师生观看木偶戏表演。杨英琦 摄\n近日，以“艺术科技”为主题的“缔造未来”青少年创新发展项目祖国探索之旅来到陕西西安，来自香港13所中学的140余位师生沉浸式体验陕西剪纸、秦腔、木版年画等非遗代表性项目，感受传统文化魅力。图为香港学生身着汉服合影留念。杨英琦 摄\n近日，以“艺术科技”为主题的“缔造未来”青少年创新发展项目祖国探索之旅来到陕西西安，来自香港13所中学的140余位师生沉浸式体验陕西剪纸、秦腔、木版年画等非遗代表性项目，感受传统文化魅力。图为香港学生展示自己的木版年画作品。杨英琦 摄\n近日，以“艺术科技”为主题的“缔造未来”青少年创新发展项目祖国探索之旅来到陕西西安，来自香港13所中学的140余位师生沉浸式体验陕西剪纸、秦腔、木版年画等非遗代表性项目，感受传统文化魅力。图为香港学生体验唐代煎茶技艺。杨英琦 摄\n【",
       "verified": true
     },
     {
@@ -493,10 +795,117 @@
       "title": "地球与行星科学前沿及学科发展战略论坛在西安举行",
       "display_title": "地球与行星科学前沿及学科发展战略论坛在西安举行",
       "summary": "地球与行星科学前沿及学科发展战略论坛在西安举行",
-      "time": "12-19 20:27",
-      "link": "https://www.chinanews.com.cn/gn/2026/12-19/10751745.shtml",
-      "copy_text": "地球与行星科学前沿及学科发展战略论坛在西安举行\nhttps://www.chinanews.com.cn/gn/2026/12-19/10751745.shtml",
-      "excerpt": "中新网 西安12月19日电 (记者 阿琳娜)由西北大学主办的地球与行星科学前沿及学科发展战略论坛19日在西安举行。来自全国各地的地学领域两院院士、顶尖专家共180余位，围绕地球与行星科学前沿重大科学问题、地球科学发展战略、地学高等教育改革与拔尖创新人才培养等开展深入研讨，共谋中国地球与行星科学高质量发展大计。论坛开幕式上，西北大学地球与行星科学学院正式揭牌成立。\n地球与行星科学前沿及学科发展战略论坛举行。西北大学供图\n西北大学地质学科创建于1939年，是国家“双一流”建设学科。87年来，先后诞生了“地壳波浪状镶嵌构造学说”“秦岭立交桥式壳幔三维构造模型”“三幕式寒武纪大爆发假说”等重大理论成果，建有大陆演化与早期生命全国重点实验室等国家级科研平台，培养了万余名地学人才，享有“中华石油英才之母”“地质学家摇篮”的美誉。\n据介绍，从“地质学系”到“地球与行星科学学院”，名称之变，承载着西大地学扎根西部、以学报国的家国情怀，彰显了厚植基础、开拓创新的学术追求，也标志着西北大学地质学科建设迈入面向地球系统科学、聚力深地深空深海探测、服务国家重大战略的崭新阶段。\n西北大学地球与行星科学学院揭牌成立。西北大学供图\n西北大学党委书记蒋林表示，面对新一轮科技革命和产业变革，学校将以地球与行星科学学院成立为契机，加快布局行星地质、关键矿产、防灾减灾、地球信息与人工智能等方向，深度参与“嫦娥”“天问”任务与样品研究，推动地学与生命科学、物理、化学、电子信息等学科深度交叉，围绕大陆起源、生命起源、大气和海洋起源等重大科学问题开展联合攻关，进一步完善地学拔尖创新人才培养体系，深化国际交流与产学研合作，加快推进世界一流学科建设。\n学校1973级校友、中国科学院院士翟明国代表校友致辞。翟明国深情回顾了在母校求学的难忘岁月和毕业50年来的科研经历，追忆了老一辈地质学家筚路蓝缕、坚守创业的奋斗历程。他结合西北大学在石油地质、大陆地质、古生物学等领域的发展实践，阐释了地质学向行星科学拓展的学科内涵。希望学院传承“公诚勤朴”的校训精神，坚守野外实践和直接观测这一地质科学的灵魂，发扬学以致用的办学传统，在传承与创新中不断开拓地球与行星科学研究新领域。\n开幕式后，多位院士围绕地球与行星科学领域国际前沿和重大科学问题作大会特邀报告，聚焦传统地球科学向地球系统科学转型、深地深空深海探测、人工智能与大数据赋能地学研究、行星地质演化、能源资源与灾害防控等前沿议题，分享最新科研成果和学术观点。与会专家围绕学科布局优化、交叉融合路径、课程体系重构、高层次人才培养模式及地球与行星科学学院建设等开展专题交流，为地学学科未来发展建言献策。\n据介绍，西北大学将以此次论坛为契机，充分吸收院士专家的真知灼见，进一步优化学科专业布局，强化有组织科研，推动科研平台资源转化为育人优势，持续培养地学拔尖创新人才，为加快实现高水平科技自立自强、服务国家和区域经济社会高质量发展贡献力量。(完)\n【",
+      "time": "12-21 12:30",
+      "link": "https://www.shx.chinanews.com.cn/news/2026/1221/113136.html",
+      "copy_text": "地球与行星科学前沿及学科发展战略论坛在西安举行\nhttps://www.shx.chinanews.com.cn/news/2026/1221/113136.html",
+      "excerpt": "中新网西安12月19日电 (记者 阿琳娜)由西北大学主办的地球与行星科学前沿及学科发展战略论坛19日在西安举行。来自全国各地的地学领域两院院士、顶尖专家共180余位，围绕地球与行星科学前沿重大科学问题、地球科学发展战略、地学高等教育改革与拔尖创新人才培养等开展深入研讨，共谋中国地球与行星科学高质量发展大计。论坛开幕式上，西北大学地球与行星科学学院正式揭牌成立。\n地球与行星科学前沿及学科发展战略论坛举行。西北大学供图\n西北大学地质学科创建于1939年，是国家“双一流”建设学科。87年来，先后诞生了“地壳波浪状镶嵌构造学说”“秦岭立交桥式壳幔三维构造模型”“三幕式寒武纪大爆发假说”等重大理论成果，建有大陆演化与早期生命全国重点实验室等国家级科研平台，培养了万余名地学人才，享有“中华石油英才之母”“地质学家摇篮”的美誉。\n据介绍，从“地质学系”到“地球与行星科学学院”，名称之变，承载着西大地学扎根西部、以学报国的家国情怀，彰显了厚植基础、开拓创新的学术追求，也标志着西北大学地质学科建设迈入面向地球系统科学、聚力深地深空深海探测、服务国家重大战略的崭新阶段。\n西北大学地球与行星科学学院揭牌成立。西北大学供图\n西北大学党委书记蒋林表示，面对新一轮科技革命和产业变革，学校将以地球与行星科学学院成立为契机，加快布局行星地质、关键矿产、防灾减灾、地球信息与人工智能等方向，深度参与“嫦娥”“天问”任务与样品研究，推动地学与生命科学、物理、化学、电子信息等学科深度交叉，围绕大陆起源、生命起源、大气和海洋起源等重大科学问题开展联合攻关，进一步完善地学拔尖创新人才培养体系，深化国际交流与产学研合作，加快推进世界一流学科建设。\n学校1973级校友、中国科学院院士翟明国代表校友致辞。翟明国深情回顾了在母校求学的难忘岁月和毕业50年来的科研经历，追忆了老一辈地质学家筚路蓝缕、坚守创业的奋斗历程。他结合西北大学在石油地质、大陆地质、古生物学等领域的发展实践，阐释了地质学向行星科学拓展的学科内涵。希望学院传承“公诚勤朴”的校训精神，坚守野外实践和直接观测这一地质科学的灵魂，发扬学以致用的办学传统，在传承与创新中不断开拓地球与行星科学研究新领域。\n开幕式后，多位院士围绕地球与行星科学领域国际前沿和重大科学问题作大会特邀报告，聚焦传统地球科学向地球系统科学转型、深地深空深海探测、人工智能与大数据赋能地学研究、行星地质演化、能源资源与灾害防控等前沿议题，分享最新科研成果和学术观点。与会专家围绕学科布局优化、交叉融合路径、课程体系重构、高层次人才培养模式及地球与行星科学学院建设等开展专题交流，为地学学科未来发展建言献策。\n据介绍，西北大学将以此次论坛为契机，充分吸收院士专家的真知灼见，进一步优化学科专业布局，强化有组织科研，推动科研平台资源转化为育人优势，持续培养地学拔尖创新人才，为加快实现高水平科技自立自强、服务国家和区域经济社会高质量发展贡献力量。(完)",
+      "verified": true
+    },
+    {
+      "media": "中国新闻网",
+      "title": "咸阳市文化艺术交流团在阿拉山口开展采风慰问活动",
+      "display_title": "咸阳市文化艺术交流团在阿拉山口开展采风慰问活动",
+      "summary": "咸阳市文化艺术交流团在阿拉山口开展采风慰问活动",
+      "time": "12-21 16:28",
+      "link": "https://www.xj.chinanews.com/dizhou/2026-12-21/detail-ihfpfiqn6820566.shtml",
+      "copy_text": "咸阳市文化艺术交流团在阿拉山口开展采风慰问活动\nhttps://www.xj.chinanews.com/dizhou/2026-12-21/detail-ihfpfiqn6820566.shtml",
+      "excerpt": "12月20日，咸阳市文化艺术交流团在阿拉山口开展采风慰问活动，先后走进铁路综合查验场、国门景区实地采风，前往阿拉山口边防连慰问戍边官兵，送上文艺演出、赠送书画作品，以三秦文艺力量致敬边关卫士，深化陕疆文化交流，厚植军民鱼水情。\n阿拉山口是第二座亚欧大陆桥关键节点、我国向西开放重要门户，是亚欧跨境贸易往来的黄金通道。交流团首先来到阿拉山口铁路综合查验场，实地观摩中欧班列查验等作业环节，详细询问口岸通关模式、便利化改革举措、班列运行保障等情况，现场感受这座丝路枢纽口岸高效繁忙的运行状态，直观体会阿拉山口口岸向西开放的活力，深刻领略其作为丝绸之路经济带陆上核心枢纽，联通欧亚、服务全国、赋能区域高质量发展的硬核实力与门户担当。\n在国门景区，交流团成员在界碑旁聆听口岸经济社会发展情况介绍，感受边城高质量发展的日新月异，大家满怀豪情开展歌唱、摄影活动，接受爱国主义教育，感悟守土固边责任和口岸建设者扎根边疆、担当奉献的精神。\n咸阳市唢呐演奏青年文艺骨干晁紫薇说：“阿拉山口是对外开放的重要口岸，今天来到国门、英雄山，真切感受到一代代建设者不畏艰苦、扎根边疆的奋斗精神。这些珍贵的故事，都是我们文艺创作最好的素材。回去之后，我们会用心打磨作品，把国门风采、边疆精神展现出来。\n在阿拉山口边防连，慰问文艺演出精彩上演。歌曲《向往》《把一切献给党》《幸福中国一起走》、琵琶独奏《送我一支玫瑰花》《彝族舞曲》、独舞《瑶光秦赋》、唢呐独奏《沸腾的黄土地》《秦腔即兴曲》等文艺节目轮番登场，精彩的演绎饱含浓浓的援疆情谊。连队官兵也激情献唱《边关有我》，表达保家卫国、戍守边关的信心和决心。合唱《春风十万里》将气氛推向高潮，赢得官兵热烈掌声。\n演出期间，邓宇春、刘泉、季子泉、李伟等书画艺术家现场挥毫，向官兵赠送家国主题书画作品，寄托军民同心、边疆安定的美好祝愿。交流团成员表示，本次国门一线采风收获颇丰，将把所见所闻所感转化为创作成果，讲好国门戍边故事，持续推动陕疆文化交往交流交融，发挥文化润疆的积极作用，为铸牢中华民族共同体意识助力加油。\n中国书法家协会会员、咸阳市书法家协会主席邓宇春表示：“用我们中华民族的传统书法来弘扬我们的优秀传统文化，弘扬我们咸阳与新疆阿拉山口人民的交流的融合，为我们的经济、政治、文化建设贡献自己的力量。”（格日乐图）\n【",
+      "verified": true
+    },
+    {
+      "media": "中国新闻网",
+      "title": "一扫失利阴霾 陕西榆林天泽女篮主场大胜贵州三力",
+      "display_title": "一扫失利阴霾 陕西榆林天泽女篮主场大胜贵州三力",
+      "summary": "一扫失利阴霾 陕西榆林天泽女篮主场大胜贵州三力",
+      "time": "12-21 15:18",
+      "link": "https://www.chinanews.com.cn/ty/2026/12-21/10752364.shtml",
+      "copy_text": "一扫失利阴霾 陕西榆林天泽女篮主场大胜贵州三力\nhttps://www.chinanews.com.cn/ty/2026/12-21/10752364.shtml",
+      "excerpt": "中新网 陕西榆林12月21日电 (记者 张一辰)2026-2027赛季中国女子篮球联赛(WCBA)常规赛B组第七轮赛事20日晚间进行，坐镇主场的陕西榆林天泽女篮以109比68大比分击败贵州三力女篮，109分创下球队本赛季单场得分新高。同时，本场赛事为“榆林农商银行主题之夜”专场，丰富的现场互动环节，营造出热烈浓厚的主场观赛氛围。\n图为双方球员篮下混战。 何嵩 摄\n经历上一轮主场输球之后，陕西榆林天泽女篮此役开局状态火热。理查德森突破造犯规两罚命中，杰克逊连续拼抢篮板送出助攻，王秋懿、王思文接连完成抢断，主队迅速打出9比1的进攻高潮迫使对手请求暂停。暂停过后陕西队依旧牢牢掌控比赛节奏，贵州队首节得分多依靠罚球获得，陕西队则内外线多点开花。首节比赛结束，陕西队以39比15建立巨大领先优势。\n次节开赛陕西队再取6分，分差迅速扩大至30分以上，陕西队大面积启用轮换阵容，场上最大分差一度达到53分。进入末节，贵州三力女篮奋起直追，单节打出18比11，但无力扭转战局，最终陕西榆林天泽女篮以41分的分差拿下本场胜利。此役陕西全队12名球员悉数登场，11人取得得分。\n本场“榆林农商银行主题之夜”设置多项特色环节，比赛暂停时段安排品牌展示、文明观赛手举牌巡场，现场还有200人规模的主题助威团，全场三千余名观众手持助威道具观赛。\n根据赛程，12月22日，陕西榆林天泽女篮将继续在榆林市体育中心体育馆，再度迎战贵州三力女篮。(完)\n【",
+      "verified": true
+    },
+    {
+      "media": "中国新闻网",
+      "title": "岁末杨凌“卖树”忙 仿真植物链装点全球四季",
+      "display_title": "岁末杨凌“卖树”忙 仿真植物链装点全球四季",
+      "summary": "岁末杨凌“卖树”忙 仿真植物链装点全球四季",
+      "time": "12-21 12:37",
+      "link": "https://www.shx.chinanews.com.cn/news/2026/1221/113139.html",
+      "copy_text": "岁末杨凌“卖树”忙 仿真植物链装点全球四季\nhttps://www.shx.chinanews.com.cn/news/2026/1221/113139.html",
+      "excerpt": "中新社陕西杨凌12月18日电 题：岁末杨凌“卖树”忙 仿真植物链装点全球四季\n中新社记者 杨英琦 李一璠\n每至岁末，一批批海外客商专程赶往中国西北的陕西杨凌“买树”。在这座素有“中国农科城”之称的小城里，他们相中的树无须浇水也能四季常青。\n从一片叶子、一簇松针，到一棵圣诞树、一片雨林，各式各样的仿真植物在当地工厂里“生长”。从杨凌启程，这些制树原料和成品，有的从港口出海，有的搭乘中欧班列一路向西，装点着世界各地的客厅、商场和街区。\n在陕西龙星新材料科技有限公司的杨凌生产基地，今年已有上百批海外客商前来选品。中新社记者近日走进生产车间看到，自动化生产线有序运转，注塑产线上的工人正仔细查看刚刚成形的叶片，组配车间里一根根枝条被依次挂上树干，一棵圣诞树渐渐有了模样。\n12月11日，工人正在位于陕西杨凌的生产基地进行绑枝工序。中新社记者 李一璠 摄\n“为了让一棵树看起来自然，枝条要有疏有密，叶片也要有深有浅，以显出新叶、老叶的差别。”陕西龙星新材料科技有限公司海外业务负责人冯倩倩介绍说，杨凌的农业科技“基因”，为仿真植物研发提供了独特灵感。真实植物的生长形态、纹理色泽，都是研发人员细细揣摩的对象。\n一棵“树”的生长依托于完整的产业链。“以前做一棵树，原材料、零部件等需从不同地方采购。现在全流程在杨凌就能完成。”冯倩倩说，海外客商从看样品，提出修改意见到成品制作，在杨凌只需1天。\n据了解，该企业于2018年落户杨凌，先后建起原材料生产车间和圣诞树组配车间。目前，该公司杨凌生产基地的产品年出口额已连续三年超一亿元人民币，销往全球100多个国家和地区。\n12月11日，图为陕西杨凌一圣诞树成品展示厅。中新社记者 杨英琦 摄\n今年前11个月，陕西进出口总值首次突破万亿元人民币，增速居全国首位。在这份外贸成绩单里，既有集成电路、汽车等“出口大户”，也有来自杨凌的一簇簇“松针”、一棵棵圣诞树。\n海外客商的采购清单也在悄然变化。陕西汉元新材料科技有限公司厂长邸豪表示，近年来，采购需求逐渐从单件装饰品延伸至整体空间设计，厂家也要在选材、造型和色彩搭配上提早下功夫，“西欧偏爱简约造型，东欧讲究空间层次丰富，北美风格大胆、注重灯光效果，澳大利亚等地则更看重软装搭配”。\n面向国内市场的产品则多了些中式韵味。杨凌一仿真植物展厅内，一棵古韵十足的松柏备受瞩目。“这是我们专门为国内市场打造的‘长安树’。相较圣诞树而言，这款仿真松柏更符合中式美学。”邸豪说，枝条舒展的迎客松、寓意“事事如意”的柿子树、小巧的多肉盆栽以及苹果等特色农产品仿真果饰，颇受中国消费者青睐。\n12月11日，图为位于陕西杨凌的一家仿真植物企业展厅。中新社记者 李一璠 摄\n眼下，正值海外圣诞消费旺季，远在中国西北的工厂里，当季订单已悉数完成交付，新一轮的产品研发又提上日程。一个月后，数十款高端仿真圣诞树、拼接款花环等新品将从杨凌启程，亮相德国法兰克福的展会。\n“世界各地的节日、文化不同，但所有人迎接节日的郑重与欢喜却是相通的。”车间里，陕西青年杨青青正忙着检测仿真松叶的阻燃性能，“我严格把关每一片叶子的质量，希望能向更多人传递这份来自中国的祝福。”她的工作服背后印着一行小字：为世界提供爱的礼物。(完)",
+      "verified": true
+    },
+    {
+      "media": "中国新闻网",
+      "title": "陕西—中亚人工智能产业应用合作平台对接活动在西安举办",
+      "display_title": "陕西—中亚人工智能产业应用合作平台对接活动在西安举办",
+      "summary": "陕西—中亚人工智能产业应用合作平台对接活动在西安举办",
+      "time": "12-21 12:55",
+      "link": "https://www.shx.chinanews.com.cn/news/2026/1221/113146.html",
+      "copy_text": "陕西—中亚人工智能产业应用合作平台对接活动在西安举办\nhttps://www.shx.chinanews.com.cn/news/2026/1221/113146.html",
+      "excerpt": "中新网西安12月18日电 (记者 张一辰 李一璠)18日，陕西—中亚人工智能产业应用合作平台对接活动在西安举行。活动由陕西省贸促会、陕西省工业和信息化厅联合主办。\n陕西省贸促会党组书记王宏伟表示，本次对接会专门邀请中亚人工智能重点园区、工商机构及企业代表，带来当地在智慧矿山、智能制造、智慧农业和水利等方面的数字化转型需求；同步汇聚陕西省内优势资源和骨干企业，输出成熟技术方案与应用成果。\n“陕西地处中国地理中心，是西北区域算力节点，中欧班列和中亚航线能把产品、方案、服务送到中亚项目现场。”陕西省工业和信息化厅副厅长张康宁称，该省人工智能相关企业超过500家，产业链关联企业2.6万余家，形成覆盖基础软硬件、技术算法、应用场景服务的完整链条。\n12月18日，陕西—中亚人工智能产业应用合作平台对接活动在西安举行。 李一璠 摄\n哈萨克斯坦共和国驻西安总领事馆经济参赞伊萨耶夫·阿拜表示，陕西科教资源富集、工业体系完备、产业应用场景丰富，与哈萨克斯坦当前推进产业转型升级的现实需求高度契合，双方在开展人工智能等新兴产业合作有着坚实基础和广阔空间。\n活动还设置专题推介、首发应用场景落地介绍等环节。中亚“IT PARK”相关园区负责人、企业代表介绍园区发展情况与当地产业数字化规划，围绕智慧交通、智慧医疗等方向发布合作需求。会上集中发布4项陕西人工智能首发应用成果，陕西相关企业推介遥感大模型、丝路智合平台等创新解决方案。\n据悉，此次活动依托中国—中亚实业家委员会合作机制，聚焦人工智能赋能实体经济，搭建陕西与中亚人工智能产业应用务实对话平台。参会各方深入交流、积极探寻合作契机，推动陕西人工智能技术方案、应用成果与中亚市场场景需求精准对接。(完)",
+      "verified": true
+    },
+    {
+      "media": "中国新闻网",
+      "title": "陕西确定首批5个省级银发经济产业园培育对象",
+      "display_title": "陕西确定首批5个省级银发经济产业园培育对象",
+      "summary": "陕西确定首批5个省级银发经济产业园培育对象",
+      "time": "12-21 12:27",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1UQWZaZ2wwTFdSMENrb0ZPRnh4M1F6Zi1tQzV1STN1bGhmVi1mZmNzMUV4VmIyaFNoODBhMjU5RzR5aXBDTDh3c1FMNjJjb2lNRlZyUm8xYW9zTWM1LVdJZjRXVFQ1a2hsY2U4?oc=5",
+      "copy_text": "陕西确定首批5个省级银发经济产业园培育对象\nhttps://news.google.com/rss/articles/CBMia0FVX3lxTE1UQWZaZ2wwTFdSMENrb0ZPRnh4M1F6Zi1tQzV1STN1bGhmVi1mZmNzMUV4VmIyaFNoODBhMjU5RzR5aXBDTDh3c1FMNjJjb2lNRlZyUm8xYW9zTWM1LVdJZjRXVFQ1a2hsY2U4?oc=5",
+      "verified": false
+    },
+    {
+      "media": "中国新闻网",
+      "title": "陕西首部非常规水利用管理办法明年1月1日起施行",
+      "display_title": "陕西首部非常规水利用管理办法明年1月1日起施行",
+      "summary": "陕西首部非常规水利用管理办法明年1月1日起施行",
+      "time": "12-21 12:25",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1QRWdqdEhTZW54REJCNWZXZHdDeGNLWW5qWEpzRllyNDlRT1N3QlpSQ3MyMkJKWVVoeVJCZWQtZTVpalJhWXZ4NFMwQnpyV2lPdVpUZEtrWDZwVWt3R0xxb1cwX3hhaWExY2FR?oc=5",
+      "copy_text": "陕西首部非常规水利用管理办法明年1月1日起施行\nhttps://news.google.com/rss/articles/CBMia0FVX3lxTE1QRWdqdEhTZW54REJCNWZXZHdDeGNLWW5qWEpzRllyNDlRT1N3QlpSQ3MyMkJKWVVoeVJCZWQtZTVpalJhWXZ4NFMwQnpyV2lPdVpUZEtrWDZwVWt3R0xxb1cwX3hhaWExY2FR?oc=5",
+      "verified": false
+    },
+    {
+      "media": "中国新闻网",
+      "title": "陕西旅游集团进入“2026年中国旅游集团20强”名单",
+      "display_title": "陕西旅游集团进入“2026年中国旅游集团20强”名单",
+      "summary": "陕西旅游集团进入“2026年中国旅游集团20强”名单",
+      "time": "12-21 12:25",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9lUHlaNlhCZEhRSmlQcTFSZU1vWms4a0pESG55NThBVm5OOE1KVUdGTTdBai1rWWdvU3NYcS13TFlVRVp2MlkwN2lXN01UaHRLN1oyWWlzLWs5VXJhTFB0QmlxS2pnM2FsVTlz?oc=5",
+      "copy_text": "陕西旅游集团进入“2026年中国旅游集团20强”名单\nhttps://news.google.com/rss/articles/CBMia0FVX3lxTE9lUHlaNlhCZEhRSmlQcTFSZU1vWms4a0pESG55NThBVm5OOE1KVUdGTTdBai1rWWdvU3NYcS13TFlVRVp2MlkwN2lXN01UaHRLN1oyWWlzLWs5VXJhTFB0QmlxS2pnM2FsVTlz?oc=5",
+      "verified": false
+    },
+    {
+      "media": "中国新闻网",
+      "title": "“跨越山河·遇见陕西”——“同心杯”征文及短视频大赛颁奖会在西安举办",
+      "display_title": "“跨越山河·遇见陕西”——“同心杯”征文及短视频大赛颁奖会在西安举办",
+      "summary": "“跨越山河·遇见陕西”——“同心杯”征文及短视频大赛颁奖会在西安举办",
+      "time": "12-21 12:41",
+      "link": "https://www.shx.chinanews.com.cn/news/2026/1221/113140.html",
+      "copy_text": "“跨越山河·遇见陕西”——“同心杯”征文及短视频大赛颁奖会在西安举办\nhttps://www.shx.chinanews.com.cn/news/2026/1221/113140.html",
+      "excerpt": "中新网西安12月18日电 (记者 党田野)“跨越山河·遇见陕西”——“同心杯”征文及短视频大赛颁奖会18日在西安举办。来自港澳台海外社团负责人、评审专家、境外获奖代表等各界代表共400余人参加颁奖会。\n图为活动现场。刘星 摄\n活动由陕西省海联事务中心和陕西中华文化学院主办，西安音乐学院、西安航天菁英学校协办。大赛围绕“寻根·传承”“见证·发展”“融合·共创”“感悟·认同”“展望·未来”五个方向创作，面向港澳台同胞和海外侨胞征稿。截至9月30日，收到来自香港、澳门、台湾地区，以及美国、英国、法国、马来西亚等20多个国家的参赛者投稿622件。经评审，158件作品入选优秀作品，其中32件作品分别获得一、二、三等奖和专项奖。\n图为活动现场。杨思雨 摄\n陕西省委统战部副部长、省侨办主任曾德超表示，参赛者以文字追溯源流、以影像传播文化，一字一帧，表达的是对故土家国的热爱、对民族复兴的期盼。他希望获奖代表做“跨越”的使者，把在陕西的所见所感传递给更多海内外亲友；勉励港澳台和海外青年做“遇见”的先锋，用青年话语讲好陕西的历史之美、发展之变、时代之进；期盼各社团学校做“联结”的桥梁，持续发挥纽带作用，推动交往交流常态化，带动更多港澳台海外同胞走进陕西、读懂中国。\n颁奖会现场氛围庄重热烈，西安音乐学院的歌曲《足迹》把颁奖会推向了高潮。参会嘉宾认为，获奖作品新颖独特、诗意盎然，字里行间、画里画外表达了对三秦大地的深情与敬意。\n大赛评审专家常建国表示，参赛作品立意、创意各有亮点，创作者投入充分，本次活动为海外人士打开了解陕西历史文化、发展变迁的窗口，意义深远。\n来自马来西亚的参赛者张诚忠凭借作品《一弦牵秦陇——胡琴为桥，跨越山河遇见陕西》斩获一等奖。“文化有着凝聚人心的力量，我将把这份感悟带给学生，接续文化传承。”张诚忠称，未来自己也会在教学中推介秦腔、长安文化，将民乐之美传递给更多人。\n主办方表示，本次大赛以文化为纽带，深化同港澳台同胞、海外侨胞的联谊交流，助力讲好陕西故事，吸引更多海外同胞关注陕西。(完)",
+      "verified": true
+    },
+    {
+      "media": "中国新闻网",
+      "title": "北安市“塞北延安・周末艺起来”新时代文明实践公益课堂走进校园",
+      "display_title": "北安市“塞北延安・周末艺起来”新时代文明实践公益课堂走进校园",
+      "summary": "北安市“塞北延安・周末艺起来”新时代文明实践公益课堂走进校园",
+      "time": "12-21 16:28",
+      "link": "https://www.hlj.chinanews.com.cn/hljnews/2026/1221/164797.html",
+      "copy_text": "北安市“塞北延安・周末艺起来”新时代文明实践公益课堂走进校园\nhttps://www.hlj.chinanews.com.cn/hljnews/2026/1221/164797.html",
+      "excerpt": "北安市“塞北延安・周末艺起来”新时代文明实践公益课堂走进校园\n2026年12月21日 16:28 |\n来源：中新网黑龙江\n中新网黑龙江新闻12月21日电(周美慧)近日，北安市“塞北延安・周末艺起来”新时代文明实践公益课堂先后走进兆麟小学校、和平小学校，将红色宣讲、艺术教学与非遗体验有机融合，为学生送上内容丰富、形式多样的公益课堂。\n在兆麟小学校，授课教师围绕北安红色故事开展“薪声小匠”宣讲技能培训。8名小宣讲员依次上台试讲，教师从内容表达、肢体动作、发音技巧等方面进行现场指导，帮助学生提升宣讲能力，让红色故事讲得更生动、更有感染力。同步开展的课前律动教学环节，文艺志愿者带领学生学习歌曲《旗帜上的中国》课桌舞，在歌声与舞姿中感悟信仰力量，厚植爱党、爱国、爱家乡的真挚情感。\n在和平小学校，“薪声小匠”宣讲技能培训和非遗剪纸体验课堂同步进行。北安嬷嬷人剪纸传承人现场示范折纸、剪刻等基本步骤，近距离感受本土非遗文化的独特魅力。(完)\n【",
+      "verified": true
+    },
+    {
+      "media": "人民日报",
+      "title": "把地方故事讲出中国意涵",
+      "display_title": "把地方故事讲出中国意涵",
+      "summary": "把地方故事讲出中国意涵",
+      "time": "12-22 00:00",
+      "link": "https://www.peopleapp.com/newspaper/30053824459?date=2026-12-22",
+      "copy_text": "把地方故事讲出中国意涵\nhttps://www.peopleapp.com/newspaper/30053824459?date=2026-12-22",
+      "excerpt": "电影《请不走的门神》海报。 资料图片 取景西安临潼的陕味电影《请不走的门神》，讲述了一则西北年关故事。主角武争良登门索债，未料欠债人早已逃遁，武争良从讨人嫌的要债人，转变为一对留守姐弟的守护神，故事令人啼笑皆非，轻松中不乏温情。这部地方叙事电影，与上半年的话题之作《给阿嬷的情书》，一北一南，气质迥异，但都包含“情与金、义与利”的价值取舍，浸润着浓郁的地域文化和民俗传统，角色之间不是家人胜似家人的情感脉络也遥相呼应。 近年来，地方叙事在文学、电影、剧集等不同文艺样式中兴起，成为一股活力涌动的创作潮流，也勾勒出一个共同课题：如何艺术化地处理文化传统与当代价值、地方叙事与中国故事这两组关系？ 地方是“人”的地方，地方叙事并非对地理空间的直接搬运，而是构筑起“人”与“地方”互动互塑的张力关系。《请不走的门神》里，武争良面冷心热的性格底色，无疑是情节叙事推进、人物关系转化的底层逻辑，而“生、冷、蹭、倔”这些性格特质，也与关中平原那片土地有着密切联系。同样，《白塔之光》里的白塔、《雄狮少年》中的舞狮、《柳浪闻莺》里的越剧，这些深具地方色彩的建筑、技艺、剧种，在片中也成为角色情感、人物抉择的显影液和助推器。 “地方”并非一成不变，而是一个身处现代化进程、融入了当代价值和时代议题的社会空间。不少创作者怀有雄心，尝试以地方经验、地方知识、地方文化为切口，回应形态各异的现实议题。针对",
       "verified": true
     },
     {
@@ -533,25 +942,91 @@
       "verified": true
     },
     {
-      "media": "人民日报",
-      "title": "把创作的根扎进时代和生活（谈艺录）",
-      "display_title": "把创作的根扎进时代和生活（谈艺录）",
-      "summary": "把创作的根扎进时代和生活（谈艺录）",
-      "time": "12-20 00:00",
-      "link": "https://www.peopleapp.com/newspaper/30053811999?date=2026-12-20",
-      "copy_text": "把创作的根扎进时代和生活（谈艺录）\nhttps://www.peopleapp.com/newspaper/30053811999?date=2026-12-20",
-      "excerpt": "习近平总书记在中国文联十二大、中国作协十一大开幕式上的重要讲话中指出：“文艺只有与时代同行、与人民同心，才能充满生机活力。”我与泥土、岩石打了一辈子交道，对此感触颇深。可以说，我的一生都在回答：艺术如何紧随时代、服务人民。 我出生于1937年，我的艺术人生可分为三个阶段。1952年至1955年，在西北艺术学院求学的3年，是我艺术生涯的起步期。记得我在学校上的第一堂课，就是学习毛泽东同志《在延安文艺座谈会上的讲话》。那时，我的心里便已埋下“艺术为人民”的种子。我认识到，艺术创作首先要明白为何而作、为谁而作，这样才不至于失了方向、丢了真情。我和同学们还经常到农村采风，与农民同吃同住同劳动，从黄土地里汲取最质朴的创作养分。泥土是雕塑艺术创作的重要载体，更带着大地和生活的温度。因此，我不顾困难，毅然选择雕塑专业，成为该校第一个学雕塑的女子，从此痴迷雕塑一生。 1962年至1974年，我在敦煌文物研究所（今敦煌研究院）工作了12年，心中那颗“艺术为人民”的种子，在中华文化沃土中逐渐生根。 在敦煌莫高窟，我近距离地观察、临摹历代彩塑，思考它们的源与流、美与魂。让我终生难忘的是，在比对第194窟南、北两尊天王像时，我意外发现它们在衣领翻折、绳带系法等方面有13处细节不一样。通过这种微观研究，我又进一步发现其他塑像的不同点。这令我激动不已，因为我终于读懂古代艺术家如何在既定范式中，赋予每",
+      "media": "经济日报",
+      "title": "“磨刀石”里榨出油",
+      "display_title": "“磨刀石”里榨出油",
+      "summary": "“磨刀石”里榨出油",
+      "time": "12-22 00:00",
+      "link": "http://paper.ce.cn/pc/content/202612/22/content_343861.html",
+      "copy_text": "“磨刀石”里榨出油\nhttp://paper.ce.cn/pc/content/202612/22/content_343861.html",
+      "excerpt": "“磨刀石”里榨出油\n——长庆油田重构低渗透油气勘探逻辑\n本报记者 齐 慧\n近日，我国最大油气田——中国石油天然气股份有限公司长庆油田分公司（以下简称“长庆油田”）在致密储层技术攻坚领域再获关键突破，陇东限流压裂试验区单井试油获24.06吨高产工业油流。这套专门适配“三低”油气储层的新工艺，已完成19口井现场试验，试油成功率达到84.2%，为鄂尔多斯盆地大量沉睡的难动用致密油气资源打开了一条提产增效的新路径。\n作为我国第二大含油气盆地，长庆油田所在的鄂尔多斯盆地油气资源家底丰厚，有着先天特殊的禀赋，盆地内孕育着国际公认的低渗、低压、低丰度“三低”油气藏。从低渗透起步，向特低渗、超低渗挺进，再到解放致密气、攻坚陆相页岩油，长庆油田多年来锚定低效资源高效利用目标，坚持走自主创新道路，在没有成熟开发模板的空白地带一步步摸索。持续刷新地质认识、打磨核心技术、重构开发模式、拓展资源边界，长庆油田实现油气当量连续7年稳定在6000万吨以上，连续14年保持全国油气田产量首位，在旁人看来几乎无解的“磨刀石”里，“榨”出了国内第一大油气田。\n找准油气富集区\n和常规油气连片富集、易于勘探开采不同，鄂尔多斯盆地油气藏隐蔽分散，深埋地下数千米，再加上巨厚黄土层的遮挡，传统勘探方式成本高、效率低，很难支撑大规模开发。\n长庆油田勘探事业部副经理丁雪峰介绍，储层致密坚硬，如同一块“磨刀石”，油气被锁在岩石细微空隙里，流动能力极弱；地层天然压力不足，很难依靠自身能量把油气举升到地面；油层分布不均匀，单位面积储量有限，规模化、经济性开发是一道世界级难题。很长一段时间，盆地里的这类油气资源被视作勘探开发的“禁区”，不少国外专家判定，它并不具备经济开采价值。\n立足独有地质条件，长庆油田率先推动地质理论革新，重构低渗透油气勘探逻辑。\n今年10月下旬，陕西延安白豹川内一口页岩油重点探井进入试油环节。面对储层物性差、非均质性强等难题，科研团队深耕烃源岩品质、含油气性、可压性等基础理论研究，搭配“等孔径射孔限流压裂+定点多簇立体压裂”联合工艺。试油结果喜人，目标储层分别获得20.91吨、20.83吨高产油流。丁雪峰表示，这一发现证实了白豹地区页岩油有着可观的勘探潜力，也为陕北页岩油储量落地提速提供了有力支撑。\n科研人员扎根盆地，持续开展油气成藏机理与地质演化规律研究，依托海量岩芯数据与勘探资料，逐步完善陆相非常规油气成藏理论体系，摸清分散油气富集规律，形成大型陆相三角洲成藏、致密砂岩气成藏等理论成果，扭转了低渗透油藏找油定位难的被动局面。西峰油田历经多轮勘探实现突破，姬塬油田反复试探终获成效，庆城页岩油深耕近20年拿下10亿吨级探明储量。一次次勘探突破，印证着地质认知创新的分量。\n理论之外，配套技术的迭代让找油勘储变得更精准、更高效。长庆油田科技信息部副主任胡剑介绍，针对黄土塬勘探的特殊难题，长庆油田攻关形成黄土塬可控震源三维地震技术，穿透巨厚黄土阻隔，给地下数千米储层做高精度“CT”，清晰勾勒岩层构造，锁定油气富集的“甜点区”，告别过去粗放、盲目的勘探模式，把曾经贫瘠的资源盲区，变成储量丰厚的产能沃土。依靠这套自主技术，长庆油田先后探明马岭、安塞、靖边、苏里格等50个油气田，近年新增油气探明储量约占全国三分之一，为后续规模效益开发筑牢资源底盘。\n打通开采技术关口\n低渗会带来巨大流动阻力，低压导致油气缺少自喷动力，低丰度意味着单井可控储量有限，依靠传统手段，常常陷入“井井有油、井井不流”的困境。要想把难开发的资源转化成有效产能，只能依靠工程技术持续迭代突破。\n长庆油田开发的陆相页岩油，被称作“磨刀石中的磨刀石”。要把藏在岩石缝隙里的油“挤”出来，就得给地下岩层造缝修路，水力压裂正是这套开路方案的核心。很长一段时间里，压裂之后裂缝往哪个方向延展、缝网能不能连成片，只能靠数值模拟、邻井生产数据等间接去猜，裂缝在地下是看不见的，工艺优化始终隔着一层“黑箱”。\n“为了看清裂缝走向，我们建成国内首个页岩油水力压裂试验场，先后完成28项集成测试，还创下水平井连续取芯361米国内纪录。”长庆油田油气工艺研究院油田压裂技术研究所副所长拜杰说，“有了试验场的试验数据，科研人员能够直观地看见压裂产生的裂缝走向，不断优化压裂技术，把原本狭窄闭塞的油气通道，拓成四通八达的‘高速公路’，单井产量能够提升5倍以上。”目前，长庆油田页岩油连续3年保持300万吨以上规模上产，累计产量突破2300万吨，已成为我国页岩油上产的主力增长极。\n此外，长庆油田不断优化升级水平井优快钻井技术，相当于给地下穿行的钻头装上智能导航，让井眼沿着目标储层精准延伸，最大限度提高储层钻遇率，挖足单井潜力。今年9月，盆地东部一口非常规天然气超长水平井顺利完井，该井水平段长度达4120米，再次刷新国内非常规领域天然气井水平段最长钻井纪录，为我国非常规油气开发提供了可靠的技术支撑。\n单点技术实现突破，还不足以支撑低成本、大规模开发。长庆油田千里油气区点多、线长、面广，过去分散布井、单点建站、人工值守的模式占地多、工期长、投入高，很难匹配低成本大规模开发的需求。\n长庆油田探索“大井丛、多层系、工厂化、集约化”开发新模式，依靠模式变革释放效益空间。亚洲陆上最大页岩油水平井平台华H100，仅用30亩地面空间部署31口水平井，地下辐射开采范围超过4万亩，可动用储量超1000万吨，年产油气10万吨以上，一个平台就相当于一座中型采油作业区，实现“小场地管控大储量、少井高产替代多井低产”。借鉴工业流水线思路，钻井、压裂、试油等工序标准化、批量化组织，钻机装备集中共享、同步施工，搭配简约的一级布站方案，站点数量减半，工期缩短近四成，基建、人力、运维成本同步下降。\n数字化、智能化则为油田精益化运营装上智慧引擎。长庆油田推动全域数字化改造，把10万余口油气水井、2700余座场站全部接入数字化系统，井口压力、温度、产量等数据实时回传，建成中国石油首个企业级自主可控云平台。依托“人工智能+”专项攻关，防爆机器人全天候驻守场站，承担八成以上常规巡检任务；无人机穿梭于沟壑山峁之间，完成复杂地貌管线巡护；AI系统自动识别泄漏、明火、违章作业风险，发现异常立刻预警、推送处置工单，形成“无人值守、智能巡检、远程指挥”的新型运维体系。凭借近百项数智化技术攻关成果，油气开发全链条实现精准赋能，生产更高效、运行更安全，长庆油田也获评国家级卓越级智能工厂。\n守住6000万吨稳产高位\n经过56年勘探开发，长庆油田开发的资源品质逐步变差，部分油气田已步入高含水、高采出程度的开发中后期。叠加油气田自然递减规律影响，要守住6000万吨的稳产高位，每年要扛下近千万吨油气当量的递减压力，长期稳产之路并不轻松。\n长庆油田首席专家张应科坦言，要想保持产量高位持续稳产，既要把存量资源的潜力挖透，也要向外找新路，培育新的增长点，两头一起使劲。\n向内深耕，激活老区稳产潜力，让老油田重焕生机。长庆油田全面推进老油田“压舱石”工程，推行“一井一策、一藏一策”精细化开发，针对性化解老区块稳产难题。已经开发40多年的延安安塞油田，科研团队对1.2万余口油水井逐一摸底“画像”，优化分层注水与注采调配，2025年自然递减率降至10%以内，创下近10年最好水平。\n向外拓局，打开多元发展空间，寻找效益新增量。长庆油田跳出单一油气开采的传统思路，树立能源当量理念，依托闲置井场、荒坡土地，规模化布局光伏、风电、地热等新能源项目，累计绿电发电量突破17亿千瓦时，地热供暖面积超过400万平方米。就地消纳绿电，直接压低油田自身生产能耗与运营成本，走出一条绿色低碳增效之路。同时，长庆油田延伸产业链，依托技术突破深挖伴生气价值，旗下上古天然气处理总厂每年产出乙烷、液化石油气等化工产品超150万吨，等效新增一座中型油田，把油气资源价值“吃干榨尽”。\n“磨刀石”上深耕不止，创新路上步履不停。向着建设世界一流大油气田的目标，长庆油田持续在“三低”油气资源中挖掘产能、从技术创新里寻求效益，以持之以恒的技术攻关践行能源报国的使命担当。",
       "verified": true
     },
     {
-      "media": "人民日报",
-      "title": "诗画之中见辋川（读画）",
-      "display_title": "诗画之中见辋川（读画）",
-      "summary": "诗画之中见辋川（读画）",
-      "time": "12-20 00:00",
-      "link": "https://www.peopleapp.com/newspaper/30053812001?date=2026-12-20",
-      "copy_text": "诗画之中见辋川（读画）\nhttps://www.peopleapp.com/newspaper/30053812001?date=2026-12-20",
-      "excerpt": "中国画《辋川图》局部，作者为清代王原祁。 扫描二维码，观看相关视频。 天色淡远，水绕山环，松竹苍翠，别有红树穿插其间。目光顺坡岸缓缓向前，屋舍俨然，扁舟自横，恍若世外桃源。这是清代王原祁笔下的辋川。 辋川，位于陕西蓝田山间，绵延20余里，因水流回环形如车辋而得名。唐代诗人宋之问曾在此兴建别业，后为王维购得。面对破败的庄园，王维重新依自然山水形势选景、造景，并与好友裴迪一同为园中20处景观赋诗，结为《辋川集》，“空山不见人，但闻人语响”“深林人不知，明月来相照”等名句，皆出于此。 不独有诗，还有画。唐代张彦远《历代名画记》记载王维在“清源寺壁上画辋川，笔力雄壮”。王维所绘壁画今已不存，然而后世有诸多摹本、仿本或假托之作流传。宋代米芾曾在《画史》中记载他所见王维画《小辋川》摹本，认为其“笔细，在长安李氏，人物好，此定是真”。传为宋代郭忠恕所绘的《临王维辋川图》尤为后世所重视，认为其较接近王维真意。元代赵孟頫的仿作沿袭古意，既体现其绘画上对晋唐之风的追慕，又契合其“作画贵有古意”的艺术主张。明代董其昌倡导“南北宗论”之说，把王维奉为南宗始祖之后，《辋川图》被更多人追摹。 在诗画相合中，辋川逐渐从王维居住的真实之所，升华为中国文化史上一个独特的精神符号与创作母题。早期摹本多严格对应辋川二十景，一景一段，段段题名，华子冈、孟城坳、竹里馆等依次呈现。但越往后，画家们便越不再执着于",
+      "media": "中国青年报",
+      "title": "体教融合试点三年 中国足球静待“西部花开”",
+      "display_title": "体教融合试点三年 中国足球静待“西部花开”",
+      "summary": "体教融合试点三年 中国足球静待“西部花开”",
+      "time": "12-22 00:00",
+      "link": "https://zqb.cyol.com/pc/content/202612/22/content_434500.html",
+      "copy_text": "体教融合试点三年 中国足球静待“西部花开”\nhttps://zqb.cyol.com/pc/content/202612/22/content_434500.html",
+      "excerpt": "12月天气寒冷，但江西省赣州市足球青训基地内，喀什女足U14代表队的女孩们难掩兴奋，她们一边穿上羽绒服庆祝，一边回顾惊险的“点球大战”。“教练！刚刚最后一个球太惊险了。”艾柯代、艾斯拉合尼穆和沙代提古丽与等在一旁的金兴国紧紧拥抱，庆祝艰险赢下的第三名，金兴国大笑着回应，“太棒了我的小姑娘们！”——被称作“教练”的金兴国其实并不是这支喀什女足U14队的教练，他是喀什地区足球协会秘书长，而女子组比赛结束后，喀什男足U14队在点球大战中遗憾不敌毕节U14队，收获了本届赛事的第四名。\n赣鄱大地的丝丝冬雨中，来自8个西部地区体教融合足球青训体系建设试点地区的16支U14男女足队伍，相聚在由中国足球协会、中国足球发展基金会共同主办的第三届“西部青训杯”青少年足球交流赛。比赛期间，多场教练员培训班也为各试点地区的领队、教练员提供了学习、交流的机会。\n2023年12月，中国足球西部地区体教融合足球青训体系建设试点工作正式启动。3年来，各试点地区陆续建立建成足球青训中心，围绕人才选拔、训练竞赛、文化教育等环节，一步步完善地方足球人才培养体系。2025年年底，随着广东梅州市、吉林延边州调整为“全国足球发展重点城市”，广西桂林市、内蒙古通辽市成为新的试点地区，各地结合自身足球发展基础、地理环境和教育资源开展的不同青训探索也愈发丰富。\n因地制宜 探索不同人才培养方式\n在今年的西部青训杯举办地赣州，2026年8月全面建成投用的赣州市足球青训中心拥有6片标准足球场，同时配备文化教室、体能训练室、医疗康复室等设施。这样硬件完备的青训中心，是近年来各试点地区推进足球青训建设的重要“根据地”。\n目前，赣州市足球青训中心面向市内外“常态化”选拔优秀的小运动员，依托赣州中学，组建了市级足球青训梯队精英班，如今初一至初三共有109名男女足球员参训。而在市级青训中心之外，赣州市还择优选取了章贡、定南、于都、信丰等10个县（市、区）设立了分中心，以期在市内广揽足球人才。3年来，赣州市的分级足球青训体系逐渐建立，本届“西部青训杯”，赣州U14男女队在主场观众的支持中分别获得冠军，足球人的辛苦没有白费。\n与赣州足球青训中心建设同期，千里之外的喀什地区也在重新完善当地的足球人才培养体系。金兴国向中青报·中青网记者介绍，喀什地区青训中心教练团队于2024年开始筹备，去年10月聘请西班牙籍青训总监丹尼尔·奥尔西纳，各年龄段梯队的建设及日常运营逐渐步入正轨。目前，喀什地区县一级的U9至U16年龄段共有男女足47支梯队，地区青训中心则通过校园足球联赛、冬训营等方式，面向全地区12个县市选拔优秀球员。\n今年上半年，为备战自治区第十五届运动会，喀什曾依托地区体育运动学校，实行了集中学习、训练和生活的“三集中”培养模式。下半年，小球员回到各自学校学习、训练，青训中心则根据不同年龄段队伍的日常训练需要和参赛任务组织集中训练。\n“我们那地方太大了，最远的县距离喀什市有300公里，来一趟不容易。”金兴国说，除了距离远，家长对于孩子文化课的考虑，也让青训中心必须认真研究“如何合理地组织球员集中训练，同时提高球员平时在学校接受的足球训练质量”。\n同样考虑到各县市距离较远的实际情况，四川凉山彝族自治州在建设州级青训中心时，采取了西昌、布拖“双基地”的布局方式：西昌基地于去年9月建成投用，布拖基地预计今年12月竣工。\n在新疆的另一个试点地区伊犁哈萨克自治州，伊犁U14女足助理教练艾比拜告诉中青报·中青网记者，球员大多在各自学校参加文化课学习及校队训练，周末和节假日则由青训中心统一安排食宿、训练及学习。今年8月，伊犁州青训中心正式投入运营，目前正在陆续组建各年龄段男女足梯队。艾比拜表示，此次参加西部青训杯的伊犁U14女足，便是从伊宁市及周边县城的多所学校中选拔组建的。\n作为8个西部足球青训试点地区中唯一的县级单位，陕西省延安市志丹县早在2010年就成为全国首个青少年校园足球试点县，在数十年校园足球发展积累的基础上，已经建立起“日常校园训练、周末青训中心集中训练、寒暑假集训”相衔接的培养机制。目前，全县有21所全国青少年校园足球特色中小学，常态化参与足球训练的青少年达6000人。\n对于今年刚刚成为试点地区的广西桂林市和内蒙古通辽市来说，如何充分利用原有的校园资源来搭建地方足球青训体系，则是两地考虑的重点方向。\n桂林市已经对全市76所全国青少年校园足球特色学校的师资、场地情况进行了全面摸排，选取了基础条件较好、参与意愿较强的学校重点布局。今年10月开始常态化训练的桂林市足球青训中心，以任远中学为日常训练基地，实行驻训、走训相结合的管理方式，并将依托当地职业院校开展寒暑假集训。\n通辽市则在原有校园足球发展基础上，继续推进“名校建名队、名队建名校”的体教融合模式。目前，全市有208所全国青少年校园足球特色学校，各足球名校均组建了男女校队，常态化开展课余训练。\n差距明显 体系建设期待政策扶持\n第三届“西部青训杯”结束后，喀什地区青训中心的各年龄段梯队陆续进入冬训周期。金兴国说，今年喀什地区的各支梯队参加了在贵州毕节、甘肃兰州、广东深圳等地举行的各类青少年足球赛事，与国内职业俱乐部梯队及国外同年龄段球队交流颇多。在一些比赛中获得不错成绩的同时，球员在第一脚触球、跑动意识等方面的不足也逐渐显现，他们希望在接下来的冬训中有针对性地训练、调整。\n中国足协大区青训中心（深圳）总监哈利在观看本届“西部青训杯”比赛时发现，相较于同年龄段职业俱乐部梯队的球员，西部地区球员在比赛中的个人技术运用方面仍存在一定差距，但孩子们对于足球的热情、比赛投入程度及团队意识给他留下了深刻印象。\n“如果条件允许，他们每周都应该参加一场高质量的比赛。”哈利认为，对于青少年球员来说，实力相近、富有挑战性的比赛才能带来更充分的锻炼。\n赣州市体育局承办的试点工作座谈会上有很多人提到，“目前当地青少年校园足球赛事和社会足球赛事数量较多，但高质量比赛及赛事的系统化设计仍有待加强”。通辽市代表表示，每年地区内举办的校园及社会足球赛事达1200余场，但县域青少年周末联赛尚未实现全覆盖，部分精英球员年度参赛场次仍然不足。伊犁州则希望能够在当地现有各级青少年足球赛事的基础上，增加西部地区球队之间的常态化交流。\n在比赛之外，相较于赛事举办、场地设施的建设，专业教练员培养迫在眉睫。以凉山州为例，目前全州共有持证足球教练员362名，其中多数为学校体育教师，而拥有C级及以上资质的教练员仅有31名，“州级青训中心目前仍存在B级教练员缺口，守门员教练、体能教练及专职技术分析人员也尚未配齐”。而通辽市全市仅有1名B级教练员，由于当地不具备举办B级教练员培训班的条件，外出参训名额又相对有限，本土教练员难以获得充分的进阶培训机会。\n为了解决高水平教练稀缺的问题，喀什地区引进了西班牙籍青训总监及多名援疆教练，志丹县则引进了韩国高水平青训管理及技术团队，桂林市选择聘请前中国女足国脚韦海英担任青训总监，并按照梯队建设规划选聘高水平教练员。不过在金兴国看来，单纯依靠“引进”，仍然难以长期解决基层青训工作中的专业人才短缺问题。\n“我们还是希望能做到高水平教练‘本土化’，这是地方青训长期稳定发展的很重要的因素。”金兴国说，除了部分社会足球青训机构的教练员，基层足球教练员大多由学校体育教师“兼任”。这些教师既要完成正常的教学任务，又需要抽出时间带队训练，教练员的待遇保障、业务能力提升及职业发展空间等问题都有待进一步解决，愿意长期扎根基层的高水平足球教练员相对稀缺。\n与此同时，市州级青训中心的专业教练资源如何覆盖更多基层学校，也是各地需要考虑的难题——这将关系到“分散”培养模式下球员的日常训练质量。“合作与沟通至关重要”，“西部青训杯”举办期间，哈利和团队结合中国足协“红图计划”，向各试点地区的教练员介绍、推广青训理念，希望来自不同培养单位的教练员能够建立共同的“足球语言”。\n此外，青训中心与学校之间的联合培养，还需要更加完善的升学保障机制作为支撑。艾比拜告诉记者，在伊犁各年龄段梯队的组建过程中，有部分家长担心孩子参加集训后影响文化课学习，对孩子参与专业足球训练有不少顾虑。在本届“西部青训杯”赛前的集中训练期间，伊犁州青训中心专门聘请了教师给参训球员辅导文化课。\n为解除足球家庭的后顾之忧，喀什地区体育运动学校与喀什大学开展的“3+4”贯通培养项目已正式落地，据金兴国介绍，今年已有7名2011年龄段球员进入该项目。然而，桂林市、志丹县等地的“中本贯通培养政策”仍在推进过程中，通辽市的升学机制涉及的跨区域招生、学籍转换及文化课保障等配套措施也有待进一步细化。凉山州参加座谈会的代表说，“尽管已经初步搭建起‘一条龙’贯通培养体系，但由于部分县市落实不到位、高中与高校之间的衔接存在断档，已经出现优秀足球苗子因升学通道不畅而流失的情况。”\n足球青训的进程，是一条不断解决实际困难的长远道路。西部地区体教融合足球青训体系建设3年来，随着政策、资金、人才等资源逐步向西部地区汇集，各地正在形成具有自身特点的足球青训体系，确确实实通过校园联赛、训练营及各级青训中心选拔一批优秀的足球“苗子”，成为中国足球重要的“后备人才”。如何保证持续投入、建设更专业的教练团队、提高各地人才培养能力，不仅是西部试点地区需要继续努力的方向，也是中国足球努力的方向。\n本报北京12月21日电\n中青报·中青网记者 李梓昂 来源：中国青年报\n2026年12月22日 08版",
+      "verified": true
+    },
+    {
+      "media": "光明日报",
+      "title": "推动乡土文化活态传承",
+      "display_title": "推动乡土文化活态传承",
+      "summary": "推动乡土文化活态传承",
+      "time": "12-22 00:00",
+      "link": "https://epaper.gmw.cn/gmrb/html/content/202612/22/content_33586.html",
+      "copy_text": "推动乡土文化活态传承\nhttps://epaper.gmw.cn/gmrb/html/content/202612/22/content_33586.html",
+      "excerpt": "【为推进中国式现代化凝聚磅礴力量】\n乡土文化孕育于乡村生产生活，承载着乡村的历史记忆，维系着乡邻之间的情感联系。“十五五”规划纲要强调“繁荣发展乡村文化”，保护传承乡土文化是其中的重要内容。\n近年来，各地持续推进传统村落保护、非物质文化遗产传承和乡村公共文化建设，乡土文化保护利用取得积极成效。但是，随着农业生产方式转变、农村人口流动加快，一些文化传统赖以延续的生活环境也发生了变化。如何顺应这种变化，推动乡土文化的活态传承，是繁荣发展乡村文化需要回答的重要课题。\n乡土文化的生命力植根于群众的生产生活实践。传统节庆伴随四时农事逐渐形成，民间技艺在生产劳动和日常使用中代代相传，乡风民俗则在邻里交往中不断积淀。\n然而，一些地方的文化保护工作与群众生活仍有脱节之处。有的地方在保护传统村落时，重视建筑修缮和景观营造，对村民实际生活需求关注不够；有的民俗节庆逐渐成为面向游客的展示活动，当地群众参与有限；有的传统技艺虽然通过展览扩大了知名度，却缺少稳定的学艺群体，制成的器物在日常生活中也鲜有人用。\n一座老宅修缮如初，建筑形制得以保存，依托这座老宅延续的文化传统却未必能自然传承下去。保护传统村落，既要考虑如何修好老宅，也要考虑如何改善村民的居住条件，为乡邻日常交往、举办节庆活动保留必要的公共空间。\n顺应生活变化，拓展乡土文化传承空间。过去，一些传统手工技艺直接服务于农业生产和家庭生活，人们对手工制品的需求相对稳定。随着工业制品普及，许多传统器物渐渐淡出日常生活，仅靠原有用途维系技艺传承越来越困难。\n将传统编织、刺绣、陶艺等融入现代日用品设计，关键在于把握传统技艺的核心工艺、审美特征与文化内涵。以竹编为例，编背篓、编箩筐的手艺也能用来制作灯罩。竹篾怎样交错，何处编得密些、何处编得疏些，既影响灯罩的纹样，也关系到透光效果。手艺人根据新的用途琢磨编法，既保留了传统竹编的工艺特色，又丰富了这门手艺的表现形式。\n民间戏曲、传统节庆也需要融入当代乡村生活。倘若只在重大节庆、旅游旺季集中展演，平日里村民很少有机会排戏、唱戏，地方戏曲就难以代代相传。可以鼓励村民自编自演，把身边崇德向善的故事搬上乡村戏台，也可邀请时代楷模、中国好人等走进乡村文化市集，讲述亲身经历。还可以发挥新乡贤的作用，带动乡亲们共同策划民俗活动，让大家在筹备和参与节庆的过程中熟悉乡俗、增进乡情。\n当然，乡土文化形态多样，并非所有传统器物都适合重新投入日常使用。对于原有功能已经消失、具有重要历史文化价值的遗产，应更加注重保护其真实性，做好记录、研究、传习和展示工作，防止为追求市场收益而改变其原有文化属性。\n立足村民需求，用好乡村公共文化空间。近年来，农村文化礼堂、乡村文化广场、村史馆等设施不断完善，乡村公共文化服务条件明显改善。但在一些地方，文化活动主要靠上级部门组织，或集中在节庆期间举办，部分场所平日里少有人来。\n衡量乡村公共文化空间的建设成效，除了看设施数量和建设规模，更要看村民平时愿不愿来、来了能做些什么。比如，村里有一群戏曲爱好者，文化礼堂能否为他们留出固定的排练时间；村里有老人熟悉当地掌故，村史馆能否请他们给孩子们讲讲村庄的变迁。\n各地应充分考虑农忙农闲时节村民生产生活节奏的差异，兼顾老年人、青少年等不同群体的文化需求，与村民商量确定场馆开放时间、活动内容和组织方式。场馆有了固定的开放时间，还要有人负责日常管理，及时了解村民的意见。可以依托现有设施，支持村民自主开展日常排练、技艺传授和文化交流。村民有了切磋技艺的去处，乡邻之间也就多了交往的机会。\n培育本土人才，壮大乡土文化传承队伍。许多传统技艺需要长期学习和反复练习才能掌握。当前，一些地方的传统技艺传承人年事渐高，愿意跟着学的年轻人不多，基层文化活动也缺少组织者。文化下乡、文艺展演丰富了群众文化生活，但演出结束、专业队伍离开后，村里的活动能否接着办下去，很大程度上取决于当地有没有一批热心又有专长的文化骨干。\n非遗代表性传承人、民间艺人和乡村文化能人长期生活在当地，熟悉地方文化传统的历史渊源和表现形式，也了解乡亲们的需求。应当支持他们通过带徒授艺、开办培训班、组织群众文艺活动等方式，带动更多村民学手艺、排节目。尤其要重视青年人的参与，结合他们的兴趣和表达习惯，鼓励他们在学艺的同时尝试创作。年轻人跟着老艺人学唱腔、练身段，也可以把自己熟悉的乡村生活写进唱词，为地方戏增添新意。\n公共文化机构和专业文艺工作者在送戏下乡的同时，还可以根据当地需要，为村里的文艺骨干提供业务指导。比如，围绕一出戏的编排，从剧本创作到排练演出，分阶段为村民提供帮助，逐步培养能独立编排节目的本地人才。至于村里办什么活动、由谁来办、怎样办，还应充分尊重村民的意愿，让更多村民从文化活动的观看者转变为参与者、组织者，进而成为乡土文化的传承者。\n乡土文化既承载着一个个村庄的共同记忆，也在一代代人的劳作与交往中不断丰富。让传统技艺在日常使用中延续，让民俗活动在群众参与中传承，乡土文化就能在乡村生活的变迁中焕发新的生机，为乡村全面振兴提供持久的精神文化支撑。\n（作者：刘洋，系习近平文化思想研究中心陕西省协同研究基地研究员、西安邮电大学马克思主义学院教授）",
+      "verified": true
+    },
+    {
+      "media": "光明日报",
+      "title": "青春接力 非遗新生",
+      "display_title": "青春接力 非遗新生",
+      "summary": "青春接力 非遗新生",
+      "time": "12-22 00:00",
+      "link": "https://epaper.gmw.cn/gmrb/html/content/202612/22/content_33599.html",
+      "copy_text": "青春接力 非遗新生\nhttps://epaper.gmw.cn/gmrb/html/content/202612/22/content_33599.html",
+      "excerpt": "【专家学思】\n非遗，正在以一种前所未有的鲜活姿态，融入青年人的生活。从日常穿搭中点缀着非遗元素的苗绣丝巾，到国产游戏《黑神话：悟空》中苍凉激越的陕北说书《黄风起兮》；从线下沉浸式非遗手作体验，到线上破圈传播的各类非遗短视频，非遗的身影无处不在，深受年轻人青睐。\n过去，非遗保护面临着“保护热、传播冷，节庆热、日常冷”的结构性痛点，不少技艺在各类展演中大放异彩，但却很难真正融入普通人的日常生活。如今，青年人怀揣热情与创意拥抱传统，已成为非遗传承不可或缺的力量。他们用自己的方式掀起一股非遗热，既折射出当代青年文化消费的新趋势，也彰显了中华优秀传统文化在时代浪潮里的蓬勃生命力。\n互联网时代，青年人拿起镜头，用全新创意重塑非遗的传播形态，让非遗实现了从“濒危待保护”向“活态传承”的重要转变。李子柒创办非遗工作站，用诗意的田园影像，把传统农耕与手工艺传播到海内外；花木紫、山白等新生代短视频博主也接连出圈，他们以短视频为媒介，用年轻化、生活化的表达记录非遗技艺的细节与温度，打破大众心中非遗“土气、过时”的刻板印象。通过网络上的多样化传播手段，青年创作者以自身为桥梁，让非遗走出偏远乡野与历史档案，成为当代年轻人审美追求与精神生活的组成部分。\n在青年力量的助推之下，非遗传承模式也从单向静态的展览观摩，转向多元共建的参与式体验，焕发出新的生命力。过去，不少非遗主要依靠口传心授来传承、通过舞台展演来展示，普通观众只能当看热闹一样观赏，很难读懂技艺背后沉淀的历史记忆与文化内核。而青年群体正在改变这种看客式的传承局面。“炉火照天地，红星乱紫烟。赧郎明月夜，歌曲动寒川。”千年前诗歌记录的冶炼火光，演化成今天流光璀璨的打铁花民俗盛景，吸引不少青年主动参与民俗排演，在璀璨烟火中体会独属于中国人的文化浪漫。同时，更多青年躬身投入实践，不断拓展可上手的非遗参与空间：曾经濒临失传的螺钿、绢花，被年轻人制作成样式繁多的头饰、胸针，重获新生；复杂的漆器髹饰工艺经过创新转化，衍生出漆扇等轻量化大众体验品类。刻纸剪纸、篆刻、皮影，以及温州瓯塑等地方特色技艺，陆续走进手作工坊等新的空间，转变为可触摸、可实践的文化载体。这些实践，让非遗融入了现代生活，成为许多青年人的一种生活方式。\n随着大众非遗体验不断走向深入，一些非遗还成为赋能经济社会发展的重要抓手。青年跨地域寻访非遗美食、体验传统蜡染等工艺，有效带动地方文旅增收。对于不少青年从业者来说，非遗早已不是书本里遥不可及的文化遗产，更是立足自身所长创新创业、安身立业的现实赛道。非遗源自民间、回归民间的自我造血能力，实现了文化价值与经济价值的双向统一，也为乡村全面振兴持续注入鲜活动能。\n此外，科技也在拓宽非遗展示的途径，比如数字化织布演示、虚拟工艺交互体验等新形式，打造出一批新颖的非遗体验场景，而体验者、参与者主要以青少年为主。他们一边享受非遗的浸润滋养，一边也自觉或不自觉地参与到非遗的传承中去。\n总之，非遗走向年轻化、融入日常生活，是传统文化与当代青年的一场双向奔赴、互相成就。青年在触摸、体验、创造非遗的过程中，寻得文化根脉、厚植文化自信，而非遗也在青年的创意表达、躬身实践、数字赋能之下跳出旧有边界，不断生长出新的表现形式、应用场景与市场空间。\n面向未来，唯有持续打造非遗传承新场景，尊重青年人的审美，鼓励更多青年从体验者变为传播者、创作者乃至守艺人，才能让非遗在一代代青年的守护与传承中薪火相传、生生不息。\n（作者：郭蓓，系陕西师范大学新闻与传播学院副教授）",
+      "verified": true
+    },
+    {
+      "media": "光明日报",
+      "title": "“西迁精神”成为立德树人的“必修课”",
+      "display_title": "“西迁精神”成为立德树人的“必修课”",
+      "summary": "“西迁精神”成为立德树人的“必修课”",
+      "time": "12-22 00:00",
+      "link": "https://epaper.gmw.cn/gmrb/html/content/202612/22/content_33543.html",
+      "copy_text": "“西迁精神”成为立德树人的“必修课”\nhttps://epaper.gmw.cn/gmrb/html/content/202612/22/content_33543.html",
+      "excerpt": "冬日暖阳下，西安交通大学兴庆校区的西迁博物馆里，一张影印的乘车证静静陈列。票面左上角是高楼与书桌，右下角是一列疾驰的火车，一行字清晰如昨——“向科学进军，建设大西北”。\n1956年，万余名交大师生就是攥着这样一张乘车证出发的。他们从黄浦江畔西行至渭水之滨，在当时的一片麦田上白手起家。如何让西迁精神财富变成滋养青年的日常养分？西安交大的答案是：把它从史册里请出来，请上舞台，请进课堂、学生社区和实验室。\n近年来，西安交大以学生为主体、以学院书院为单位，推出“大先生”系列话剧，让钱学森、彭康、钟兆琳、侯宗濂、殷培璞等校史人物一一“走”上舞台。据统计，“大先生”系列已创排剧目近20部，累计吸引3000余名师生参与创排演出，线上线下观演逾4万人次，实现演出单位新生观演全覆盖，多部剧目入选中国科协“科学家故事舞台剧推广行动”。\n在西安交大，讲故事的人还有很多。92岁的退休教授胡奈赛站上宣讲台，她讲“电灯不明、马路不平、电话不灵”的西安初印象，讲白天备课、晚上平土建校的岁月。\n作为思政育人载体，西迁博物馆开发五大类“场馆里的思政课”，打造AR/VR沉浸式场景和西迁精神虚拟体验馆，让史料可触可感，自开馆以来累计接待参观者超125万人次，2024年获评国家二级博物馆。学校出版西迁主题图书60余种，《西迁精神教育读本》被列入陕西省中小学素质教育读本推荐目录，西迁精神主题思政金课在全省30余所高校开展巡回宣讲。\n精神的共鸣，最终要落在选择上。\n能源与动力工程学院教授钱苏昕从美国学成归国，回到爷爷钱慰宗奋斗过的校园。他曾问爷爷当年西行值不值，老人回答：“值不值，要看用什么尺子量。交大西迁，为西北填补了重点工业大学的空白，为国家培养了几十万人才，你说值不值？”\n如今，学校把科研现场也变成思政课堂：依托中国西部科技创新港、国家级重点实验室和重大攻关项目，在“珠峰计划”、钱学森班等项目中引导学生攻克“卡脖子”难题；联动200余家行业龙头企业搭建校企平台，以实战化项目、双导师机制深化协同育人。\n教书的人先受教。年近九旬的陶文铨院士坚守三尺讲台逾50年，他常说：“我只是西迁大树上的一片小叶。”他的学生何雅玲如今也成为院士，他们带领的热流科学与工程教师团队，于2022年入选第二批“全国高校黄大年式教师团队”——这支1956年随校西迁的队伍，牵头创办全国首个储能专业，“数值传热学”入选国家级研究生课程思政示范课程。\n作为教育部首批“一站式”学生社区试点高校、首批新时代立德树人机制综合改革试点高校，西安交大聚焦学生与教师、管理人员、后勤保障、家庭、同学五对关系，推动领导、教师、管理、服务四支队伍下沉社区，实施“星航”“攀登”“首雁”三项计划，学生们每天参与校园巡查、反馈隐患，累计推动解决问题5000余项。\n梧桐早已参天。树下走过的年轻人正把当年的那张乘车证，换成一张张通往西部、通往基层、通往国家最需要处的“车票”。西迁以来，学校培养的近40万名毕业生中，超过一半扎根中西部。西安交大党委书记吴国生表示，学校将继续深入推进“四全育人”“五育并举”，着力培养担当民族复兴大任的时代新人。\n（本报记者 张哲浩 李洁）",
+      "verified": true
+    },
+    {
+      "media": "光明日报",
+      "title": "司法部举办全国普法志愿服务规范化建设培训班",
+      "display_title": "司法部举办全国普法志愿服务规范化建设培训班",
+      "summary": "司法部举办全国普法志愿服务规范化建设培训班",
+      "time": "12-22 00:00",
+      "link": "https://epaper.gmw.cn/gmrb/html/content/202612/22/content_33608.html",
+      "copy_text": "司法部举办全国普法志愿服务规范化建设培训班\nhttps://epaper.gmw.cn/gmrb/html/content/202612/22/content_33608.html",
+      "excerpt": "本报北京12月21日电 记者王金虎 从司法部获悉，为落实全国法治宣传教育大会部署要求，贯彻落实法治宣传教育法和法治宣传教育“九五”规划，推动各级各类普法志愿服务队伍依法依规开展志愿服务工作，司法部于12月21日至24日在北京举办全国普法志愿服务规范化建设培训班。\n据介绍，为进一步拓展志愿服务覆盖范围，提升跨部门协同效能，扩大法治宣传教育社会影响力，本次培训对象涉及多个领域，包括网信、教育、生态环境、退役军人、应急管理、海关、税务、共青团、妇联、法学会、有关中央企业等统筹指导本系统普法志愿服务的主管单位代表及志愿者代表；各省（区、市）司法厅（局）普法治理处室负责人；司法行政系统普法志愿者代表，共200人。\n本次培训邀请中央社会工作部、应急管理部、中国法学会、中国政法大学等单位有关专家围绕主题作专题讲座并围绕行业性普法志愿服务经验做法成效组织交流研讨。",
+      "verified": true
+    },
+    {
+      "media": "光明日报",
+      "title": "“让孩子多睡会儿”如何稳稳落地",
+      "display_title": "“让孩子多睡会儿”如何稳稳落地",
+      "summary": "“让孩子多睡会儿”如何稳稳落地",
+      "time": "12-22 00:00",
+      "link": "https://epaper.gmw.cn/gmrb/html/content/202612/22/content_33587.html",
+      "copy_text": "“让孩子多睡会儿”如何稳稳落地\nhttps://epaper.gmw.cn/gmrb/html/content/202612/22/content_33587.html",
+      "excerpt": "天刚蒙蒙亮，不少孩子睡眼惺忪地匆匆起身，仓促穿衣，有的喝几口热粥，有的揣上一枚鸡蛋便赶往校园。很长时间里，这样步履匆忙的清晨，是不少中小学生家庭的常态。学生睡眠不足，也始终是教育领域备受关注的话题。\n近期，陕西、江苏、浙江多地学校陆续推出延迟到校、取消统一早读的举措。但记者在跟踪采访中发现，不同家庭感受迥异：有家长为孩子能多睡一会儿感到欣慰，也有家长担心压缩学习时长、影响学习进度；而大量双职工家庭，则面临作息错位、接送难的现实难题。\n一张作息时间表，何以牵动千家万户？“让孩子多睡会儿”的善意，如何稳稳落地？\n晨光里的改变\n早上7时20分，阳光洒在江苏省扬州市第一中学教学楼的窗沿上，学生从容走入教室，翻开书本、轻声诵读。\n自11月9日起，这所学校将早晨到校时间从7时延后至7时20分，上午第一节课8时开始。“睡眠有了保障，孩子们清晨的倦意淡了不少，状态明显不一样。”该校副校长张荣芳告诉记者，做出这一调整，就是希望孩子们不必再睡眼惺忪地赶路，多一分健康和愉悦。\n作息表上短短20分钟的微调，回应的是长久以来困扰不少中小学生的睡眠不足难题。\n多项调研显示，不少小学生每天睡眠不足9小时、初中生普遍不足8小时，学段越高，睡眠缺口往往越大。2021年，教育部办公厅印发《关于进一步加强中小学生睡眠管理工作的通知》，明确划定作息红线：小学上午上课时间一般不早于8时20分，中学一般不早于8时，学校不得要求学生提前到校参加统一的教育教学活动；对于因家庭特殊情况提前到校的学生，学校应当提前开门、妥善安置。但在很长一段时间里，各地执行尺度不一，不少学校的晨间安排并未达到这一要求。\n“家长怕孩子掉队，学校顾虑学业比拼，到校时间便一再往前挪，清晨排满统一早读、集中训练；孩子回家之后，还要接着加码练习。”中国教育科学研究院研究员王晓燕说，“长期睡眠不足，直接影响孩子的专注力、情绪状态和学习效率。”\n改变，从育人理念的校准开始。今年春季开学，“健康第一”的导向更加突出，引导各方跳出单一分数评价，科学看待孩子的成长。3月，教育部发布“20条负面清单”，明确严禁违背作息规定、拉长学习时间挤占睡眠。不少学校由此进一步调整晨间节奏，延后到校、弱化刚性早读。\n“别小看这几十分钟，孩子终于不用再摸黑起床了，还能踏实吃个热乎早饭。”辽宁家长汪东（化名）告诉记者，如今，孩子出门不再慌慌张张，紧绷的晨间节奏有所松缓，家庭氛围也从容了许多。\n课堂上的变化同样可感。“学生的课堂抬头率、互动积极性都明显提高。”江苏一位中学老师观察，作息调整之后，学生能够带着更稳定的状态进入课堂，听课专注力与学习效率有所改善。\n美好初衷撞上现实矛盾\n从“早起抢跑”到“睡足再学”，调整的不只是到校时间，更是教育看待成长的眼光。然而，这份善意的改革，也迎面撞上了一道道现实考题。\n“学校要求学生尽量不早于7时50分到校，可我们上班早，只能提前把孩子送过来。校门没开，孩子只能在门口等着。可如果卡点送，我自己又要迟到。”四川小学生家长贾诗（化名）告诉记者，延迟到校以来，自己已经迟到了3次。\n交通拥堵，是另一个意料之外的难题。“新的到校时段恰好撞上周边单位上班早高峰，校门口堵得厉害。以前10分钟以内的车程，现在要开20多分钟，孩子没多睡几分钟，反倒在路上多耗了不少时间。”江苏宜兴的杨芬（化名）感慨。\n作息新规引发的两难，并不只在通勤路上。\n“早读取消了，朗读背诵怎么办？会不会又是家长的事？”“在校时间缩短，孩子学习会不会掉队？”调研中，不少家长心里一直悬着这份担忧。“咱们这边松了，别的地方还在早起早读，孩子多睡的这几十分钟，说不定就是别人抢出来的学习时间，不敢轻易放松。” 辽宁初中生家长刘强（化名）道出很多家长的心声。\n焦虑之下，部分学校的执行出现偏差，让改革初衷打了折扣：有的以“自愿早读申请书”为形式，将提前到校包装为学生自主选择；有的公示作息与实际安排“两张皮”，明面延后到校、暗地里引导学生由小门早入校；有的依靠增加作业、延长晚自习变相拉长学习时间……\n“别当真，就是‘一阵风’，该早起还是得早起。”刘强认为。\n以系统保障守护睡眠\n多位受访专家表示，想要真正把睡眠时间还给孩子，只靠一纸“推迟到校”通知远远不够。\n破解接送难题，弹性晨间照护是重要抓手。\n“延迟到校应当兼顾家庭的差异化需求，让有条件的孩子多睡一会儿，让有需要的家庭能安心送学。”王晓燕说。\n记者了解到，目前多所学校已推出早延时服务，通过开放阅览室、操场等公共空间，满足早到学生的合理需求。重庆市巴南区鱼洞第二小学6时30分起开放校园，学生可自由参与托管；福州教育学院附属第二小学设立“早到校爱心驿站”，由值班教师看护，支持学生自主阅读；山东济南唐冶中学小学部则推出了“让跑步成为终身习惯”早锻炼计划，组织早到校学生以集体晨跑开启新的一天。\n打消家长“延迟到校会耽误学习”的焦虑，出路在于抓实课堂、管好作业。\n有专家认为，延迟到校能否见效，考验的是学校对学生一日作息的统筹能力：一方面抓实作业管理，按需布置个性化作业，避免早上多睡、夜里熬夜补作业；另一方面深耕课堂，向40分钟要质量，从“拼时长”转向“重效率”。\n“时间上做减法，课堂质量就要做加法。”张荣芳介绍，该校各备课组一起打磨教学设计，把课堂内容删繁就简，抓住核心知识点讲透，课上多留时间给学生当堂理解、当堂练习，不把学习压力转移到清晨或是深夜，用扎实的课堂效果缓解家长的焦虑。\n守住政策初衷，离不开持续的监督约束。天津市教育科学研究院德育与教育心理研究所所长李勇建议，各地教育部门要常态化开展检查，畅通家长反映问题的渠道，严防学校变相提前组织早读、违规挤占休息时间。\n“保障睡眠不是学校单方面的事，家校得拧成一股绳。”电子科技大学附属实验小学名誉校长、原党委书记康永邦认为，家校要坚守“健康第一”共识：“家庭帮孩子养成稳定作息，把睡眠、饮食、运动落到日常；学校主动做好沟通，及时回应家长在接送、学习衔接上的现实顾虑。”\n（本报记者 邓晖 本报通讯员 柳佳琳）",
+      "verified": true
+    },
+    {
+      "media": "光明日报",
+      "title": "教师培训后,如何真正“学以致用”",
+      "display_title": "教师培训后,如何真正“学以致用”",
+      "summary": "教师培训后,如何真正“学以致用”",
+      "time": "12-22 00:00",
+      "link": "https://epaper.gmw.cn/gmrb/html/content/202612/22/content_33558.html",
+      "copy_text": "教师培训后,如何真正“学以致用”\nhttps://epaper.gmw.cn/gmrb/html/content/202612/22/content_33558.html",
+      "excerpt": "【教育新闻眼】\n12月2日，中共中央办公厅、国务院办公厅印发《关于深入推进基础教育高质量发展的意见》，提出“强化教育家精神引领，实施教师发展行动计划”“健全培训体系，提升教师科学素养、数智素养、心理健康素养和教育教学创新实践能力”。文件把教师培训摆在锻造高水平教师队伍、服务教育强国建设的关键位置。\n教师自身的素养直接关系到课堂的成色。然而现实的问题往往是：“从培训到课堂，最大的痛点是‘听课很受启发，回到课堂照旧’。”浙江省杭州市上城区教育学院院长王莺如是说。\n让教师学了能用好，是培训的根本目的。教师培训如何才能做到真正发挥作用、深入影响甚至改变课堂？记者展开了采访。\n教师培训旨在提升教育实践力\n“什么样的课算得上一堂好课？”\n王莺曾分析2000多份课堂观察报告，发现不少教师关注的重点是教会学生教材中的“正确答案”，却常常忽视学生思维发展。\n“教师培训最终要回答的，不是教师有没有新理念，而是教师能不能把学习成果转化为学生课堂上的真实改变。”王莺直言，“我们始终认为，教师培训不应只停留在观念层面，而要进一步落实到行动上。教师培训的根本目标是提升教师的教育实践力。”\n开展教师培训，首先要与课程改革同频共振。\n上城区教育学院既把课堂现场作为研修起点，也作为成效检验场：借助AI观课室对新教师常态课堂开展无感多模态数据采集，生成带课堂实录证据的个性化课堂画像；教师据此回看证据、自主复盘，结合人机采集证据开展多样化研讨，整合多方建议重构教学认知，再把认知转变落实为可执行的改进行动清单，回到课堂实践，开启下一轮循环。王莺强调，培训实效要以课堂行为的真实改变来评判，而不是以结业证书或学分数评判。\n东北师范大学教师发展学院针对课堂教学改革，在设计培训内容时将教育家精神融入各环节。学院副院长梁红梅介绍，培训聚焦于课标与教材转化（单元整体教学、跨学科主题学习、教学评一致等），课堂教学实践创新与生态重构（分层教学设计、人机协同、课程思政等），作业设计与命题（中高考命题与试题分析、分层作业设计、实践作业研发等），教学研究（主题式校本研修、课例研究等），“方式主要是现场教学和工作坊，以课例为载体，‘五课联动’构建教师专业成长闭环，即集体备课研讨明方向、专家示范课树标杆、学员展示课照镜子、评课议课找差距、磨课改课出精品，实现从‘一节课’到‘一个单元’再到‘一套机制’”。\n对教师也应因材施教\n当前，“国培计划”培训项目和各省级教育行政部门设置的教师培训项目，已经构建起分级分类的教师培养培训体系。但在具体开展中，各学科关注的问题和需求不同，同一个学科，不同教师的需求也不同。因此，教教师和教学生一样，也需要因材施教。\n“对学员因材施教，要按学段、学科、教师水平和需求进行能力画像，分层分类施训。”梁红梅说，“一是训前画像，做实做细需求调研，让每个学科组聚焦主题列出问题清单，任务前置。二是训中示范，现场共研共上共改共创，按照‘问题—研训—改进’迭代开展课例研修工作坊，生成典型课例。三是训后跟踪，学员回到课堂，一课多磨，线上线下跟踪指导工作坊，凝练成果。”\n陕西师范大学教师干部培训学院副院长葛文双用完善的流程进一步印证了这一思路：“将训前需求调查、训中培训内容与培训模式的调整以及针对培训训后的跟踪指导进行数智化全流程数据的统计和动态分析。同时，将讲授为主的模式转变为以学习为中心，在培训中要加入面向教学实践场景应用策略的示范、指导与研讨内容，改变传统培训过于理论或基于课程标准的解读等模式，让培训内容指向课堂教学应用层面。”\n浙江省杭州市笕桥小学英语教师杨蔚的改变，始于上城区小学英语教学工作坊的一次专题研修。研修之后，她第一次在区教研课上“小试牛刀”——把AI学伴请进课堂，用多模态资源开展类真交际；尝到“甜头”后，她又在课堂中创设“AI teacher”，形成“双师协同”：AI负责即时评价、分层推送；教师负责情境创设与价值引领。作为学校的首席信息官，杨蔚把培训所学转化为学校实践。在她和团队推动下，笕桥小学落地了AI观课室、学生社会情感能力智能述评等项目，形成“述—评—用”教研闭环。\n“杨蔚所接受的正是上城教育学院在教师培训实践中采用的‘滋润式・共生型’培训形式。”王莺介绍，培训遵循每个教师都是参与者、贡献者、建构者的理念，通过“沉浸式体验、场景化实践、项目式深耕、同伴式共生、分层式辐射”等研训方式，开展基于实践经验的反思学习、以问题解决为基点的行动学习、以小组交流为基础的合作学习、基于展示的融合式学习。同时在此基础上构建“全景式・即时性”成长评价体系，以多样化评价促进教师行为改进。\n王莺表示：“我们对教师专业发展有一个基本判断：教师持续发展需要架设‘提升型’和‘转化型’双通道，‘内驱’和‘外驱’两种动力缺一不可。教师不应只是按照统一专业标准被动发展，更要面向每一位教师推进‘定制式’发展。”\n让培训更加系统、精准、有意义\n目前，“学用之困”仍是不少教师培训面临的现实问题。让教师培训更精准和系统，仍需多方共同努力。\n“通过磨课改课，倒逼我跳出固化教学思维，从教学设计、课堂架构、学情把握、重难点突破、师生互动、课堂生成等各个维度重新审视自己的课堂。”在东北师大送培项目暨通辽市中小学教育教学质量提升专项活动中，内蒙古通辽市第二中学语文教师魏丹丹感触颇深。在一次次磨课研讨和实战展示里，魏丹丹感到，自己的课堂把控能力、教学设计能力、语言表达能力、临场应变能力得到了系统性提升。\n梁红梅认为，培训要设置分层分类小班化项目，通过双导师制和个性化课程，培养课堂改革引领者和示范者；还要突出在地化培训和跟踪指导，把培训办在课堂上。“同时，设置跟踪指导专项经费，变‘三段式’培训为‘四段、五段’，做实做足跟踪指导和成果展示，实现课堂改进多轮迭代和从培训项目到教研机制的转型。”不仅形式上，内容上也要转型，“从知识授予转向思维培养，数智素养从‘会用’转向理性判断和实际应用；国家和区域要建立基于人机协同和大规模因材施教的资源库”。\n葛文双则强调培训的系统性。他认为，需要提供更多跨年度的二年期和三年期教师培养与培训项目，探索实施培训项目同中小学在职硕士学历提升课程内容的学分转换制度建设。面向课堂教学应用，要提供更多跨学科和数字人工智能素养的工作坊项目，并且打破单一学科教师的集中设班模式，实施更多跨学科教师同班探索的模式，这有利于教师更好落实基于核心素养的教学设计、提升实践创新能力。他表示：“培训管理者也要具备运用生成式人工智能工具的能力，能够面向教师真实任务需要设计课程，并且通过数字平台进行有效跟踪，形成培训过程中的教师数据资产，为教师在返岗实践中开展有效教学应用提供更加个性化和精准性的指导。”\n王莺把下一步的发力点放在真实任务上：落实新招聘教师到办学水平较高的学校见习培养制度，把优秀工程师、艺术家、高技能人才、教练员和运动员请进中小学授课或建立工作室，进一步充实科学教育、艺术教育、劳动教育资源。“我们深知，覆盖只是起点，常态才是目标——只有当每一位教师都在自己的课堂上经历‘发现问题—学习反思—对话交流—认知重构—行为转化’的完整循环，培训才真正完成了它的使命。”王莺说。\n（本报记者 杨飒）",
       "verified": true
     },
     {
@@ -567,17 +1042,6 @@
     },
     {
       "media": "中国青年报",
-      "title": "从“价值透镜”中看懂“人民性”",
-      "display_title": "从“价值透镜”中看懂“人民性”",
-      "summary": "从“价值透镜”中看懂“人民性”",
-      "time": "12-21 00:00",
-      "link": "https://zqb.cyol.com/pc/content/202612/21/content_434460.html",
-      "copy_text": "从“价值透镜”中看懂“人民性”\nhttps://zqb.cyol.com/pc/content/202612/21/content_434460.html",
-      "excerpt": "在西安交通大学，理工科学生不在少数，他们大多受过严格的工程训练，习惯用参数、模型、约束条件看问题。很多学生重证据、重因果、重验证，但是在对抽象理论的理解上存在不足。因此，在讲授“毛泽东思想与中国特色社会主义理论体系概论”等思政课时，就要注意将学生的思维特点和课程内容相结合，引导他们主动思考：“目标函数”怎么确定，最优解究竟“为谁而优”。\n最优解不是凭空而来的，它取决于目标函数和约束条件。目标函数是人们想最大化的东西，约束条件是不能突破的边界。现实中的目标函数，往往不是自然给定的：企业给的是利润，项目书给的是指标，竞赛给的是名次。可是，若只有性能、成本、效率被写进目标函数，公平、安全、尊严、生态等难以量化的指标就容易被忽略。\n在讲到“全面小康”相关内容时，笔者就引入“目标函数”的概念，让学生懂得这不是一道只算“平均数”的题。如果只算投资回报率，最偏远的一户就可能被当成“不经济”的用户；只算建设成本，后期的维护费用就可能留给村庄负担。但全面建成小康社会，必须将“人民性”纳入目标函数。以用电为例，它不是看全村平均通电率，而是要看最后一户、最后一个人有没有被落下。用理工科学生熟悉的概念来讲述思政课，有助于增进理解，在学生中种下一颗“以人民为中心”的种子。\n围绕从“全面小康”到“共同富裕”的进程，我把课堂练习分为三步。\n第一步，改写目标函数。还是那道通电题，我会让学生写三个版本的目标函数：第一版是企业版，企业在商言商，往往会注重投资回报率和回收期。第二版是用户版，即以用户利益为中心，更加注重用户体验和真实感受。第三版是社会版，强调社会效益，比如哪怕再困难，也要让最后一户通上电，电力设备有人负责维修、能够维持长期运转。将三个版本放在一起比较后，学生就会发现，立场不同，有关“最优解”就会有不同答案，其本质在于“为谁优化”。\n第二步，审计约束条件。在讲述共同富裕时，我会引入浙江省“共富工坊”的案例：企业把订单送进村，留守妇女、低收入农户等在家门口就业。这听起来皆大欢喜，可如果仔细考虑利益相关方，就要正视不少现实问题：场地谁出？淡季怎么办？工资怎么定？培训谁负责？物流成本谁承担？触及这些问题，学生就不只在算经济账，还有分配账、风险账。这个过程能够让他们懂得：实现共同富裕需要统筹兼顾不同方面的利益。\n第三步，组织价值冲突辩论。在讲述从“先富”到“共富”的历程时，我会引用浙江省“大下姜”的案例。20多年来，下姜村以“千万工程”为引领，实现了从“穷山村”到“绿富美”的转变，成为全国文明村、入选世界“最佳旅游乡村”。这里的一个破局思路是：以下姜村为核心，联合周边村庄发展旅游、农林等产业。一个现实问题随之而来：面对有限的资金和客流，是先集中引入下姜村把品牌做大，还是先分流给周边村庄让更多人受益？集中，效率高，但可能“一村富、周边看”；分散，受益面广，但可能谁都做不大。在深入思考如何选择，分辨谁受益、谁受损，怎样对后者进行补偿时，学生对共同富裕的理解会更加深入。\n三个案例，分别涉及通电、就业和区域发展，但背后的追问是一样的：目标函数为谁而设，约束条件由谁承担，收益如何分配。三步走完，学生交上来的不只是一份方案，还有一份“为谁设计”的说明。思政课能做的，不是替学生作技术决策，而是给他们一副“价值透镜”：看一个方案，不能只看先不先进、收益几何，还要看它是否公平、是否可持续、是否尊重人的尊严与选择权。\n马克思主义能够提供这样一副“价值透镜”，它是一套看问题的方法：具体问题具体分析，要求我们看条件、看差异、看阶段，不能生搬硬套；实践是检验真理的唯一标准，要求我们把方案放回真实场景中考量，而不是停在实验室和汇报材料里。将这些道理植入一道道具体的设计题里，学生的思考才能更深入、感知才能更真切。\n把人民写进目标函数，不是将其视为一个抽象变量，而是把个体的真实处境纳入发展视野。说到底，就是让“以人民为中心”变成一条可执行的设计原则。很多理工科学生，将来会投身电网、装备制造、能源、医疗设备、人工智能等领域。他们面对的，是等着用电的村民，需要手术的病人，盼望一条路通车的山区群众……把“人民性”写进目标函数，不是让他们放弃专业技术追求，而是让技术追求锚定正确的方向：坚持发展为了人民、发展依靠人民、发展成果由人民共享。\n（作者系西安交通大学马克思主义学院助理教授）\n石钛文 来源：中国青年报\n2026年12月21日 07版",
-      "verified": true
-    },
-    {
-      "media": "中国青年报",
       "title": "当孩子开始向AI倾诉心事",
       "display_title": "当孩子开始向AI倾诉心事",
       "summary": "当孩子开始向AI倾诉心事",
@@ -588,14 +1052,14 @@
       "verified": true
     },
     {
-      "media": "光明日报",
-      "title": "重庆巴南：赛演经济让远方的客人“留下来”",
-      "display_title": "重庆巴南：赛演经济让远方的客人“留下来”",
-      "summary": "重庆巴南：赛演经济让远方的客人“留下来”",
+      "media": "中国青年报",
+      "title": "从“价值透镜”中看懂“人民性”",
+      "display_title": "从“价值透镜”中看懂“人民性”",
+      "summary": "从“价值透镜”中看懂“人民性”",
       "time": "12-21 00:00",
-      "link": "https://epaper.gmw.cn/gmrb/html/content/202612/21/content_33473.html",
-      "copy_text": "重庆巴南：赛演经济让远方的客人“留下来”\nhttps://epaper.gmw.cn/gmrb/html/content/202612/21/content_33473.html",
-      "excerpt": "冰刀划过冰面的沙沙声还没散尽，掌声已响彻场馆。12月12日晚，2026-2027赛季国际滑联世界花样滑冰大奖赛总决赛在重庆市巴南区落幕。走出场馆的观众三五成群、说说笑笑，像一股股暖流汇进场馆外的街巷。\n沿街火锅店灯火通明，热气翻滚。店铺摊位前人头攒动，吆喝声、谈笑声交织在一起，十分热闹。专程和朋友从成都赶来的观众李丹丹拿着美食地图，走进场馆旁边的火锅店。她告诉记者：“看完比赛不用匆匆赶路，从场馆出来步行就能吃饭逛街，相当巴适。”她手里那张赛事票根，刚在火锅店换了菜品折扣，又被夹进地图，准备第二天去南温泉风景区“打卡”。\n赛场内外的联动，从一张票根开始。在巴南，票根是赛事入场证，也是“消费通行证”。赛事期间，区商务委、区体育局统筹辖区多家特色餐饮门店推出主题套餐，凭票根享受菜品打折，把赛事“流量”变成了城市“留量”。\n这样的热度并非偶然。仅12月就有NBL联赛、花滑总决赛、全国青少年篮球赛等多项赛事接连在巴南登场。人们不禁要问：这些顶级赛事为何频频花落巴南？答案藏在场馆、服务与产业的层层递进里。\n“华熙LIVE·鱼洞是西南地区首个可承办国际级赛事和高规格演出的综合性场馆，也是重庆大型赛演活动的主力承载地。”华熙文体副总经理梁博轩告诉记者，场馆从规划设计之初，就没局限于单一使用场景，演出三面台、四面台可灵活切换。最具特色的是“冰陆两用”快速转换能力，6小时内即可完成场地切换，成为众多赛项的首选地。\n硬件之外，巴南把保障形成了制度：10个部门协同，服务专班提供“一对一”管家式服务，让大型营业性演出审批时限压缩75%；智慧指挥调度平台盯着人流车流，智能交通系统15分钟内疏散场馆周边客流；出台促进赛演经济高质量发展十条措施，推动成渝地区营业性演出许可互认机制在巴南先行先试……全链条护航，让一场场演出、赛事“引得进、办得成、留得住”。2022年以来，华熙LIVE·鱼洞已累计举办各类演艺活动超1700场次，其中5000人以上大型演唱会近150场次。\n曾经，巴南并不是游客的流量高地，东温泉、丰盛古镇等特色资源一度难以进入主流游客首选。巴南区文化旅游委副主任黄净说，“观众看完就走，对区域发展的拉动效应有限。”为此，巴南聚焦“后活动”阶段构建消费新动线，以“演唱会、赛事+”打破文商旅体边界，布局10分钟消费圈，吸引百余家品牌商户入驻；投入约20亿元推进场馆周边环境整治，让场馆周边从“临时人流通道”变为“全天候消费街区”；联动1500余家跨行业商户推出票根优惠，打造“跟着演出去旅行”IP，形成“日赏巴南风光、夜观精彩演艺”的消费生态。\n散场的人流，就这样被一间间店铺接住。从西安赶来观赛的杨晓倩说，“本来打算看完比赛当晚就返程，看到票根能享受泡温泉、逛古镇优惠，就多留了一天。”在场馆旁，花房村火锅店的服务员端着锅底在桌椅间穿梭。店长曾小诚抹了把汗，掰着手指头算账：“花滑这几天，客流量翻番，营业额也涨上去了。今年3月WTT冠军赛期间的翻台率比平时高出3倍，外地游客占8成，营业额比平时增加200%。”\n据统计，今年前11个月，仅华熙LIVE·鱼洞就吸引游客346.7万人次，拉动综合消费约11.73亿元。游客平均停留时间延长至1.5天以上，消费场景从单一门票拓展至住宿、餐饮、交通、购物等全链条。活动带动商圈人流量增长3倍、商户销售额增长5倍，多家连锁门店单日营业额位居全市首位。\n“如今，演艺经济已成为区域消费增长的核心引擎。从一张票根到一条消费链，巴南正把赛演经济的短期热度，沉淀为城市发展的长期动能。”黄净说，全区将不断延伸“吃住行游购娱”全链条，带动演艺IP、商业IP与城市IP共生共塑，加快打造西部赛演经济特色区。\n（本报记者 李宏 张国圣）",
+      "link": "https://zqb.cyol.com/pc/content/202612/21/content_434460.html",
+      "copy_text": "从“价值透镜”中看懂“人民性”\nhttps://zqb.cyol.com/pc/content/202612/21/content_434460.html",
+      "excerpt": "在西安交通大学，理工科学生不在少数，他们大多受过严格的工程训练，习惯用参数、模型、约束条件看问题。很多学生重证据、重因果、重验证，但是在对抽象理论的理解上存在不足。因此，在讲授“毛泽东思想与中国特色社会主义理论体系概论”等思政课时，就要注意将学生的思维特点和课程内容相结合，引导他们主动思考：“目标函数”怎么确定，最优解究竟“为谁而优”。\n最优解不是凭空而来的，它取决于目标函数和约束条件。目标函数是人们想最大化的东西，约束条件是不能突破的边界。现实中的目标函数，往往不是自然给定的：企业给的是利润，项目书给的是指标，竞赛给的是名次。可是，若只有性能、成本、效率被写进目标函数，公平、安全、尊严、生态等难以量化的指标就容易被忽略。\n在讲到“全面小康”相关内容时，笔者就引入“目标函数”的概念，让学生懂得这不是一道只算“平均数”的题。如果只算投资回报率，最偏远的一户就可能被当成“不经济”的用户；只算建设成本，后期的维护费用就可能留给村庄负担。但全面建成小康社会，必须将“人民性”纳入目标函数。以用电为例，它不是看全村平均通电率，而是要看最后一户、最后一个人有没有被落下。用理工科学生熟悉的概念来讲述思政课，有助于增进理解，在学生中种下一颗“以人民为中心”的种子。\n围绕从“全面小康”到“共同富裕”的进程，我把课堂练习分为三步。\n第一步，改写目标函数。还是那道通电题，我会让学生写三个版本的目标函数：第一版是企业版，企业在商言商，往往会注重投资回报率和回收期。第二版是用户版，即以用户利益为中心，更加注重用户体验和真实感受。第三版是社会版，强调社会效益，比如哪怕再困难，也要让最后一户通上电，电力设备有人负责维修、能够维持长期运转。将三个版本放在一起比较后，学生就会发现，立场不同，有关“最优解”就会有不同答案，其本质在于“为谁优化”。\n第二步，审计约束条件。在讲述共同富裕时，我会引入浙江省“共富工坊”的案例：企业把订单送进村，留守妇女、低收入农户等在家门口就业。这听起来皆大欢喜，可如果仔细考虑利益相关方，就要正视不少现实问题：场地谁出？淡季怎么办？工资怎么定？培训谁负责？物流成本谁承担？触及这些问题，学生就不只在算经济账，还有分配账、风险账。这个过程能够让他们懂得：实现共同富裕需要统筹兼顾不同方面的利益。\n第三步，组织价值冲突辩论。在讲述从“先富”到“共富”的历程时，我会引用浙江省“大下姜”的案例。20多年来，下姜村以“千万工程”为引领，实现了从“穷山村”到“绿富美”的转变，成为全国文明村、入选世界“最佳旅游乡村”。这里的一个破局思路是：以下姜村为核心，联合周边村庄发展旅游、农林等产业。一个现实问题随之而来：面对有限的资金和客流，是先集中引入下姜村把品牌做大，还是先分流给周边村庄让更多人受益？集中，效率高，但可能“一村富、周边看”；分散，受益面广，但可能谁都做不大。在深入思考如何选择，分辨谁受益、谁受损，怎样对后者进行补偿时，学生对共同富裕的理解会更加深入。\n三个案例，分别涉及通电、就业和区域发展，但背后的追问是一样的：目标函数为谁而设，约束条件由谁承担，收益如何分配。三步走完，学生交上来的不只是一份方案，还有一份“为谁设计”的说明。思政课能做的，不是替学生作技术决策，而是给他们一副“价值透镜”：看一个方案，不能只看先不先进、收益几何，还要看它是否公平、是否可持续、是否尊重人的尊严与选择权。\n马克思主义能够提供这样一副“价值透镜”，它是一套看问题的方法：具体问题具体分析，要求我们看条件、看差异、看阶段，不能生搬硬套；实践是检验真理的唯一标准，要求我们把方案放回真实场景中考量，而不是停在实验室和汇报材料里。将这些道理植入一道道具体的设计题里，学生的思考才能更深入、感知才能更真切。\n把人民写进目标函数，不是将其视为一个抽象变量，而是把个体的真实处境纳入发展视野。说到底，就是让“以人民为中心”变成一条可执行的设计原则。很多理工科学生，将来会投身电网、装备制造、能源、医疗设备、人工智能等领域。他们面对的，是等着用电的村民，需要手术的病人，盼望一条路通车的山区群众……把“人民性”写进目标函数，不是让他们放弃专业技术追求，而是让技术追求锚定正确的方向：坚持发展为了人民、发展依靠人民、发展成果由人民共享。\n（作者系西安交通大学马克思主义学院助理教授）\n石钛文 来源：中国青年报\n2026年12月21日 07版",
       "verified": true
     },
     {
@@ -611,24 +1075,13 @@
     },
     {
       "media": "光明日报",
-      "title": "让昆仑研究从地望之辩走向文化之探",
-      "display_title": "让昆仑研究从地望之辩走向文化之探",
-      "summary": "让昆仑研究从地望之辩走向文化之探",
+      "title": "重庆巴南：赛演经济让远方的客人“留下来”",
+      "display_title": "重庆巴南：赛演经济让远方的客人“留下来”",
+      "summary": "重庆巴南：赛演经济让远方的客人“留下来”",
       "time": "12-21 00:00",
-      "link": "https://epaper.gmw.cn/gmrb/html/content/202612/21/content_33419.html",
-      "copy_text": "让昆仑研究从地望之辩走向文化之探\nhttps://epaper.gmw.cn/gmrb/html/content/202612/21/content_33419.html",
-      "excerpt": "昆仑地望是困扰学界两千余年的学术难题。自汉武帝钦定于阗南山为昆仑以来，历代学者聚讼纷纭，始终未能达成共识。2025年青海“尕日塘秦刻石”的确认，为秦代昆仑地望的破解带来了转机。倘若沿着汉武帝于阗南山、尕日塘秦刻石铭文中的昆仑信息等向前追溯，将早期昆仑置于史前玉石之路的视域之下，亦可为早期昆仑地理与昆仑文化的研究提供新的线索。\n古代文献对于昆仑的描述既纷繁又多彩。涉及昆仑方位的记载，则诸多地理名词难以考证，地名与神话元素杂糅，距离描述夸张……这些因素导致，古今学界不论是主张大昆仑的区域说，还是考证小昆仑的具体坐标，观点多达数十种，均无法将昆仑明确对应到一个没有争议的地理实体。\n“尕日塘秦刻石”有着诸多学术意义，其中最重要的价值便是实证了当时昆仑的地理位置，即距刻石发现地点前行“一百五十里”的巴颜喀拉山及星宿海一带。这证明汉武帝之前，已有官方人员探索过昆仑区域，且对昆仑有明确的地理认知。至于这一认知为何未被汉武帝时期的官方所继承或采纳，或许存在认知断裂、记载缺失、汉羌联系趋弱以及政治考量等多种原因。\n史前玉石之路与地理昆仑\n昆仑一词在先秦文献中与玉料、玉器紧密相关，而史前玉石之路的玉料来源区域，则与先秦文献中昆仑地望所指向的区域存在重合。由秦代昆仑认知向前追溯，结合史前玉石之路的考古材料，或可将昆仑认知的演进链条延伸至史前时期。\n我国西北地区的玉料，绝大多数为透闪石，与我国北方的其他著名玉料，如蓝田玉、独山玉等存在较大差别。近年发现的临洮马衔山、肃北马鬃山、敦煌旱峡（三危山）及青海格尔木等玉矿遗址，又使我们对西北地区先秦玉料的现象有了更明确的认识。\n黄河中下游地区一些史前遗址出土的玉器，与本区域玉料存在差异，而与西北玉料相似；佐之以科学检测，较多遗址使用西北玉料的情况已被陆续确认。\n叶舒宪教授主张咸阳尹家村所出透闪石墨玉钺的原料产地当在新疆地区，并认为蓝田新街遗址出土的描述为“绿墨玉”“墨玉”的玉器，也不排除原料为甘肃武山县鸳鸯玉的可能。丘志力等对神木石峁、临汾下靳等遗址的玉器玉料进行了检测。对石峁遗址东门址出土玉器的检测显示，件数多的A、C类玉料较大可能来自今甘肃中部的马衔山及甘肃西部两地，B类玉器玉料最大可能来自青海格尔木。对下靳遗址的玉料检测证明，下靳玉料来自甘肃敦煌旱峡玉矿。闫亚林通过氢氧同位素检测认为，齐家文化的玉器材质可能含青海料、甘肃料甚至贝加尔湖料，但不存在新疆料。襄汾陶寺、芮城清凉寺两遗址的发掘报告陈述，通过同位素判定等，两遗址部分玉器可追溯至西北地区。王强、杨海燕认为，海岱地区泗水尹家城、日照两城镇等遗址出土的少数玉器，具有甘肃地区玉料的明确特征。此外，在龙山时代的客省庄文化、王湾三期文化中也均发现过透闪石玉器，只是目前尚未进行科学检测，暂不确定玉料来源。\n整体而言，龙山时代黄河中下游地区多个遗址出土玉器中，检测出的西北玉料整体以甘肃料为主，只有少量青海料，基本无新疆玉料。同时遗址位置越靠近西北，对甘青玉料的使用也相对更多一些。\n至于黄河上游地区，翟少东认为，马家窑遗址与齐家坪遗址的齐家文化玉器玉料来源应该是榆中与临洮交界处的马衔山玉矿；景璀经过检测，认为马衔山软玉应该是临洮、陇西、通渭等地博物馆中齐家文化代表性玉器的玉料来源；陈国科认为，武威海藏、张掖西城驿两遗址的出土玉料并非来自敦煌旱峡玉矿或马鬃山玉矿，若和马衔山玉矿无关，或意味着河西走廊地区还存在一批尚未发现的透闪石玉矿遗址；叶茂林认为齐家文化由于其独特的地理位置，因此成了连接和田玉与中原玉文化的纽带，和田玉是黄河上游地区史前先民较先认识和使用的玉料；王裕昌认为，陇中渭河、葫芦河流域的齐家文化玉器用材出自今武山等地，以甘肃鸳鸯镇所出鸳鸯玉为主，其他区域的齐家文化玉器玉料来源具有多样性，既有青海格尔木、武山鸳鸯镇、酒泉祁连山、榆中马衔山等本地产玉料，也有少数质地极佳的透闪石软玉，可能来自和田、且末或若羌。\n将黄河流域出土西北玉料玉器的相关遗址串连成线，连接玉料产地，可形成大致的史前玉石之路走向。这条线路的核心是以广河齐家坪、临洮马衔山、武都鸳鸯镇等为代表的齐家文化腹心地带。以此区域向东，可分成南北两线。北线经甘青宁交界区域至陕北神木石峁等遗址，再沿黄河南下至晋南临汾下靳及襄汾陶寺遗址一带；南线则经天水师赵村穿关中平原至晋南清凉寺等遗址。两线均可以晋南地区继续向东辐射，直至海岱地区泗水尹家城、日照两城镇遗址一带；由齐家文化腹心地带往西，亦可分为南北两线，北线经武威海藏、张掖西城驿等遗址所在的河西走廊地区，至敦煌（三危山）旱峡玉矿及肃北马鬃山玉矿一带；南线从马衔山一带往西，经民和喇家遗址至青海格尔木一带。南北两线似可继续向西追溯，经若羌、且末直至和田地区。考虑到玉料流转有直接获取与辗转流传等多种途径，黄河流域史前玉器中使用和田玉料的推测又缺少检测结果支持，海岱地区西北玉料玉器的数量亦有限，目前宜将史前玉石之路的线路暂定为甘青至晋南区域。其余推测路线，则有待进一步确认与完善。\n秦始皇卅七年三月（公元前210年），五大夫翳受命采药昆仑，至星宿海一带，这表明秦代认知中的昆仑，很有可能便是星宿海南侧的巴颜喀拉山。而西汉时期，汉武帝钦定昆仑为于阗南山。这表明，古人对昆仑的地理认知，恰如一些学者推测，随着时间和空间地域的不断扩大,不断地向西迁移。根据史前玉石之路可知，至迟在距今4000年左右的新石器时代末期，黄河中下游先民的地理认知已经西扩至今河西走廊西段的三危山及青海格尔木一带。\n史前甘青一带既与秦代昆仑方位相近，又与玉器紧密相关，或可将玉石之路西端的甘青地区，视为史前昆仑观念的地理原型。有学者将敦煌三危山与史前传说中的“窜三苗于三危”相联系，言史前时期已有三危之地理或概念，而三危与昆仑又直接相关。若此说可信，则地理认知、文献记载与玉料分布三位一体地同时指向了一个区域，将极大增强史前甘青地区为早期昆仑原型的说服力。\n史前玉石之路与昆仑文化\n史前玉石之路，并非全由玉料传播需求发端。这条通道上的玉料传播，目前可追溯至距今4000年左右。但早在良渚文化与大汶口文化晚期，东方的琮、璧、钺、牙璋等玉器，扁琮穿臂、随葬猪下颌骨等习俗，绿松石镶嵌、扉牙制作等技术……已经沿着类似路线由东向西渐次传播，贯通了这条交流通道。如此，这条交流路线的形成时间，要稍早于玉料的流转。玉料的流转，得益于跨区域文化交流的形成，并最终成了文化交流之后的重要内容。\n龙山时代，得益于频繁的文化互动，黄河流域玉文化迎来高峰，随之玉料需求大增。此时，东北与长江下游地区以红山文化、凌家滩文化、良渚文化等为代表的玉文化中心已然衰落，当地已经几乎不用玉器，更遑论玉矿的开采。而根据检测结果，黄河流域龙山时代的透闪石玉器，也确实很少用到岫岩玉，更基本不见梅岭玉。于是，西北甘青地区的玉矿，遂成为黄河流域玉器生产的主要原料来源。\n史前玉器生产多以就近取材为主，西北玉料却是一个例外——不同区域先民不惜远距离进行获取，除了资源需求的现实原因，其背后当亦有与西北玉料产地相关的不可替代的文化信仰。\n这一信仰的形成，有三点不可忽视的背景。\n其一，玉与不死、不腐的关联早在史前时期便已存在。兴隆洼文化中已有玉玦嵌入墓主眼窝的现象；大汶口文化晚期墓葬中将碎玉置于墓主双眼及耳部，功能与形式已与后世窍塞几无二致；良渚文化的“玉殓葬”以玉器覆盖全身，与汉代玉衣异曲同工。而从齐家文化武威皇娘娘台墓地发现的墓主被诸多玉璧覆盖的类似“玉殓葬”现象可见，这些观念随着东方玉器的西渐，已然融入了史前甘青地区。\n其二，黄河上游地区的自然景观与中下游截然不同，中下游地区的史前先民乍至黄河上游地区，雪山、湖泊、草甸等撞入眼帘，极易产生类似于“总观效应”的心理感受，进而引发敬畏感与认知重构。若是此时再接触到西北的神山崇拜等原始信仰，会非常容易相信并接受这些内容，且余生也会愿意常常去回顾这些感受。这种源于高海拔缺氧导致的生理恍惚、壮阔自然景观带来的视觉冲击以及宗教文化氛围的心理暗示，与玉器在史前信仰体系中需要营造的稀缺、神圣、难以获得等属性十分匹配。若将其嫁接到玉料之上，辅之以相应的故事演绎，便可使玉料产地成为令人神往之所，该地玉料所制玉器带来的宗教与权力象征等，也相应地多了一层神授的意味。\n其三，黄河中下游等地先民对西北玉料的现实需求及运输难度，迫使抉择者需赋予西北玉器以大众认同的故事演绎，或使其最终演变为广域认同的文化信仰。\n随着观念基础、心理体验与现实需求等互相融合，西北群山、玉矿、玉器神性与生死隐喻等要素重组形成的叙事体系，也自然会随着玉料资源的东走传遍整个黄河流域。这一叙事体系，与后世昆仑神话内容诸多相似，未尝不能称为史前时期的昆仑文化。换言之，史前时期黄河流域先民对西北玉料的依赖，不仅是物质层面的资源获取，更是一个赋予远方之物以神圣价值的文化建构过程。这一过程，或可视为后世昆仑神话体系中“玉出昆仑”等核心母题在史前时期的滥觞。\n综上，古人对昆仑的认知是一个动态的过程。汉武帝钦定于阗南山，秦代采药星宿海及巴颜喀拉山，均反映了其时官方力量所能抵达的西部地理极限。史前甘青地区既与秦代昆仑方位相近，又与玉石器及其不死内涵紧密相关，或可将玉石之路西端的甘青地区，视为史前昆仑观念的地理原型；于此融汇形成的产玉、稀缺、西方等文化内容，亦可视为昆仑文化的重要源头之一。\n需要说明的是，受制于自然环境变迁、族群战争、政治需求等复杂因素，对昆仑的动态认知当非简单的线性西移，其间或有反复、断裂与重构等多种可能。在史前与秦汉之间，商周时期先民对昆仑的地望认知究竟是沿袭史前传统，还是形成了自身的理解体系，尚待进一步研究。这一问题的最终解决，或将使昆仑研究从“地望之争”进一步走向“文化之探”。\n（作者：刘文强，系四川师范大学国际中文教育学院副研究馆员）",
-      "verified": true
-    },
-    {
-      "media": "光明日报",
-      "title": "公告（14-15版中缝）",
-      "display_title": "公告（14-15版中缝）",
-      "summary": "公告（14-15版中缝）",
-      "time": "12-21 00:00",
-      "link": "https://epaper.gmw.cn/gmrb/html/content/202612/21/content_33425.html",
-      "copy_text": "公告（14-15版中缝）\nhttps://epaper.gmw.cn/gmrb/html/content/202612/21/content_33425.html",
-      "excerpt": "公告专栏\n2026年12月21日\n公告\n诺德技术(天津)有限公司:\n本委受理杜云菲诉你单位劳动争议一案已审理终结，现依法向你单位公告送达津河北劳人仲裁字[2026]第401号仲裁裁决书，自公告之日起30日内，到本委领取裁决书，逾期则视为送达。你单位有证据证明津河北劳人仲裁字[2026]第401号仲裁裁决书存在《劳动争议调解仲裁法》第四十九条所列情形之一的，可以自收到仲裁裁决书之日起三十日内向天津市第二中级人民法院申请撤销裁决;逾期不申请撤销，本裁决即发生法律效力。\n天津市河北区劳动人事争议仲裁委员会\n河北省磁县人民法院公告\n邯郸市玺昊贸易有限公司：\n本院受理原告杜甫与被告邯郸市诚明建筑安装有限责任公司、磁县公安局、邯郸市玺昊贸易有限公司建设工程施工合同纠纷一案，现依法向你公告送达起诉书副本、应诉通知书、举证通知书、开庭传票、廉政监督卡及民事诉讼风险提示书。自本公告之日起，经过30日即视为送达。提出答辩状和举证期限均为公告期满后15日，并定于2027年2月15日上午9时在磁县人民法院第十二审判庭开庭审理，逾期将依法缺席裁判。\n陕西省子洲县人民法院公告\n（2026）陕0831民初1281号\n苏雷：\n本院受理的（2026）陕0831民初1281号原告陕西子洲农村商业银行股份有限公司诉你金融借款合同纠纷一案，已审理终结。本院因无法通过其他方式向你送达相关法律文书，现依法向你公告送达（2026）陕0831民初1281号民事判决书。自公告发出之日起30日内到本院领取民事判决书，如不服本判决，可在公告期满之日起15日内向本院递交上诉状及副本，上诉于陕西省榆林市中级人民法院，逾期本判决即发生法律效力。特此公告。\n陕西省子洲县人民法院公告\n（2026）陕0831民初1283号\n苏雷：\n本院受理的（2026）陕0831民初1283号原告陕西子洲农村商业银行股份有限公司诉你金融借款合同纠纷一案，已审理终结。本院因无法通过其他方式向你送达相关法律文书，现依法向你公告送达（2026）陕0831民初1283号民事判决书。自公告发出之日起30日内到本院领取民事判决书，如不服本判决，可在公告期满之日起15日内向本院递交上诉状及副本，上诉于陕西省榆林市中级人民法院，逾期本判决即发生法律效力。特此公告。\n江苏省阜宁县人民法院公告\n(2026)苏0923民初2642号\n高莉莉、张辉:\n本院受理原告江苏明伟建设集团有限公司与被告陈雪荣、阜宁佐佑贸易有限公司，第三人高莉莉、张辉房屋买卖合同纠纷一案，已审理终结。现依法向你们公告送达(2026)苏0923民初2642号民事判决书。判决要点为:驳回原告江苏明伟建设集团有限公司的诉讼请求。自公告之日起，经过30日内来本院领取民事判决书，逾期则视为送达。如不服本判决，可在公告期满后15日内，向本院递交上诉状及副本，上诉于江苏省盐城市中级人民法院。逾期本判决即发生法律效力。\n浙江省宁波市奉化区人民法院公告\n（2026）浙0213破51号\n本院于2026年11月30日裁定受理宁波奉化跃盛置业有限公司破产清算一案，同日指定宁波奉化跃盛置业有限公司清算工作组担任管理人。宁波奉化跃盛置业有限公司的债权人应于2027年3月17日前向宁波奉化跃盛置业有限公司管理人申报债权。债权人可使用手机微信扫描文末二维码或登录破易云破产办案工作平台https://www.poyiyun.com/进行线上债权申报，案件识别码111398。债权人使用线下邮寄申报的，邮寄地址为：宁波市高新区扬帆路999弄研发园B区1幢8楼，联系方式：张律师，15088400950。线上申报或线下邮寄申报选择其一即可。申报债权应书面说明债权形成过程、债权数额、债权性质、是否存在担保等,并提供相关证据材料(具体以债权申报表为准)。未在上述期限内申报债权的，可以在破产财产最后分配前补充申报，此前已进行的分配不再补充分配，同时补充债权申报人需额外承担为审查和确认补充申报债权所产生的费用。未依法申报债权的，不得依照《中华人民共和国企业破产法》规定的程序行使权利。宁波奉化跃盛置业有限公司的债务人或者财产持有人应当向宁波奉化跃盛置业有限公司管理人清偿债务或交付财产。第一次债权人会议将于2027年3月31日15时30分召开，会议方式为“网络会议形式”，通过“破易云破产办案工作平台”债权会议直播方式进行。依法申报债权的债权人为债权人会议的成员，有权参加债权人会议。参加会议的债权人系法人或其他组织的，应提交营业执照副本、法定代表人或负责人身份证明；债权人系自然人的，应提交个人身份证明。债权人如委托代理人出席会议，应提交特别授权委托书、委托代理人的身份证件，委托代理人是律师的还应提交律师事务所的指派函原件及律师执业证复印件。特此公告。\n二○二六年十二月十八日\n浙江省宁波市奉化区人民法院公告\n（2026）浙0213破50号\n本院于2026年11月30日裁定受理宁波奉化盛建置业有限公司破产清算一案，同日指定宁波奉化盛建置业有限公司清算工作组担任管理人。宁波奉化盛建置业有限公司的债权人应于2027年3月17日前向宁波奉化盛建置业有限公司管理人申报债权。债权人可使用手机微信扫描文末二维码或登录破易云破产办案工作平台https://www.poyiyun.com/进行线上债权申报，案件识别码114758。债权人使用线下邮寄申报的，邮寄地址为：宁波市高新区扬帆路999弄研发园B区1幢8楼，联系方式：晏律师，15336689765。线上申报或线下邮寄申报选择其一即可。申报债权应书面说明债权形成过程、债权数额、债权性质、是否存在担保等,并提供相关证据材料(具体以债权申报表为准)。未在上述期限内申报债权的，可以在破产财产最后分配前补充申报，此前已进行的分配不再补充分配，同时补充债权申报人需额外承担为审查和确认补充申报债权所产生的费用。未依法申报债权的，不得依照《中华人民共和国企业破产法》规定的程序行使权利。宁波奉化盛建置业有限公司的债务人或者财产持有人应当向宁波奉化盛建置业有限公司管理人清偿债务或交付财产。第一次债权人会议将于2027年3月31日14时00分召开，会议方式为“网络会议形式”，通过“破易云破产办案工作平台”债权会议直播方式进行。依法申报债权的债权人为债权人会议的成员，有权参加债权人会议。参加会议的债权人系法人或其他组织的，应提交营业执照副本、法定代表人或负责人身份证明；债权人系自然人的，应提交个人身份证明。债权人如委托代理人出席会议，应提交特别授权委托书、委托代理人的身份证件，委托代理人是律师的还应提交律师事务所的指派函原件及律师执业证复印件。特此公告。\n二○二六年十二月十八日\n浙江省宁波市奉化区人民法院公告\n（2026）浙0213破49号\n本院于2026年11月30日裁定受理宁波恒跃房地产开发有限公司破产清算一案，同日指定宁波恒跃房地产开发有限公司清算工作组担任管理人。宁波恒跃房地产开发有限公司的债权人应于2027年3月17日前，向宁波恒跃房地产开发有限公司管理人申报债权。债权人可使用手机微信扫描文末二维码或登录破易云破产办案工作平台https://www.poyiyun.com/进行线上债权申报，案件识别码115526。债权人使用线下邮寄申报的，邮寄地址为：宁波市高新区扬帆路999弄研发园B区1幢8楼，联系方式：夏律师，15669152286。线上申报或线下邮寄申报选择其一即可。申报债权应书面说明债权形成过程、债权数额、债权性质、是否存在担保等,并提供相关证据材料(具体以债权申报表为准)。未在上述期限内申报债权的，可以在破产财产最后分配前补充申报，此前已进行的分配不再补充分配，同时补充债权申报人需额外承担为审查和确认补充申报债权所产生的费用。未依法申报债权的，不得依照《中华人民共和国企业破产法》规定的程序行使权利。宁波恒跃房地产开发有限公司的债务人或者财产持有人应当向宁波恒跃房地产开发有限公司管理人清偿债务或交付财产。第一次债权人会议将于2027年3月31日10时00分召开，会议方式为“网络会议形式”，通过“破易云破产办案工作平台”债权会议直播方式进行。依法申报债权的债权人为债权人会议的成员，有权参加债权人会议。参加会议的债权人系法人或其他组织的，应提交营业执照副本、法定代表人或负责人身份证明；债权人系自然人的，应提交个人身份证明。债权人如委托代理人出席会议，应提交特别授权委托书、委托代理人的身份证件，委托代理人是律师的还应提交律师事务所的指派函原件及律师执业证复印件。特此公告。\n二○二六年十二月十八日\n本版广告为信息资讯，不作为签订合同及承担法律责任的依据。联系电话：010-67078410",
+      "link": "https://epaper.gmw.cn/gmrb/html/content/202612/21/content_33473.html",
+      "copy_text": "重庆巴南：赛演经济让远方的客人“留下来”\nhttps://epaper.gmw.cn/gmrb/html/content/202612/21/content_33473.html",
+      "excerpt": "冰刀划过冰面的沙沙声还没散尽，掌声已响彻场馆。12月12日晚，2026-2027赛季国际滑联世界花样滑冰大奖赛总决赛在重庆市巴南区落幕。走出场馆的观众三五成群、说说笑笑，像一股股暖流汇进场馆外的街巷。\n沿街火锅店灯火通明，热气翻滚。店铺摊位前人头攒动，吆喝声、谈笑声交织在一起，十分热闹。专程和朋友从成都赶来的观众李丹丹拿着美食地图，走进场馆旁边的火锅店。她告诉记者：“看完比赛不用匆匆赶路，从场馆出来步行就能吃饭逛街，相当巴适。”她手里那张赛事票根，刚在火锅店换了菜品折扣，又被夹进地图，准备第二天去南温泉风景区“打卡”。\n赛场内外的联动，从一张票根开始。在巴南，票根是赛事入场证，也是“消费通行证”。赛事期间，区商务委、区体育局统筹辖区多家特色餐饮门店推出主题套餐，凭票根享受菜品打折，把赛事“流量”变成了城市“留量”。\n这样的热度并非偶然。仅12月就有NBL联赛、花滑总决赛、全国青少年篮球赛等多项赛事接连在巴南登场。人们不禁要问：这些顶级赛事为何频频花落巴南？答案藏在场馆、服务与产业的层层递进里。\n“华熙LIVE·鱼洞是西南地区首个可承办国际级赛事和高规格演出的综合性场馆，也是重庆大型赛演活动的主力承载地。”华熙文体副总经理梁博轩告诉记者，场馆从规划设计之初，就没局限于单一使用场景，演出三面台、四面台可灵活切换。最具特色的是“冰陆两用”快速转换能力，6小时内即可完成场地切换，成为众多赛项的首选地。\n硬件之外，巴南把保障形成了制度：10个部门协同，服务专班提供“一对一”管家式服务，让大型营业性演出审批时限压缩75%；智慧指挥调度平台盯着人流车流，智能交通系统15分钟内疏散场馆周边客流；出台促进赛演经济高质量发展十条措施，推动成渝地区营业性演出许可互认机制在巴南先行先试……全链条护航，让一场场演出、赛事“引得进、办得成、留得住”。2022年以来，华熙LIVE·鱼洞已累计举办各类演艺活动超1700场次，其中5000人以上大型演唱会近150场次。\n曾经，巴南并不是游客的流量高地，东温泉、丰盛古镇等特色资源一度难以进入主流游客首选。巴南区文化旅游委副主任黄净说，“观众看完就走，对区域发展的拉动效应有限。”为此，巴南聚焦“后活动”阶段构建消费新动线，以“演唱会、赛事+”打破文商旅体边界，布局10分钟消费圈，吸引百余家品牌商户入驻；投入约20亿元推进场馆周边环境整治，让场馆周边从“临时人流通道”变为“全天候消费街区”；联动1500余家跨行业商户推出票根优惠，打造“跟着演出去旅行”IP，形成“日赏巴南风光、夜观精彩演艺”的消费生态。\n散场的人流，就这样被一间间店铺接住。从西安赶来观赛的杨晓倩说，“本来打算看完比赛当晚就返程，看到票根能享受泡温泉、逛古镇优惠，就多留了一天。”在场馆旁，花房村火锅店的服务员端着锅底在桌椅间穿梭。店长曾小诚抹了把汗，掰着手指头算账：“花滑这几天，客流量翻番，营业额也涨上去了。今年3月WTT冠军赛期间的翻台率比平时高出3倍，外地游客占8成，营业额比平时增加200%。”\n据统计，今年前11个月，仅华熙LIVE·鱼洞就吸引游客346.7万人次，拉动综合消费约11.73亿元。游客平均停留时间延长至1.5天以上，消费场景从单一门票拓展至住宿、餐饮、交通、购物等全链条。活动带动商圈人流量增长3倍、商户销售额增长5倍，多家连锁门店单日营业额位居全市首位。\n“如今，演艺经济已成为区域消费增长的核心引擎。从一张票根到一条消费链，巴南正把赛演经济的短期热度，沉淀为城市发展的长期动能。”黄净说，全区将不断延伸“吃住行游购娱”全链条，带动演艺IP、商业IP与城市IP共生共塑，加快打造西部赛演经济特色区。\n（本报记者 李宏 张国圣）",
       "verified": true
     },
     {
@@ -654,80 +1107,58 @@
       "verified": true
     },
     {
-      "media": "经济日报",
-      "title": "国产大飞机C919新开上海至澳门航线",
-      "display_title": "国产大飞机C919新开上海至澳门航线",
-      "summary": "国产大飞机C919新开上海至澳门航线",
-      "time": "12-20 00:00",
-      "link": "http://paper.ce.cn/pc/content/202612/20/content_343734.html",
-      "copy_text": "国产大飞机C919新开上海至澳门航线\nhttp://paper.ce.cn/pc/content/202612/20/content_343734.html",
-      "excerpt": "国产大飞机C919新开上海至澳门航线\n本报上海12月19日讯（记者李治国）在澳门即将迎来回归祖国27周年之际，中国东方航空19日新开国产大飞机C919“上海浦东—澳门”定期航线。\nC919沪澳航线首航选用了全球首架具备空地互联功能的C919客机执飞。该架编号为B-65CS的飞机12月11日正式入列东航。其搭载的国产“相控阵机载卫星通信系统”，由中国东航、中国商飞、中国电科、中国卫通等多家企业共同研发，不仅实现了集成方案、主机系统、卫星资源、运营系统的全链条自主，而且实现了系统与飞机同步设计、同步取证、同步交付、同步投运，具备国际领先技术水平。首航航班上，不少旅客都在万米高空体验了东航C919免费空中Wi-Fi服务。\n据介绍，随着澳门航线开航，东航C919机队已累计开通北京、上海、香港、西安、重庆、成都、广州、深圳等17座城市、19个航点的36条航线，形成“东西贯通、南北联动”的国产大飞机商业运营格局。\n未来，东航C919将继续深耕国内航线市场，逐步拓宽航网布局，并计划新开湛江航点。在上海作为第一基地之外，东航C919已启动将西安作为第二基地的评估工作，后续将适时调整第二基地过夜运力，尽可能增投长航距航线，把C919飞得更密、更远。",
-      "verified": true
-    },
-    {
-      "media": "经济日报",
-      "title": "统筹近中远期，积小胜为大胜",
-      "display_title": "统筹近中远期，积小胜为大胜",
-      "summary": "统筹近中远期，积小胜为大胜",
-      "time": "12-20 00:00",
-      "link": "http://paper.ce.cn/pc/content/202612/20/content_343726.html",
-      "copy_text": "统筹近中远期，积小胜为大胜\nhttp://paper.ce.cn/pc/content/202612/20/content_343726.html",
-      "excerpt": "统筹近中远期，积小胜为大胜\n——论学习贯彻中央经济工作会议精神\n本报评论员\n中央经济工作会议将“统筹近中远期问题”作为做好经济工作要把握好的几个重大问题之一，提出要一体贯通落实年度计划、五年规划和长期战略。明年，跑好“十五五”时期的关键一棒，必须兼顾近期、中期、远期发展，以系统思维和战略思维抓实事、谋发展，积小胜为大胜，推动事关中国式现代化全局的战略任务取得新突破。\n回顾我国发展历程，从新中国成立后提出建设“四个现代化”，到改革开放后提出“三步走”战略目标，再到新时代进一步明确全面建成社会主义现代化强国“两步走”的战略安排，正是在这些着眼长远、契合实际的目标指引下，我们党团结带领全国各族人民一步一步坚定前行，先后解决温饱问题、全面建成小康社会、迈上全面建设社会主义现代化国家新征程，取得了举世瞩目的辉煌成就。\n实现中国式现代化是一个阶梯式递进、不断发展进步的历史过程，需要谋在长远、做在当下，一个阶段一个阶段向前推进。统筹近中远期发展，体现了由量的积累到质的飞跃、从单点突破到系统跃升的演进逻辑，是做好经济工作的重要方法。以长期视角谋划当前工作，以当下行动衔接远期目标，既能保持战略连续性和稳定性，又能兼顾策略灵活性，既能为应对各种不确定性预留充分空间，又能最大限度调动各方面积极性，确保一张蓝图绘到底，充分挖掘释放潜力。\n当前，我国经济处在转型发展的关键时期，多重因素交织叠加，既有周期性波动，也有科技、人口、产业等结构性趋势变化，各类问题环环相扣、彼此牵动。对于经济运行中的内需不足、预期偏弱等挑战，若不及时化解和应对，会削弱增长后劲。完成产业结构调整、新旧动能转换等任务，既需要以短期政策营造稳定环境，又需要以中长期战略校准方向。区域协调发展、人口长期均衡可持续发展、绿色低碳转型等长期目标，看似对年度增速影响有限，实则深刻影响着经济的潜在增长水平与增长质量。越是面对矛盾交织的复杂局面，越要在实现多重目标中寻求动态平衡。\n统筹近中远期，关键在“一体贯通”抓落实，把当期调控、阶段攻坚、长远布局统一起来，推动各项目标、任务、举措相互支撑、相互促进。\n立足近期，稳定增长。保持合理的经济增速是发展的前提，要推动财政政策和货币政策协同增效，强化逆周期调节，平抑经济波动，以精准有效的宏观调控稳住经济大盘、稳定社会预期。强化就业优先政策，把促进高质量充分就业放在更加重要的位置。同时，注重提升发展质量和效益，摒弃寅吃卯粮的短视做法，为中长期结构转型筑牢根基、创造条件。\n瞄准中期，积蓄动能。经济转型发展既要政策给力，也要改革发力。要强化宏观政策与改革举措协同配合，以深层次的制度变革、机制创新破解难题，推动高水平科技自立自强、新质生产力整体跃升、全体人民共同富裕取得更为明显的实质性进展，使经济结构更为优化，牢牢掌握发展的主动权。\n胸怀远期，把准方向。远期目标非一朝一夕可以实现，尤需保持战略耐心，一以贯之推进落实。要顺应趋势，促进人口长期均衡可持续发展，持续完善区域协调发展体制机制，不断提高区域发展的均衡性协调性，循序渐进、久久为功，一步一个脚印把中国式现代化的宏伟蓝图变为美好现实。",
-      "verified": true
-    },
-    {
-      "media": "经济日报",
-      "title": "吃中餐 品文化 知中国",
-      "display_title": "吃中餐 品文化 知中国",
-      "summary": "吃中餐 品文化 知中国",
-      "time": "12-20 00:00",
-      "link": "http://paper.ce.cn/pc/content/202612/20/content_343743.html",
-      "copy_text": "吃中餐 品文化 知中国\nhttp://paper.ce.cn/pc/content/202612/20/content_343743.html",
-      "excerpt": "吃中餐 品文化 知中国\n本报记者 张 雪\n下一个打开入境游流量密码的会是Chinese Cuisine（中餐）吗？\n来中国、吃中餐，中华美食千千万，要是外国游客来华一星期，我们保证能让他们每天吃上新花样。中餐不仅美味，还是传递中华文化的重要载体。近日，“中餐——中国人关于食物烹饪及享用的知识和实践”被列入人类非物质文化遗产代表作名录，又为入境游提供了一个兼具日常温度与国际化视角的叙事入口。\n以美食视角理解中国\n外国游客对中国美食的兴趣不断刷新着北京6人游旅行网入境游业务总监孙陌含的认知。近几年，直接向她点菜的外国游客越来越多，“除了北京烤鸭、火锅，有的游客会提出要吃陕西的油泼面，有的会向我打听‘广东清远是不是有种很特别的鸡’，还有一位对我说了一串很陌生的英文，直到把图片找出来，我才反应过来是东北烤冷面”。\n孙陌含发现，外国游客越来越不满足于只坐在餐厅里品尝地道的中国味道，还特别想自己动手参与制作美食的过程。刚好公司在国内定制游业务板块推出过一套美食主题的体验产品，选取广东顺德、内蒙古呼伦贝尔、甘肃兰州和云南昆明作为东南西北四方美食的代表目的地，与当地名厨或是美食传承人合作，为游客烹制美食的同时，和他们一起聊当地的饮食文化。\n“国内游客都很喜欢这套产品，因为又可以吃到好味道，又能玩透在地文化。当我看到外国游客的需求后，决定把这套产品复制到入境游板块。”孙陌含说。\n于是，孙陌含带着天南海北的游客在呼伦贝尔一边啃着手把羊肉，一边听大厨讲当地少数民族的饮食文化；在兰州吃完一碗拉面，再一起动手把面团变成面条。“外国游客对这些环节特别感兴趣，以美食的视角理解中国文化和风土人情。”孙陌含说，借着美食这个由头，他们把外国游客带出“北上广”，深入更辽阔的中国大地。\n北京御仙都皇家菜博物馆几乎天天都会迎来外国游客打卡，每年接待入境游客数量约8万人。在这里，可以先换上古装妆造，再坐下品尝满汉全席。当舞台上全新升级的京味美食体验剧《中华福寿宴》亮相，把传统歌舞、古代宴饮礼仪与上菜流程结合在一起，外国游客立刻有了沉浸式的文化体验。“中餐申遗成功，让全世界看到了中餐的文化价值。”北京凯瑞御仙都餐饮集团董事长行秀娟说，这让她坚信“文化餐饮＋旅游”这条赛道值得精耕细作，“我们致力于弘扬中华传统饮食文化，不仅要让游客品尝美食，更希望以美食为入口带给外国游客新奇的文化体验。”\n体验中感受在地文化\n国家移民管理局近期发布的数据显示，今年三季度，外国人入境达1160.1万人次，同比上升15.6%；商务部数据显示，今年前7个月，境外人员在华消费2636亿元，同比增长27.8%。\n数据背后，外国游客的消费需求之变更值得关注。随着入境免签等政策红利的释放，很多游客已经不止一次来到中国，除了北京、上海、广州、西安这些传统热门目的地，他们开始渴望走进那些没那么知名的城市。\n社交媒体是外国游客获取信息的重要方式，网络“种草”让他们对中国感兴趣的点越来越具象。孙陌含说：“有的外国游客提出想去公园看北京大爷抖空竹，有的要专门坐一趟高铁，有的说想去西安城墙骑自行车，还有的点名去顺德看舞龙舞狮……”把这些五花八门的需求串联在一起，她感到，外国游客越来越在体验的过程中感受在地文化。\n吃、住、行、游、购、娱，旅游过程中每一个环节的需求都在发生变化，变化之中有一个共同的落脚点——文化。很多外国游客选择民宿，就是冲着独特的文化体验。大理喜洲严家民居旅游有限责任公司副总经理严圆圆说，自己家的民宿客栈由传统的白族民居改造而来，“我们把茶艺和白族歌舞、民俗结合起来展示，后来还引入扎染制作等体验环节，让游客沉浸式感受白族文化，这些尤其受到外国游客的喜爱”。\n再来看看在社交媒体走红的“中国购”。“现在我们带团，很少直接去商场，而是带外国游客去非遗代表性传承人的工坊。他们亲眼看到一块泥土如何变成紫砂壶，能深刻感受到这种活态传承的文化魅力。”全国特级导游、京骑文化联合创始人窦俊杰说，把购物点变成文化体验点，让外国游客亲手参与制作，中国好物变成了他们理解中国文化和中国百姓日常生活的“钥匙”。\n触摸有烟火气的生活\n中餐申遗成功后，哈尔滨“寻味冰城”美食地图上线了俄语版，中俄文一键切换，店铺介绍、菜品名字、地址详情全部以俄语呈现，方便俄罗斯游客轻松逛吃哈尔滨。其他城市也趁着热乎劲儿迅速行动，以非遗美食串联入境游线路，带给外国游客更多选择。\n美食是特别容易引发跨文化共鸣的媒介，把美食作为旅游过程中重要的体验环节，不能仅停留在为外国游客推荐几家地道的本地餐厅，而是要真正讲好中餐背后的故事，让他们通过一道菜了解中国文化，“‘怎么讲’是旅游、餐饮从业者需要提高认识、重新梳理的新课题。”孙陌含说。\n北京联合大学旅游学院教授孙梦阳认为，除了用语言阐释中华饮食文化，还要丰富外国游客的餐饮消费体验，培育全链条美食体验产品，打造主客共享的市井消费场景。“很多外国游客对中餐食材遴选、制作工艺、日常宴饮都有兴趣，希望透过美食触摸有烟火气的中国式生活。”她建议开发“菜市场探访+烹饪体验+家庭共餐”等全链条美食旅游线路，还可结合非遗街区、夜市改造，打造一批主客共享的美食消费场景。“也要聚焦美食消费‘最后一公里’的痛点，提升入境支付与退税的便利化水平，进一步优化消费环境。”\n社交媒体是外国游客了解中国的重要窗口。抓住中餐申遗成功的契机，将新奇有趣的中餐体验在外国游客心里“种草”尤为重要。\n孙梦阳建议，利用美食跨越语言壁垒的独特优势，常态化邀请海外头部美食博主来华深度探店，鼓励在华留学生、外籍主厨成为中餐“代言人”，用第一视角讲述真实的中国美食故事，放大网络传播的声量，以柔性、鲜活的方式传递中国的文化、展现中国人的生活，持续为入境游蓄水引流。",
-      "verified": true
-    },
-    {
-      "media": "经济日报",
-      "title": "红土生金",
-      "display_title": "红土生金",
-      "summary": "红土生金",
-      "time": "12-20 00:00",
-      "link": "http://paper.ce.cn/pc/content/202612/20/content_343755.html",
-      "copy_text": "红土生金\nhttp://paper.ce.cn/pc/content/202612/20/content_343755.html",
-      "excerpt": "红土生金\n刘 畅\n四川巴中有两种“红”。一种在山上。深秋的光雾山，680平方公里彩林从山巅铺到谷底，观赏期50多天，被亚太旅游协会评为“亚洲最大红叶观赏区”。一种在石上。通江县毛浴镇，一面石墙上留着1934年红四方面军党政工作会议定下的16字训词：智勇坚定、排难创新、团结奋斗、不胜不休。\n一种红，红在每个秋天；一种红，红了90多年。巴中人一直在做同一件事：把这两种红，变成红火的日子。\n这片红色的土壤正随产业发展而变。红土生金——路通了，思路也就宽了。旅游业不只“红”在红叶季，也“红”在四季。一批底蕴深厚的传统景区变出了新花样，与创新的文旅业态彼此成就。\n路通风来\n巴中人对路的执念，刻在石头上。\n米仓古道从陕西汉中翻米仓山南下，穿巴中而过，最窄处只容一人侧身通过。唐代巴州刺史严武走过这条路，留下“高枝闹叶鸟不度，半掩白云朝与暮”的诗句。1932年冬天，红四方面军从通江两河口入川，走的也是这条路。\n石板上磨出了脚印，青石被草鞋底蹭得锃亮。\n脚下的路满是崎岖，在巴山深处修路架桥，更是难上加难。\n巴中人有自己的精神底色：可以苦干，不能苦熬；承认苦，但不认命。\n1993年巴中地区建立之初，全区没有一条像样的出境公路。10多万民工肩挑背扛，历经600多个日夜，修通了第一条出境公路。2010年5月10日，巴中第一条高速公路通车，比四川第一条高速公路——成渝高速公路晚了约15年。\n修1公里路，有半公里要在山体里凿出来。\n米仓大道主线长85.385公里，投资约129.8亿元，桥隧比69.7%，每10公里就有近7公里在桥上或隧道里。2026年10月1日，米仓大道通车试运营。诺水河到光雾山，车程从4小时缩短到1小时。沿线7个景区串珠成链，惠及20多万名群众，带动就业超4000人。\n一条路在平原上意味着“更快”，在秦巴山区却常常意味着“从无到有”。它决定着山里的红叶有没有人来看，决定着民宿有没有客人，决定着山货有没有销路。\n90多年前，红军在毛浴镇的石墙上写下红色训词；90多年后，巴中人用同一种劲头，在山肚子里“掏”出一条新路。\n当年的路，通向胜利；今天的路，通向四方。\n“老区不能限制我们的思维，大山不能阻挡我们的视野。”这句话，巴中人常挂在嘴边。\n门开了，风进来了。\n四季有景\n外面的人进来了。巴中人很快发现一个新问题。\n客人是冲着红叶来的，看完就走。50天的热闹，撑不起1年的生意。\n“春赏杜鹃、夏纳清凉、秋品红叶、冬览雾凇”——把一季拉成四季，不能靠天气，要靠点子。\n四季的账，酒店店长算得最细。光雾山万达美华度假酒店店长陈燕说，5月杜鹃开满山，来的是拍花的客人；10月15日至11月7日红叶季，酒店入住率达90%，“一房难求”；12月雪场开板，来的又是滑雪的年轻人。\n把一季拉成四季是一招，把白天拉长到夜晚是另一招。\n恩阳古镇始建于南北朝，现存18条古街巷、589幢明清古建筑。起凤桥头每晚都有一场不收门票的开场戏。游客围在桥边看十几分钟，才知道这只是《恩阳船说》的第一幕——“天作之合”。买票的人接着去码头登船，沿恩阳河看其余7个篇章。这一台戏，把游客的停留时间拉长了2小时到3小时，带动夜间餐饮、住宿消费增长40%以上。\n古镇没有大拆大建。恩阳区坚持“最小干预”，对胡家大院、万寿宫等12处濒危建筑实施抢救性修缮，古建筑完好率从65%提升到92%。腾出来的空间，装进了“茶馆子、戏窝子、饭堂子”——川东北最大的露天坝坝茶馆、河派川剧戏楼、川陕渝特色小吃街。200多家商户里，非遗工坊、本土餐饮、传统茶馆占75%。\n“保护好老底子，让文物活起来、非遗潮起来。”恩阳区文旅融合发展中心主任李杰说，“游客以前是‘刹一脚’，现在是‘住一晚’。”\n光雾山脚下，民宿正在成片地生长。2026年3月，光雾山诺水河文旅融合发展示范区编制“159米仓民宿”规划：围绕米仓大道主轴，打造光雾山、关坝、神门贵民、诺水河、空山两河口5个民宿组团。截至2026年8月底，已新改建439户，旅游相关产值近8000万元，带动就业1300人。\n彭家驿民俗文化村的徐茂华，把背篓收了起来。此前近10年，她背着背篓上山卖零散物品，一天两三趟，累得双腿肿胀是常事。2025年下半年，她用多年积蓄把家里3间土坯房翻新成12间客房，旺季每间每晚卖300元，一年营业额约6万元。\n“今年，我家周边先后修起10多家民宿，着实让附近一些经营了10多年的老民宿紧张了一阵，客流被分走了一截。”她说这话时是笑着的——这不是被帮扶者的语气，是竞争者的底气。\n同一个村，72岁的蒋志春走的是另一条路。她把闲置10多年的房子改成6间客房，旺季每间每晚卖100元，自家种的菜“半卖半送”。“我年龄大了，不识字，怕外出务工身体吃不消，又想挣钱补贴家用，就拉着侄女一起经营，一年能挣5000多元。钱不多，但心里踏实。”\n一个6万元，一个5000元。活力不是一场均匀落下的雨，它先落在跑得快的人身上，再慢慢渗下去。\n一年每个月都有客人，这是“活力”最朴素的算法——不是守着一个旺季，而是让每天都有生意。\n城景相融\n客人住下了，巴中人发现还有游客没被抓住——他们不满足于看，要玩、要参与、要把美景晒到朋友圈里。\n恩阳大道旁，一座仿古建筑里，16K超高清球幕影院正上映《飞越蜀道·千年米仓》。观众系上安全带，座椅推出，脚下是米仓山的云海，头顶是千年的古道。这个叫科普大视界的地方，依托国家级视听技术实验室建成，2025年2月开园，至今接待游客超130万人次，综合营收突破5000万元。\n几公里外，国防大视界占地面积810亩，是红色文旅与国防教育的融合基地。50多套退役装备不是摆在广场上供人拍照的，而是被搬进课堂：讲哪场战役，就讲哪种装备。\n“我们为研学团队开发了160多门课程，把国防、历史、武器装备知识全部融进去。”国防大视界总教官钟祥说。2026年9月25日试营业以来，基地月均营收约100万元。\n红色资源最怕“只能看、不能碰”。巴中的办法，是让它动起来。\n通江县城的红四方面军总指挥部旧址纪念馆，把“静态瞻仰”改成“动态参与”。2026年6月，“星火传承”四川革命老区红色路跑首站从这里鸣枪；馆里推出公益情景讲解、红色知识问答、投壶体验。暑假接待研学团队近150个、4.2万人次，国庆期间日均接待游客超5000人次。\n通江县还打造了川陕苏区王坪旅游区、红四方面军总指挥部旧址纪念馆、空山战役纪念园等红色景区。在沙溪镇王坪村，靠着红色旅游增收的村民不在少数。\n王坪村红军街上有家“红色记忆”小店，陈列着复刻纪念碑元素的黄铜书签、拓片，也卖通江土特产。店主何良红说，研学团队是主要客流。村里还有近30家农家乐，成立红土地股份经济合作社，统一运营民宿、农家乐，盘活400余亩粮油基地，把本地农产品做成伴手礼。\n最有朝气的活力，往往不是规划出来的。\n巴城记忆文创产业园由老厂房改造而来。每晚7点半，灯光一亮，“巴城大舞台”开演。台下的人挤得水泄不通，台上表演的是普通人。开演以来，近1000名市民登过台，有人带着年迈的父母在全场齐唱的生日歌里过生日。2026年8月，“钟哥大舞台”入驻后把人气推向新高，线上直播火爆异常，线下客流越聚越多。段子用方言演绎，节目里有四川清音、川北灯戏。舞台一开，周边的火锅店、芋儿鸡店坐得满满当当。\n赛事，是另一条聚人气的路。今年端午节，2026中华龙舟大赛（四川巴中恩阳站）在恩阳河举行，恩阳区接待游客80.05万人次，综合营收6.1亿元。10月，米仓道国际公路自行车赛开赛，来自10个国家和地区的574名职业运动员、骑行爱好者穿行山水之间。\n从山上的红叶，到石上的训词；从一季的客，到四季的客……红土生金，生出的不只是账面上的数字，还有文旅产业的坚实步履。红土生金，铺就一条条新路，延伸到更远的地方。",
+      "media": "光明日报",
+      "title": "让昆仑研究从地望之辩走向文化之探",
+      "display_title": "让昆仑研究从地望之辩走向文化之探",
+      "summary": "让昆仑研究从地望之辩走向文化之探",
+      "time": "12-21 00:00",
+      "link": "https://epaper.gmw.cn/gmrb/html/content/202612/21/content_33419.html",
+      "copy_text": "让昆仑研究从地望之辩走向文化之探\nhttps://epaper.gmw.cn/gmrb/html/content/202612/21/content_33419.html",
+      "excerpt": "昆仑地望是困扰学界两千余年的学术难题。自汉武帝钦定于阗南山为昆仑以来，历代学者聚讼纷纭，始终未能达成共识。2025年青海“尕日塘秦刻石”的确认，为秦代昆仑地望的破解带来了转机。倘若沿着汉武帝于阗南山、尕日塘秦刻石铭文中的昆仑信息等向前追溯，将早期昆仑置于史前玉石之路的视域之下，亦可为早期昆仑地理与昆仑文化的研究提供新的线索。\n古代文献对于昆仑的描述既纷繁又多彩。涉及昆仑方位的记载，则诸多地理名词难以考证，地名与神话元素杂糅，距离描述夸张……这些因素导致，古今学界不论是主张大昆仑的区域说，还是考证小昆仑的具体坐标，观点多达数十种，均无法将昆仑明确对应到一个没有争议的地理实体。\n“尕日塘秦刻石”有着诸多学术意义，其中最重要的价值便是实证了当时昆仑的地理位置，即距刻石发现地点前行“一百五十里”的巴颜喀拉山及星宿海一带。这证明汉武帝之前，已有官方人员探索过昆仑区域，且对昆仑有明确的地理认知。至于这一认知为何未被汉武帝时期的官方所继承或采纳，或许存在认知断裂、记载缺失、汉羌联系趋弱以及政治考量等多种原因。\n史前玉石之路与地理昆仑\n昆仑一词在先秦文献中与玉料、玉器紧密相关，而史前玉石之路的玉料来源区域，则与先秦文献中昆仑地望所指向的区域存在重合。由秦代昆仑认知向前追溯，结合史前玉石之路的考古材料，或可将昆仑认知的演进链条延伸至史前时期。\n我国西北地区的玉料，绝大多数为透闪石，与我国北方的其他著名玉料，如蓝田玉、独山玉等存在较大差别。近年发现的临洮马衔山、肃北马鬃山、敦煌旱峡（三危山）及青海格尔木等玉矿遗址，又使我们对西北地区先秦玉料的现象有了更明确的认识。\n黄河中下游地区一些史前遗址出土的玉器，与本区域玉料存在差异，而与西北玉料相似；佐之以科学检测，较多遗址使用西北玉料的情况已被陆续确认。\n叶舒宪教授主张咸阳尹家村所出透闪石墨玉钺的原料产地当在新疆地区，并认为蓝田新街遗址出土的描述为“绿墨玉”“墨玉”的玉器，也不排除原料为甘肃武山县鸳鸯玉的可能。丘志力等对神木石峁、临汾下靳等遗址的玉器玉料进行了检测。对石峁遗址东门址出土玉器的检测显示，件数多的A、C类玉料较大可能来自今甘肃中部的马衔山及甘肃西部两地，B类玉器玉料最大可能来自青海格尔木。对下靳遗址的玉料检测证明，下靳玉料来自甘肃敦煌旱峡玉矿。闫亚林通过氢氧同位素检测认为，齐家文化的玉器材质可能含青海料、甘肃料甚至贝加尔湖料，但不存在新疆料。襄汾陶寺、芮城清凉寺两遗址的发掘报告陈述，通过同位素判定等，两遗址部分玉器可追溯至西北地区。王强、杨海燕认为，海岱地区泗水尹家城、日照两城镇等遗址出土的少数玉器，具有甘肃地区玉料的明确特征。此外，在龙山时代的客省庄文化、王湾三期文化中也均发现过透闪石玉器，只是目前尚未进行科学检测，暂不确定玉料来源。\n整体而言，龙山时代黄河中下游地区多个遗址出土玉器中，检测出的西北玉料整体以甘肃料为主，只有少量青海料，基本无新疆玉料。同时遗址位置越靠近西北，对甘青玉料的使用也相对更多一些。\n至于黄河上游地区，翟少东认为，马家窑遗址与齐家坪遗址的齐家文化玉器玉料来源应该是榆中与临洮交界处的马衔山玉矿；景璀经过检测，认为马衔山软玉应该是临洮、陇西、通渭等地博物馆中齐家文化代表性玉器的玉料来源；陈国科认为，武威海藏、张掖西城驿两遗址的出土玉料并非来自敦煌旱峡玉矿或马鬃山玉矿，若和马衔山玉矿无关，或意味着河西走廊地区还存在一批尚未发现的透闪石玉矿遗址；叶茂林认为齐家文化由于其独特的地理位置，因此成了连接和田玉与中原玉文化的纽带，和田玉是黄河上游地区史前先民较先认识和使用的玉料；王裕昌认为，陇中渭河、葫芦河流域的齐家文化玉器用材出自今武山等地，以甘肃鸳鸯镇所出鸳鸯玉为主，其他区域的齐家文化玉器玉料来源具有多样性，既有青海格尔木、武山鸳鸯镇、酒泉祁连山、榆中马衔山等本地产玉料，也有少数质地极佳的透闪石软玉，可能来自和田、且末或若羌。\n将黄河流域出土西北玉料玉器的相关遗址串连成线，连接玉料产地，可形成大致的史前玉石之路走向。这条线路的核心是以广河齐家坪、临洮马衔山、武都鸳鸯镇等为代表的齐家文化腹心地带。以此区域向东，可分成南北两线。北线经甘青宁交界区域至陕北神木石峁等遗址，再沿黄河南下至晋南临汾下靳及襄汾陶寺遗址一带；南线则经天水师赵村穿关中平原至晋南清凉寺等遗址。两线均可以晋南地区继续向东辐射，直至海岱地区泗水尹家城、日照两城镇遗址一带；由齐家文化腹心地带往西，亦可分为南北两线，北线经武威海藏、张掖西城驿等遗址所在的河西走廊地区，至敦煌（三危山）旱峡玉矿及肃北马鬃山玉矿一带；南线从马衔山一带往西，经民和喇家遗址至青海格尔木一带。南北两线似可继续向西追溯，经若羌、且末直至和田地区。考虑到玉料流转有直接获取与辗转流传等多种途径，黄河流域史前玉器中使用和田玉料的推测又缺少检测结果支持，海岱地区西北玉料玉器的数量亦有限，目前宜将史前玉石之路的线路暂定为甘青至晋南区域。其余推测路线，则有待进一步确认与完善。\n秦始皇卅七年三月（公元前210年），五大夫翳受命采药昆仑，至星宿海一带，这表明秦代认知中的昆仑，很有可能便是星宿海南侧的巴颜喀拉山。而西汉时期，汉武帝钦定昆仑为于阗南山。这表明，古人对昆仑的地理认知，恰如一些学者推测，随着时间和空间地域的不断扩大,不断地向西迁移。根据史前玉石之路可知，至迟在距今4000年左右的新石器时代末期，黄河中下游先民的地理认知已经西扩至今河西走廊西段的三危山及青海格尔木一带。\n史前甘青一带既与秦代昆仑方位相近，又与玉器紧密相关，或可将玉石之路西端的甘青地区，视为史前昆仑观念的地理原型。有学者将敦煌三危山与史前传说中的“窜三苗于三危”相联系，言史前时期已有三危之地理或概念，而三危与昆仑又直接相关。若此说可信，则地理认知、文献记载与玉料分布三位一体地同时指向了一个区域，将极大增强史前甘青地区为早期昆仑原型的说服力。\n史前玉石之路与昆仑文化\n史前玉石之路，并非全由玉料传播需求发端。这条通道上的玉料传播，目前可追溯至距今4000年左右。但早在良渚文化与大汶口文化晚期，东方的琮、璧、钺、牙璋等玉器，扁琮穿臂、随葬猪下颌骨等习俗，绿松石镶嵌、扉牙制作等技术……已经沿着类似路线由东向西渐次传播，贯通了这条交流通道。如此，这条交流路线的形成时间，要稍早于玉料的流转。玉料的流转，得益于跨区域文化交流的形成，并最终成了文化交流之后的重要内容。\n龙山时代，得益于频繁的文化互动，黄河流域玉文化迎来高峰，随之玉料需求大增。此时，东北与长江下游地区以红山文化、凌家滩文化、良渚文化等为代表的玉文化中心已然衰落，当地已经几乎不用玉器，更遑论玉矿的开采。而根据检测结果，黄河流域龙山时代的透闪石玉器，也确实很少用到岫岩玉，更基本不见梅岭玉。于是，西北甘青地区的玉矿，遂成为黄河流域玉器生产的主要原料来源。\n史前玉器生产多以就近取材为主，西北玉料却是一个例外——不同区域先民不惜远距离进行获取，除了资源需求的现实原因，其背后当亦有与西北玉料产地相关的不可替代的文化信仰。\n这一信仰的形成，有三点不可忽视的背景。\n其一，玉与不死、不腐的关联早在史前时期便已存在。兴隆洼文化中已有玉玦嵌入墓主眼窝的现象；大汶口文化晚期墓葬中将碎玉置于墓主双眼及耳部，功能与形式已与后世窍塞几无二致；良渚文化的“玉殓葬”以玉器覆盖全身，与汉代玉衣异曲同工。而从齐家文化武威皇娘娘台墓地发现的墓主被诸多玉璧覆盖的类似“玉殓葬”现象可见，这些观念随着东方玉器的西渐，已然融入了史前甘青地区。\n其二，黄河上游地区的自然景观与中下游截然不同，中下游地区的史前先民乍至黄河上游地区，雪山、湖泊、草甸等撞入眼帘，极易产生类似于“总观效应”的心理感受，进而引发敬畏感与认知重构。若是此时再接触到西北的神山崇拜等原始信仰，会非常容易相信并接受这些内容，且余生也会愿意常常去回顾这些感受。这种源于高海拔缺氧导致的生理恍惚、壮阔自然景观带来的视觉冲击以及宗教文化氛围的心理暗示，与玉器在史前信仰体系中需要营造的稀缺、神圣、难以获得等属性十分匹配。若将其嫁接到玉料之上，辅之以相应的故事演绎，便可使玉料产地成为令人神往之所，该地玉料所制玉器带来的宗教与权力象征等，也相应地多了一层神授的意味。\n其三，黄河中下游等地先民对西北玉料的现实需求及运输难度，迫使抉择者需赋予西北玉器以大众认同的故事演绎，或使其最终演变为广域认同的文化信仰。\n随着观念基础、心理体验与现实需求等互相融合，西北群山、玉矿、玉器神性与生死隐喻等要素重组形成的叙事体系，也自然会随着玉料资源的东走传遍整个黄河流域。这一叙事体系，与后世昆仑神话内容诸多相似，未尝不能称为史前时期的昆仑文化。换言之，史前时期黄河流域先民对西北玉料的依赖，不仅是物质层面的资源获取，更是一个赋予远方之物以神圣价值的文化建构过程。这一过程，或可视为后世昆仑神话体系中“玉出昆仑”等核心母题在史前时期的滥觞。\n综上，古人对昆仑的认知是一个动态的过程。汉武帝钦定于阗南山，秦代采药星宿海及巴颜喀拉山，均反映了其时官方力量所能抵达的西部地理极限。史前甘青地区既与秦代昆仑方位相近，又与玉石器及其不死内涵紧密相关，或可将玉石之路西端的甘青地区，视为史前昆仑观念的地理原型；于此融汇形成的产玉、稀缺、西方等文化内容，亦可视为昆仑文化的重要源头之一。\n需要说明的是，受制于自然环境变迁、族群战争、政治需求等复杂因素，对昆仑的动态认知当非简单的线性西移，其间或有反复、断裂与重构等多种可能。在史前与秦汉之间，商周时期先民对昆仑的地望认知究竟是沿袭史前传统，还是形成了自身的理解体系，尚待进一步研究。这一问题的最终解决，或将使昆仑研究从“地望之争”进一步走向“文化之探”。\n（作者：刘文强，系四川师范大学国际中文教育学院副研究馆员）",
       "verified": true
     },
     {
       "media": "光明日报",
-      "title": "赓续红色根脉 夯实建军之本",
-      "display_title": "赓续红色根脉 夯实建军之本",
-      "summary": "赓续红色根脉 夯实建军之本",
-      "time": "12-20 00:00",
-      "link": "https://epaper.gmw.cn/gmrb/html/content/202612/20/content_33389.html",
-      "copy_text": "赓续红色根脉 夯实建军之本\nhttps://epaper.gmw.cn/gmrb/html/content/202612/20/content_33389.html",
-      "excerpt": "【讲武堂】\n编者按\n日前，中央军委办公厅印发了《关于恢复和弘扬人民军队优良传统的意见》，为从根本上强固人民军队的根和魂提出了明确要求、作出了具体部署。人民军队优良传统是其性质宗旨本色的集中体现，也是我军的政治优势和克敌制胜的重要法宝。本刊特邀两位专家深入解读《意见》对于永葆我军政治本色、奋进强军新征程的重大意义，以及如何让红色基因融入练兵备战、推动新风正气持续充盈的实践路径。\n中央军委办公厅近日印发《关于恢复和弘扬人民军队优良传统的意见》，对恢复和弘扬人民军队优良传统作出具体部署。人民军队优良传统，是党领导军队在长期革命、建设、改革实践中淬炼形成的，集中彰显听党指挥的政治本色、能打胜仗的战斗品格、作风优良的鲜明底色，包含服务人民、官兵一致、纪律严明、艰苦奋斗、军民团结等内容，是人民军队不断从胜利走向胜利的重要法宝。深刻认识恢复和弘扬人民军队优良传统的重大意义，有助于赓续红色血脉，夯实建军治军的政治根基，全面落实新时代政治建军方略，凝聚起强军兴军的磅礴力量。\n党对军队的绝对领导是人民军队的建军之本、强军之魂。三湾改编把支部建在连上，从组织上扎下党指挥枪的根；古田会议确立思想建党、政治建军原则，从思想上铸牢对党忠诚的魂。革命年代官兵在生死考验中听令而行，建设和改革开放时期一代代官兵扎根边疆、献身国防，靠的都是听党指挥，对党忠诚。新时代恢复和弘扬优良传统，本质上就是守护红色根脉，引导全军深刻把握党对军队绝对领导的历史逻辑和实践逻辑，全面贯彻军委主席负责制，做到绝对忠诚、绝对纯洁、绝对可靠。\n优良传统不是陈列室里的展品，而是实实在在的战斗力。人民军队从小到大、由弱到强，装备长期处于劣势，却能在艰苦环境中打胜仗，靠的就是在战争中淬炼形成的优良传统。政治工作是我军的生命线，这条生命线的作用，归根到底要在战场上检验。新中国成立后，“硬骨头六连”“南京路上好八连”等英模集体屡立新功，原因就在于他们把传统化为作风，又把作风转化为战斗力。进入新时代，战争形态加速向信息化、智能化演变。技术越先进，越需要过硬的政治素质来把握；体系越复杂，越需要坚强的组织来凝聚；对抗越激烈，越需要不怕牺牲的精神来支撑。只有把优良传统融入练兵备战全过程，把听党指挥、敢打必胜的精神转化为过硬本领，才能真正做到召之即来、来之能战、战之必胜。\n党的十八大以来，全军坚持全面从严治军，正风肃纪反腐力度空前，部队风气发生根本性好转。人民军队优良传统积淀着百年治军的作风精髓，是淬炼部队作风、涵养军营正气的重要基石，是新时代纵深推进全面从严治军、纯净部队政治生态的核心依托。重温“三大纪律八项注意”的纪律初心，利于从源头破除特权思想；传承“官兵同吃一锅饭”的深厚情谊，根除官僚习气滋生土壤；赓续“一不怕苦，二不怕死”的战斗精神，整治练兵备战虚浮风气；恪守“不拿群众一针一线”的清廉本色，筑牢拒腐防变思想防线。优良传统是正本清源的思想武器，更是扶正祛邪的行动标尺。当优良传统真正融入军营日常，清风正气便有了扎根的土壤，化为官兵日用而不觉的习惯，成为军队风气建设稳定可靠的重要保证。\n延安时期，三五九旅开进南泥湾垦荒屯田，培育了自力更生、艰苦奋斗的南泥湾精神；抗美援朝战场上，“冰雕连”至死保持着的战斗姿态，诠释了纪律重于生命的钢铁意志；上海解放时，入城部队露宿街头、秋毫无犯，用行动赢得了民心……这一系列优良传统是人民军队克敌制胜的传家宝，也是激励一代代官兵勇往直前的深厚精神滋养。新时代以来，国防和军队改革向纵深推进，体制重塑、力量重构，兵员结构代际更替，新质作战力量快速发展，新体制、新装备、新任务不断带来新课题。越是使命繁重、考验增多，越需要从优良传统中汲取智慧和力量，这份历经革命、建设、改革实践淬炼的精神财富，为铸牢军魂、练兵备战、纯正风气筑牢根基；越是形势复杂、任务艰巨，越要依托优良传统统一全军思想意志、汇聚勠力同心的行动共识，激励全体官兵传承先辈风骨、扛起使命担当，为新时代强军兴军凝心聚力。\n优良传统是历史的，也是现实的；是精神的，也是实践的。恢复传统不是简单复刻过去，而是继承其精神内核、价值取向和政治本色，并结合新的使命任务、组织形态和官兵特点加以发展；弘扬优良传统也不是守旧僵化，而是在坚持根本原则和政治本色前提下推动强军兴军与时俱进。2027年，人民军队将迎来建军一百周年。站在新的历史起点上，恢复和弘扬人民军队优良传统，既是对历史的庄严回应，也是对未来的郑重承诺。根扎得更深、魂铸得更牢，人民军队就能在强国强军新征程上行稳致远，为如期实现建军一百年奋斗目标、全面建成世界一流军队提供坚实支撑。\n（作者：曹颖 单位：国防大学政治学院）",
+      "title": "公告（14-15版中缝）",
+      "display_title": "公告（14-15版中缝）",
+      "summary": "公告（14-15版中缝）",
+      "time": "12-21 00:00",
+      "link": "https://epaper.gmw.cn/gmrb/html/content/202612/21/content_33425.html",
+      "copy_text": "公告（14-15版中缝）\nhttps://epaper.gmw.cn/gmrb/html/content/202612/21/content_33425.html",
+      "excerpt": "公告专栏\n2026年12月21日\n公告\n诺德技术(天津)有限公司:\n本委受理杜云菲诉你单位劳动争议一案已审理终结，现依法向你单位公告送达津河北劳人仲裁字[2026]第401号仲裁裁决书，自公告之日起30日内，到本委领取裁决书，逾期则视为送达。你单位有证据证明津河北劳人仲裁字[2026]第401号仲裁裁决书存在《劳动争议调解仲裁法》第四十九条所列情形之一的，可以自收到仲裁裁决书之日起三十日内向天津市第二中级人民法院申请撤销裁决;逾期不申请撤销，本裁决即发生法律效力。\n天津市河北区劳动人事争议仲裁委员会\n河北省磁县人民法院公告\n邯郸市玺昊贸易有限公司：\n本院受理原告杜甫与被告邯郸市诚明建筑安装有限责任公司、磁县公安局、邯郸市玺昊贸易有限公司建设工程施工合同纠纷一案，现依法向你公告送达起诉书副本、应诉通知书、举证通知书、开庭传票、廉政监督卡及民事诉讼风险提示书。自本公告之日起，经过30日即视为送达。提出答辩状和举证期限均为公告期满后15日，并定于2027年2月15日上午9时在磁县人民法院第十二审判庭开庭审理，逾期将依法缺席裁判。\n陕西省子洲县人民法院公告\n（2026）陕0831民初1281号\n苏雷：\n本院受理的（2026）陕0831民初1281号原告陕西子洲农村商业银行股份有限公司诉你金融借款合同纠纷一案，已审理终结。本院因无法通过其他方式向你送达相关法律文书，现依法向你公告送达（2026）陕0831民初1281号民事判决书。自公告发出之日起30日内到本院领取民事判决书，如不服本判决，可在公告期满之日起15日内向本院递交上诉状及副本，上诉于陕西省榆林市中级人民法院，逾期本判决即发生法律效力。特此公告。\n陕西省子洲县人民法院公告\n（2026）陕0831民初1283号\n苏雷：\n本院受理的（2026）陕0831民初1283号原告陕西子洲农村商业银行股份有限公司诉你金融借款合同纠纷一案，已审理终结。本院因无法通过其他方式向你送达相关法律文书，现依法向你公告送达（2026）陕0831民初1283号民事判决书。自公告发出之日起30日内到本院领取民事判决书，如不服本判决，可在公告期满之日起15日内向本院递交上诉状及副本，上诉于陕西省榆林市中级人民法院，逾期本判决即发生法律效力。特此公告。\n江苏省阜宁县人民法院公告\n(2026)苏0923民初2642号\n高莉莉、张辉:\n本院受理原告江苏明伟建设集团有限公司与被告陈雪荣、阜宁佐佑贸易有限公司，第三人高莉莉、张辉房屋买卖合同纠纷一案，已审理终结。现依法向你们公告送达(2026)苏0923民初2642号民事判决书。判决要点为:驳回原告江苏明伟建设集团有限公司的诉讼请求。自公告之日起，经过30日内来本院领取民事判决书，逾期则视为送达。如不服本判决，可在公告期满后15日内，向本院递交上诉状及副本，上诉于江苏省盐城市中级人民法院。逾期本判决即发生法律效力。\n浙江省宁波市奉化区人民法院公告\n（2026）浙0213破51号\n本院于2026年11月30日裁定受理宁波奉化跃盛置业有限公司破产清算一案，同日指定宁波奉化跃盛置业有限公司清算工作组担任管理人。宁波奉化跃盛置业有限公司的债权人应于2027年3月17日前向宁波奉化跃盛置业有限公司管理人申报债权。债权人可使用手机微信扫描文末二维码或登录破易云破产办案工作平台https://www.poyiyun.com/进行线上债权申报，案件识别码111398。债权人使用线下邮寄申报的，邮寄地址为：宁波市高新区扬帆路999弄研发园B区1幢8楼，联系方式：张律师，15088400950。线上申报或线下邮寄申报选择其一即可。申报债权应书面说明债权形成过程、债权数额、债权性质、是否存在担保等,并提供相关证据材料(具体以债权申报表为准)。未在上述期限内申报债权的，可以在破产财产最后分配前补充申报，此前已进行的分配不再补充分配，同时补充债权申报人需额外承担为审查和确认补充申报债权所产生的费用。未依法申报债权的，不得依照《中华人民共和国企业破产法》规定的程序行使权利。宁波奉化跃盛置业有限公司的债务人或者财产持有人应当向宁波奉化跃盛置业有限公司管理人清偿债务或交付财产。第一次债权人会议将于2027年3月31日15时30分召开，会议方式为“网络会议形式”，通过“破易云破产办案工作平台”债权会议直播方式进行。依法申报债权的债权人为债权人会议的成员，有权参加债权人会议。参加会议的债权人系法人或其他组织的，应提交营业执照副本、法定代表人或负责人身份证明；债权人系自然人的，应提交个人身份证明。债权人如委托代理人出席会议，应提交特别授权委托书、委托代理人的身份证件，委托代理人是律师的还应提交律师事务所的指派函原件及律师执业证复印件。特此公告。\n二○二六年十二月十八日\n浙江省宁波市奉化区人民法院公告\n（2026）浙0213破50号\n本院于2026年11月30日裁定受理宁波奉化盛建置业有限公司破产清算一案，同日指定宁波奉化盛建置业有限公司清算工作组担任管理人。宁波奉化盛建置业有限公司的债权人应于2027年3月17日前向宁波奉化盛建置业有限公司管理人申报债权。债权人可使用手机微信扫描文末二维码或登录破易云破产办案工作平台https://www.poyiyun.com/进行线上债权申报，案件识别码114758。债权人使用线下邮寄申报的，邮寄地址为：宁波市高新区扬帆路999弄研发园B区1幢8楼，联系方式：晏律师，15336689765。线上申报或线下邮寄申报选择其一即可。申报债权应书面说明债权形成过程、债权数额、债权性质、是否存在担保等,并提供相关证据材料(具体以债权申报表为准)。未在上述期限内申报债权的，可以在破产财产最后分配前补充申报，此前已进行的分配不再补充分配，同时补充债权申报人需额外承担为审查和确认补充申报债权所产生的费用。未依法申报债权的，不得依照《中华人民共和国企业破产法》规定的程序行使权利。宁波奉化盛建置业有限公司的债务人或者财产持有人应当向宁波奉化盛建置业有限公司管理人清偿债务或交付财产。第一次债权人会议将于2027年3月31日14时00分召开，会议方式为“网络会议形式”，通过“破易云破产办案工作平台”债权会议直播方式进行。依法申报债权的债权人为债权人会议的成员，有权参加债权人会议。参加会议的债权人系法人或其他组织的，应提交营业执照副本、法定代表人或负责人身份证明；债权人系自然人的，应提交个人身份证明。债权人如委托代理人出席会议，应提交特别授权委托书、委托代理人的身份证件，委托代理人是律师的还应提交律师事务所的指派函原件及律师执业证复印件。特此公告。\n二○二六年十二月十八日\n浙江省宁波市奉化区人民法院公告\n（2026）浙0213破49号\n本院于2026年11月30日裁定受理宁波恒跃房地产开发有限公司破产清算一案，同日指定宁波恒跃房地产开发有限公司清算工作组担任管理人。宁波恒跃房地产开发有限公司的债权人应于2027年3月17日前，向宁波恒跃房地产开发有限公司管理人申报债权。债权人可使用手机微信扫描文末二维码或登录破易云破产办案工作平台https://www.poyiyun.com/进行线上债权申报，案件识别码115526。债权人使用线下邮寄申报的，邮寄地址为：宁波市高新区扬帆路999弄研发园B区1幢8楼，联系方式：夏律师，15669152286。线上申报或线下邮寄申报选择其一即可。申报债权应书面说明债权形成过程、债权数额、债权性质、是否存在担保等,并提供相关证据材料(具体以债权申报表为准)。未在上述期限内申报债权的，可以在破产财产最后分配前补充申报，此前已进行的分配不再补充分配，同时补充债权申报人需额外承担为审查和确认补充申报债权所产生的费用。未依法申报债权的，不得依照《中华人民共和国企业破产法》规定的程序行使权利。宁波恒跃房地产开发有限公司的债务人或者财产持有人应当向宁波恒跃房地产开发有限公司管理人清偿债务或交付财产。第一次债权人会议将于2027年3月31日10时00分召开，会议方式为“网络会议形式”，通过“破易云破产办案工作平台”债权会议直播方式进行。依法申报债权的债权人为债权人会议的成员，有权参加债权人会议。参加会议的债权人系法人或其他组织的，应提交营业执照副本、法定代表人或负责人身份证明；债权人系自然人的，应提交个人身份证明。债权人如委托代理人出席会议，应提交特别授权委托书、委托代理人的身份证件，委托代理人是律师的还应提交律师事务所的指派函原件及律师执业证复印件。特此公告。\n二○二六年十二月十八日\n本版广告为信息资讯，不作为签订合同及承担法律责任的依据。联系电话：010-67078410",
       "verified": true
     },
     {
-      "media": "光明日报",
-      "title": "写意山河 时代心声",
-      "display_title": "写意山河 时代心声",
-      "summary": "写意山河 时代心声",
-      "time": "12-20 00:00",
-      "link": "https://epaper.gmw.cn/gmrb/html/content/202612/20/content_33414.html",
-      "copy_text": "写意山河 时代心声\nhttps://epaper.gmw.cn/gmrb/html/content/202612/20/content_33414.html",
-      "excerpt": "【艺火传薪】\n罗工柳（1916—2004），是我国现代油画家、版画家、美术教育家，创作了当代大众耳熟能详的《地道战》等革命历史画。罗工柳曾把一生所做的艺术探索，概括为救亡与艺术、东方与西方、诗书画之间的关系，他的油画风景同时吸收中国山水画和欧洲风景画的特点，兼具时代气象与东方精神。2026年是罗工柳诞辰110周年，从他的写意风景出发，可以清晰地看到一条创新求变的艺术创作道路。\n留苏写生与求变创异\n1955至1958年，罗工柳赴苏联列宁格勒列宾绘画雕塑建筑学院学习油画。其间，他画了大大小小的风景习作。一是因为研究列维坦的风景创作，是其进修方案和计划中的一项；二是在苏联油画教学中，写生是极为重要的一环。罗工柳在各地旅行写生期间，得以充分观察变幻不一的自然景物，磨炼油画语言。\n可以看到，这些作品并不追求对物象的精细描摹，更多是注重整体的色调关系及用色彩塑形的内在丰富性。作品《清风》只用简约数笔，铺陈出草地白云、海水树木之间的色彩关系。《荞麦地》画面没有过多复杂色彩，却在轻松的涂抹中，形成近景白桦、中景树林与远景天空的丰富层次，冷暖和虚实关系巧妙处理，烘托出宁静而悠远的诗境。\n从这些作品可以看出，罗工柳在留苏期间艺术观念已发生较大变化：其一，他认为国内流行的苏式油画存在过于繁、满、实、抠、腻等倾向，希望追求画面虚实相生的表现效果，以营造松弛的视觉感受；其二，明确了并非所有自然景致均能入画，唯有能够推动画家从视觉感知升华为情感共鸣的自然景物，方可成为绘画创作的对象。归国后，这种“求变”“创异”更是成为其自觉且鲜明的艺术主张。\n所谓“变”，核心是融入写意笔触，走写实与写意结合之路。他将创作中的变法概括为以繁变简、以实变虚、浓淡互变、动静互变、以故为新、以俗为雅，以及题材由人物逐渐转向草木山川。这在风景画中表现得尤为集中：不再以复现景物为旨归，而是简化画面结构、概括形象塑造、强化虚实主从关系；作画也不限于对景摹写，而是在写生和写意的反复磨炼中，追求笔中有神，色中有气。特别就色彩而言，罗工柳在掌握欧洲油画条件色带来的冷暖、光影和空气感外，又大胆汲取中国传统艺术尤其壁画、青绿山水的色彩，形成个性鲜明的石青石绿色调。他将颜料挤在大理石板上，以毛边纸吸去一些油分，再将白蜡熔入加温的松节油后调入颜料，使色层可以厚堆，令画面呈现沉着的壁画感。这种不重复他人、追求新意的理念与做法，也为其写意风景的独特面貌奠定了基础。\n山河气象与时代感怀\n在罗工柳看来，画可分为形、神、意三境，其中形似为最下一境，以形写神和以神取形为第二境，而最高一境即写意艺术，需要更高的意象创造和意境创造。1959年的《山村》，正是其追求最高一境的具体实践。他不局限于西方风景写生以焦点透视和取景框组织景物的做法，融入中国山水画高远、平远的透视特点，将仰视的大山与平视的水田组织在同一画面中。与之相应，作者也不局限于特定光线下以条件色、明暗和色彩层次塑造可感空间，而是融入传统“墨分五色”观念，以浓淡、冷暖和虚实，统一水田的恬静、山林的幽深与云烟的苍茫，使画面既有油画的色彩感，又有笔韵墨趣。\n《漓江雨》的创作过程，体现了“造境”的微妙之处。罗工柳曾谈到，到海南写生时，强烈的阳光把景物照得十分清楚，他一时反而画不出风景；到了桂林，山色空蒙，虚实相生，画意便随之而来。这种感受并非意味着清晰之景不能入画，而是有了虚实、远近和藏露，自然景色才可能转化为可以游心、可以回味的意境，这也正是此阶段他创作的诸多风景画作最耐人寻味之处。\n与写生风景并行变化的是，罗工柳此时的革命历史画也逐渐开始淡化叙事、强化抒情性，甚至完全以风景形态来表现。1960年所作巨幅风景画《井冈山》即是典型代表。在其看来，过于写实、具体、叙事的风景创作“可以让人思，却难以抒发胸怀”，不足以表达在井冈山体验到的崇高感、博大胸襟和磅礴气势，他转而融入了中国山水画的写意观念及构图造境手法，画面压缩了纵深空间，凸显主峰的雄伟，令人联想到北宋范宽《溪山行旅图》之势象。崇山峻岭所构成的精神空间，使历史不再只是被叙述的往事，而成为观众可以凝望和感怀的对象。\n作于1962年的《大河西岸》和《乌江》，将这种由景入意、以意取形的探索推进到大写意。两幅作品都是罗工柳在西南考察革命历史遗迹、游历山川之后，凭印象创作而成。区别于拘泥沿途所见，作者着力捕捉大结构、大气势。《大河西岸》中，土黄色的大塬断壁与滚滚激流迎面而来；《乌江》则以暗绿和土黄形成对照，近岸、渡船的点缀，使险峻山水多了一层人与自然的相依共生之意。画幅虽不大，却笔触简率奔放，充满激情。\n诗意境界与东方精神\n罗工柳始终追求将油画风景引到诗意的境界里，追求“画中有诗”。他晚年谈到诗书画结合时，认为其核心要点是让诗的意境、书的笔力、画的语言真正相融。在具体实现上，要简练，以少胜多，避免烦琐；要情景交融，以景写情，以情托景；要虚实相生，让空无之处产生气韵。如此，既能形成悠远恬静的境界，也能形成激荡豪放的氛围。\n罗工柳始终没有把写意理解为油画对中国传统绘画的机械套用，也不认为中西之别就是写实与写意的简单对立。他明确说：“油画不必摹仿水墨写意笔法，而应发挥和创造油画自己的写意笔法。”在材料上，他坚持油画的语言和韵致存在于本身的媒材中；在用笔上，主张“变描为画，进而变画为写”，反对蹭、描、磨、抠。于此，罗工柳从莫奈绘画里体悟到油画自身的“写意”形态，在伦勃朗高度写实的作品中有感“意在象外”。这些都表明，真正的融合不是以一种传统取消另一种传统，而是在吸收转化后，发现可以相互启发的精神资源。\n晚年创作的《郁郁葱葱》，表明罗工柳的写意风景探索又前进了一步。作品以黑色勾写枝干，以单纯的青绿表现树叶，形象外展，仿佛要溢出画框。狂草般的笔意，青绿山水和古代壁画的色彩，与现代构成的视觉张力相互激发。满，却不板滞；放，却不失法度。从早年的简、松、虚，到晚年的大笔挥洒，变化的是形态要素，不变的是以真感受求真气韵的追求。\n在中国油画发展历史上，罗工柳是较早提出“写实与写意结合”并付诸实践的画家，推动了油画语言“时代性”与“民族化”的双重转化。一方面，他不再只以叙事性情节承载主题，而是将其融于山河的空间气势、色调意境当中，使风景与形式本身成为时代的精神表达；另一方面，他将传统艺术的造境观念、书法笔意和气韵追求，转化为油画的空间组织、色彩运用与材料方式，开辟出一条以风景承载历史、融东方诗意与现代形式于一体的艺术变革路径。\n（作者：李惠子，系西安美术学院艺术人文学院副院长、副教授）",
+      "media": "中国新闻报",
+      "title": "意大利博主瑞丽：想带着网友的好奇再访西藏",
+      "display_title": "意大利博主瑞丽：想带着网友的好奇再访西藏",
+      "summary": "意大利博主瑞丽：想带着网友的好奇再访西藏",
+      "time": "12-21 00:00",
+      "link": "http://epaperres.chinanews.com/epms/article/html/2026/12/21/1584506158205505536.html",
+      "copy_text": "意大利博主瑞丽：想带着网友的好奇再访西藏\nhttp://epaperres.chinanews.com/epms/article/html/2026/12/21/1584506158205505536.html",
+      "excerpt": "“很多网友留言说，西藏在他们心中就是一个遥远的概念。看完我的视频才发觉，西藏的生活气息如此浓厚，很想自己去看看。”意大利网红博主瑞丽近日表示。\n10年前，瑞丽来到中国，在西安就读于西北工业大学。毕业后，因喜欢便久居中国，一直从事自媒体工作。2021年，她受邀第一次来到西藏，去了甜茶馆、小学、藏餐馆、公园等，不少地方让她记忆犹新。她的此行系列视频在海外社交平台播放后，不少网友改变了对西藏的传统印象。\n在拉萨八廓古城最火的“网红”甜茶馆光明岗琼，瑞丽切身感受到藏族民众的早餐生活，悠闲惬意。当地人热情健谈，她通过他们了解到了西藏很多文化，“在那吃了藏面，喝了咸咸的酥油茶，这里的早餐跟我去过的中国很多城市完全不一样。”\n让瑞丽印象深刻的还有西藏教育。她被邀请去到拉萨一所小学，体验小学生的一天。“孩子们既讲普通话，又说藏语。体育课也非常有意思，跳的藏族锅庄。那里有来自全国很多地方、不同民族的孩子们。”\n她跟着学生一起体验食堂，“有米饭、蔬菜和肉，非常有营养，吃着很香。”\n此行，瑞丽收获了学生们给她取的藏族名字“卓玛”。她拍摄的视频作品《体验拉萨小学生的一天》，后来获得第二届中国西藏网络影像节视频类铜奖。\n那次行程，瑞丽吃藏餐、穿藏装。相关视频在海外社交平台播放后，好多外国网友纷纷留言，表示想去体验。看到评论，瑞丽很高兴，“一部分人开始主动去了解、认识西藏了。”\n当时，不足一周的行程尽管密集，瑞丽仍有很多地方未能去成。布达拉宫、珠峰、林芝都列在了她下一次的进藏计划。\n“下次希望在西藏待得更久一些。这里很大，想品尝不同的美食，体验不同的文化和风景。”她说，也想带着海外网友的好奇，替大家去探访一番。同时，自己一直关注西藏网络影像节，也希望继续用镜头记录真实西藏。\n本报记者 赵朗",
       "verified": true
     },
     {
-      "media": "光明日报",
-      "title": "群星璀璨 归融一体",
-      "display_title": "群星璀璨 归融一体",
-      "summary": "群星璀璨 归融一体",
-      "time": "12-20 00:00",
-      "link": "https://epaper.gmw.cn/gmrb/html/content/202612/20/content_33403.html",
-      "copy_text": "群星璀璨 归融一体\nhttps://epaper.gmw.cn/gmrb/html/content/202612/20/content_33403.html",
-      "excerpt": "【考古中国】\n云南地处中国西南边陲，自古以来便是民族迁徙与文化交汇的走廊和“十字路口”。横断山脉的纵谷地形与众多水系，塑造了云南既封闭又开放的地理特征，使得这一区域既能保存独特的文化传统，又成为连接中原与东南亚、中国西南与西北的重要走廊。\n先秦两汉时期，多个族群共同生活在云南。在此期间，云南从史前过渡到历史时期，之前的“徼外蛮夷”之地，终被纳入中央王朝管辖。原先在这片土地上分布的滇、昆明、哀牢、句町、漏卧等众多“西南夷”，共同创造了璀璨的青铜文化。在归属中央王朝后，当地土著的青铜文化逐步为铁器文明所取代。最迟在东汉时期，中国的青铜时代在云南宣告结束。由于文献记载的简略与缺失，考古发现成为重构云南上古史的关键材料。其中，作为“地下档案”的墓葬尤为珍贵。它们保存了古代社会的文化信息、制度结构与生活面貌，是透视这一时期云南社会结构、文化面貌及与中原关系的重要窗口。\n一、 先秦时期：群星璀璨 各美其美\n先秦时期，云南地区的墓葬面貌，因不同的地域与多个族群，呈现出“星汉灿烂”、各放异彩的局面。从墓葬形制来看，各地差异显著。根据考古遗存的文化差异及地理区分，大致可将墓葬分为以下七大类。\n滇池及滇中地区 包括昆明市、玉溪市、楚雄州东部及红河州北部地区。这一地区即学界所认为的“滇文化”的主要分布区，发现了石寨山、李家山、羊甫头、天子庙等规模大、级别高的墓地。石寨山墓地出土了大量铜、铁、金、银、陶、玉石、玛瑙等质地的文物，其中以鼓、贮贝器、扣饰等不同于中原地区的青铜器最具特色。值得一提的是6号墓中出土的黄金“滇王之印”，可以和汉司马迁的《史记》相印证。李家山墓地出土的铜牛虎案、牧畜场面贮贝器、骑士场面贮贝器等最具特点，其中铜牛虎案被誉为“滇青铜文化的代表”。楚雄万家坝东周古墓群出土了大量的青铜器，包括5面铜鼓和6件一套的羊角钮编钟。其中23号墓出土的早期铜鼓，是迄今发现的世界上最早的铜鼓，被命名为万家坝型铜鼓。\n滇东地区 主要指曲靖地区。这里的墓地为土墩型墓地，包括曲靖八塔台和横大路墓地、潇湘平坡墓地、陆良薛官堡、师宗大园子等。八塔台墓地由八个彼此相连而又相对独立的椭圆形土堆组成，封土平面形状均为椭圆形，剖面形状多为弧形。在封土墓头端（东端）位置，多数有墓上“标志”的痕迹。封土墓流行于早、中期，晚期墓葬均为竖穴土坑墓。大园子墓地外形呈近椭圆形的土堆状，出土文物以剑、戈、矛、锛、锄等青铜器为主，另有玉石器、木器及少量陶器，并首次确认了桦树皮焦油装饰工艺。\n滇东北地区 主要指昭通地区。发掘过的墓地有营盘古墓群、水富张滩土坑墓地等。该地区与四川和贵州接壤，从发掘和调查的情况来看，这里青铜时代的文化面貌同巴蜀文化、贵州青铜文化接近。张滩墓地填土层中的陶罐与卵石组合，以及随葬动物骨骼现象，反映出独特葬俗；其出土器物形制与四川巴蜀文化遗存高度相似，为研究巴蜀文化与滇文化的关系提供了实物依据，尤其是出土的36枚巴蜀图语印章，为解读研究巴蜀图语提供了实物。\n滇西、滇西北及洱海地区 包括大理、丽江、迪庆及楚雄西部，以及西北部的大姚、姚安等地。这片区域的墓葬形制可分为竖穴土坑墓和石棺墓两种。前者主要分布在滇西洱海地区，后者则遍布整个区域，在三江流域的河谷台地、缓坡上尤为集中。祥云大波那遗址是滇西地区战国至西汉时期规模最大、规格最高的墓地。此处的墓葬底部多经铺垫，边壁涂抹多层膏泥，二层台经过夯筑，土质坚硬。1964年出土的铜棺，是云南迄今发现的最大青铜铸件，造型独特、制作精美。德钦纳古石棺墓则是滇西北的典型石棺墓葬。石棺墓平面为长方形，建造时先挖一长方形竖穴土坑，再紧贴坑壁用石块垒石棺，下面的石块大，上面的石块小，顶部基本上与坑口齐平，最后用几块大的薄石板盖顶。\n滇西南地区 包括怒江州、保山市及德宏州。这一地区科学发掘的有昌宁大甸山墓地和坟岭岗墓地两处。昌宁大甸山墓地出土器物以青铜器为大宗，按器物功能可分为生活用具、生产工具、兵器、礼器和装饰品等。铜弯刀（含人面纹弯刀）、铜扣饰、铜盒、铜牛角、铜象牙、铜指护、铜带铃圆环等，极具地方特点。其中，罕见的人面纹铜弯刀、靴形铜钺等，展示了“哀牢”族群的制作工艺与精神信仰。\n滇东南地区 主要指文山州。这一地区与广西接壤，受汉文化的影响较早也较大。广南牧宜墓地发掘出土了丰富的随葬品，以铜器、鎏金铜器、漆木器为主。器物既有中原地区常见的器形，也有独具地方特色的器形与纹饰。其中M4腰坑内随葬的金腰扣，到目前为止在云南仅发现两件。金腰扣上的龙虎图案，含蓄地反映了皇权与王权的关系。该墓地为探索句町王的活动范围及句町国政治中心所在地，提供了线索。\n滇南地区 包括玉溪东南部、红河州大部分、西双版纳州及普洱南部地区。这里当是另外一种不同于“滇文化”和滇西地区的考古学文化，有人将其命名为红河青铜文化。个旧石榴坝墓地出土的随葬器物有青铜器、陶器和玉石器。青铜器有宽援双翼无胡戈、锛、凿、刻刀形器、斧形器、器柄等。其中，戈的数量最多，而没有常见的矛、剑之类兵器和镯、铃等小件装饰品。\n二、 两汉时期：实证新的历史进程\n西汉元封二年（公元前109年），汉武帝置益州郡，赐“滇王之印”，将滇国正式纳入中原政权管辖体系，云南在历史演进中也呈现出新的特点。\n20世纪50年代以来，在云南陆续发现了不少汉式墓。按构筑方式的不同，可分为土圹墓、砖室墓、石室墓和崖墓等。其中，在西汉至东汉阶段，汉式墓以土圹墓为主，墓主人绝大部分为汉人。与地方土著墓相比，这些汉式墓在墓葬排列、形制、葬俗及随葬品等各个方面都有自己的特点。随着汉风浸润，有时也会遇到同一墓葬中，汉文化与土著文化并存的情况。通常来说，只要墓葬形制和葬俗属汉文化风格，且随葬品以汉式器物为主，均视为汉式墓。\n云南的汉代墓葬，主要分布在滇东北的昭通、曲靖，滇中的昆明、玉溪、楚雄，滇西的大理，滇西南的保山和滇东南的红河、文山等地。在昆明羊甫头墓地，我们发现滇文化墓葬与汉式墓葬共存的现象。墓地时代跨度从战国中期至东汉中期，清楚地显示了滇文化逐渐与汉文化融合的过程。\n李家山墓地是滇文化与汉文化融合的典型。在西汉中晚期，这里的墓葬中仍然有大量滇文化传统器物，但开始出现来自中原或具有汉文化特征的器物；至东汉前期，具有本地特色的铜戈、铜啄等兵器，以及铜鼓、铜贮贝器等礼乐器渐渐消失，随葬海贝的习俗被五铢钱取代，直接反映出中原“汉式”文化从无到有、由少到多，而传统滇文化由多到少、由盛而衰的递变规律。\n河泊所遗址可谓是理解云南从“多元”到“一体”演进的关键锁钥。作为商周至汉晋时期云南规模最大、文化内涵最丰富的中心聚落遗址，这里既是古滇国都邑，也是汉代益州郡郡治所在。该遗址呈现的“一址双城”格局尤为独特——既保留了古滇国都邑的文化基因，又展现出汉王朝在此营建新城、推行郡县制的治理智慧。遗址出土的“滇国相印”封泥填补了文献空白，表明汉武帝在赐予滇王金印的同时设立“滇相”一职，形成“郡国并行”的治理模式。5万余枚简牍的发现更是意义重大，其中1.4万枚带有文字，内容涵盖行政文书、司法记录、户籍名册等。“始元四年”（公元前83年）的纪年简牍，将云南文字史料的跨度延伸至西汉中期。记载《论语》的简牍残片，则表明儒家文化已传入边疆。\n从墓葬到简牍，从封泥到建筑基址，河泊所遗址完整串联起古滇国与汉代郡县制的时空链条。它不仅以实物证据印证了《史记·西南夷列传》的记载，更以考古学实证了中央王朝文化制度在边疆地区“粒子式”落地的过程。\n随着秦汉时期中央王朝对西南边疆的经营，中原文化元素逐渐增多；与此同时，云南本地的文化传统并未完全消失，而是与中原文化融合，形成新的区域性文化特征。云南先秦两汉时期的墓葬考古资料，清晰展现了云南地区青铜文化与中原文化从并存到融合的动态过程，实证了中华民族多元一体的历史进程。\n（作者：胡长城，系云南省文物考古研究所研究员）",
+      "media": "中国新闻报",
+      "title": "香港青少年走进北京  感受艺术科技交融",
+      "display_title": "香港青少年走进北京  感受艺术科技交融",
+      "summary": "香港青少年走进北京 感受艺术科技交融",
+      "time": "12-21 00:00",
+      "link": "http://epaperres.chinanews.com/epms/article/html/2026/12/21/1584507395055423488.html",
+      "copy_text": "香港青少年走进北京 感受艺术科技交融\nhttp://epaperres.chinanews.com/epms/article/html/2026/12/21/1584507395055423488.html",
+      "excerpt": "学生们走进位于北京首钢园的首钢一高炉·SoReal科幻乐园，体验虚拟现实项目。 中国宋庆龄基金会供图\n“以前是来旅游观景，此次近距离接触北京的艺术和科技发展，让我更深入了解了这座城市。”来自香港的余振强纪念中学学生潘梓暄近日表示。\n以“艺术科技”为主题的“缔造未来”青少年创新发展项目祖国探索之旅12月16日至18日在北京举行。其间，来自香港13所中学的130位学生走访国家大剧院、故宫博物院、首钢园，体验历史文化与艺术科技的创新融合。\n在国家大剧院虚拟现实创作空间，学生们近距离观察如何利用虚拟现实（VR）技术构建场景、辅助舞台呈现，理解科技如何赋能舞台创作与拍摄；在故宫博物院实地走近太和殿、乾清宫等核心建筑，了解宫廷历史与建筑文化；在首钢一高炉·SoReal科幻乐园化身“逐星者”，体验VR跳伞、VR过山车、VR射击、飞机驾驶模拟器等，徜徉在虚拟与现实交错的科幻世界。\n让潘梓暄印象深刻的，是利用VR技术实现剧目录制。本来就对艺术创作深感兴趣，她在研学中直观感受到了科技为艺术创作带来的新可能。\n葵涌循道中学学生彭志炫表示，他小学时曾参加多项科学实验和机器人比赛。研学中近距离接触VR技术应用，激发了他的探索热情。\n“读万卷书不如行万里路。亲身体验比只在课堂上做练习更轻松，也能让孩子以另一种方式记住知识。”中华基督教会全完中学带队老师刘永圻表示，这次北京之行可以帮助同学们思考如何将课堂知识运用到生活中。\n“缔造未来”青少年创新发展项目由中国宋庆龄基金会主办，公益慈善研究院、香港赛马会慈善信托基金联合捐赠，香港青年协会作为策略伙伴，中国宋庆龄青少年科技文化交流中心承办，在中国内地及香港实施。结束北京之行后，学生们将前往西安。\n本报记者 刘大炜",
+      "verified": true
+    },
+    {
+      "media": "中国新闻报",
+      "title": "一趟慢火车51小时“串起”十省份中华美味",
+      "display_title": "一趟慢火车51小时“串起”十省份中华美味",
+      "summary": "一趟慢火车51小时“串起”十省份中华美味",
+      "time": "12-21 00:00",
+      "link": "http://epaperres.chinanews.com/epms/article/html/2026/12/21/1584513448522420224.html",
+      "copy_text": "一趟慢火车51小时“串起”十省份中华美味\nhttp://epaperres.chinanews.com/epms/article/html/2026/12/21/1584513448522420224.html",
+      "excerpt": "17时10分，V980次列车从齐齐哈尔站驶出，将历时51小时30分，途经24站，横跨黑龙江、吉林、辽宁、河北、天津、山西、陕西、宁夏、甘肃、青海十省份，一路向西抵达西宁。\n“这趟车坐的人多、走得远，沿线各地的特色美食，我们乘务员自己都能数出一串。”V980次列车长王旭冉近日在车厢连接处整理乘务日志，从沿途风物打开话匣。\n12月1日，“中餐——中国人关于食物烹饪及享用的知识和实践”列入联合国教科文组织人类非物质文化遗产代表作名录。申报材料里代表性子项汇成的“味觉史诗”，不必翻遍地图去寻，游客乘坐V980次列车便可一路品尝。\n车过吉林，松辽平原的麦香与肉香先至。李连贵熏肉大饼发源于四平梨树县，始创于1908年。熏肉以十余味药食同源食材的百年老汤慢煮熏制；大饼经七道工序烙制，圆如满月，外酥里嫩，搭配葱丝面酱，风味独特。\n“我们出品的每一张熏肉大饼，都是匠心、文化与理念的融合，更是对东北饮食文化长久的坚守。”四平李连贵饮食服务股份有限公司副董事长、李连贵熏肉大饼制作技艺吉林省省级非物质文化遗产代表性传承人程年表示。\n列车驶入辽宁，沈阳素有“一朝发祥地、两代帝王城”之誉，辽菜传统烹饪技艺在关东大地传续百年。\n一路向南，河北直隶官府菜的火候藏着旧日官宴讲究；天津桂发祥十八街麻花酥脆满口，“狗不理”包子薄皮裹鲜。\n来到山西，龙须拉面、刀削面从师傅手里飞进锅里，抿尖面、猫耳朵是寻常人家面食巧思；稷山面点、太谷饼、郭杜林晋式月饼、冠云平遥牛肉、六味斋酱肉，把三晋烟火端上桌。\n列车向西至陕西，同盛祥、老孙家牛羊肉泡馍掰得细碎，贾三灌汤包子一咬一口汤。到达宁夏，手抓羊肉肥瘦相宜，中宁蒿子面劲道绵长。\n抵达甘肃，一碗“一清二白三红四绿五黄”牛肉面，是兰州人开启一天的美食仪式。\n“和面讲究三遍水、三遍灰、九九八十一遍揉，揉到面里有响声才算合格。”兰州牛肉拉面行业协会副秘书长马成虎介绍，汤清、肉烂、面精，五味调和，这碗面早已融入百姓一日三餐。这碗面不仅是兰州城市名片，更是世界认识中国饮食智慧的一扇窗。要把手艺好好传下去，让世界品尝地道中国味道。”\n列车终点驶抵青海，德都蒙古全席以整羊盛宴，展现草原待客热情。\n“跑这条线这么多年，每到一站，旅客先问的往往是‘这站有什么好吃的’。”王旭冉告诉记者，如今他们会顺势把沿线的美食烹饪手艺讲给乘客听，“一碗面、一碟肉，背后都是一代代人的讲究，值得被更多人知道”。\n本报记者 史轶夫",
       "verified": true
     }
   ]
